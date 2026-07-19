@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>ul_Home</name>
+   <tag></tag>
+   <elementGuidId>9291e5fb-7fed-4a28-a085-a34bad3bed9c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.v-breadcrumbs</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//h3[normalize-space()='New Arrivals']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>ul</value>
+      <webElementGuid>e3a2fee4-ecb1-4b16-9a12-0a7677a105e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-breadcrumbs pa-0 justify-center theme--light</value>
+      <webElementGuid>eb5de672-de9d-4575-a679-8d872d2425dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                  Home
+                >
+                  Analysis
+                </value>
+      <webElementGuid>9c1cf586-792a-4eff-a1ca-87a4da37dcd1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7aae6a183a864908410944d70143c5dd</value>
+      <webElementGuid>7eaa5e05-ea14-4be6-93bf-c2cd7a84aaf1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-breadcrumbs ')]</value>
+      <webElementGuid>8c2345d2-c9f7-4599-bd58-80268f3e02d9</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//h3[normalize-space()='New Arrivals']</value>
+      <webElementGuid>3b1e5fb8-ad9a-4869-80a9-78a386a0048a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//h3[normalize-space()='New Arrivals']</value>
+      <webElementGuid>37800fdc-1b40-46a5-8222-44a62499f8d8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

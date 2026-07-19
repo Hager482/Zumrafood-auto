@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify that users can logged into the system using their phone number and SMS OTP</description>
+   <name>Valid Login - Phone - SMS OTP - Test</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6bfd8aa3-1535-4d82-88c1-7472ce032fe1</testCaseGuid>
+</TestCaseEntity>

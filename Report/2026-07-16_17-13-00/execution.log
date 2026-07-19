@@ -1,0 +1,38 @@
+[2026-07-16 17:13:00] [INFO] Execution Started
+[2026-07-16 17:13:02] [INFO] Open Browser
+[2026-07-16 17:13:11] [PASS] Open Browser - Passed
+[2026-07-16 17:13:11] [INFO] Click Element
+[2026-07-16 17:13:18] [PASS] Click Element
+[2026-07-16 17:13:18] [INFO] Enter Text
+[2026-07-16 17:13:20] [PASS] Enter Text - Passed
+[2026-07-16 17:13:20] [INFO] Click Element
+[2026-07-16 17:13:21] [PASS] Click Element
+[2026-07-16 17:13:21] [INFO] Enter Text
+[2026-07-16 17:13:23] [PASS] Enter Text - Passed
+[2026-07-16 17:13:23] [INFO] Enter Text
+[2026-07-16 17:13:24] [PASS] Enter Text - Passed
+[2026-07-16 17:13:24] [INFO] Enter Text
+[2026-07-16 17:13:25] [PASS] Enter Text - Passed
+[2026-07-16 17:13:25] [INFO] Enter Text
+[2026-07-16 17:13:26] [PASS] Enter Text - Passed
+[2026-07-16 17:13:26] [INFO] Verify Element Text
+[2026-07-16 17:13:27] [PASS] Verify Element Text - Passed
+[2026-07-16 17:13:27] [INFO] Close Browser
+[2026-07-16 17:13:28] [PASS] Close Browser - Passed
+[2026-07-16 17:13:29] [INFO] Open Zumrahub Website
+[2026-07-16 17:13:34] [PASS] Open Zumrahub Website - Passed
+[2026-07-16 17:13:34] [INFO] Click Login Button
+[2026-07-16 17:13:42] [PASS] Click Login Button
+[2026-07-16 17:13:42] [INFO] Select Login With Email
+[2026-07-16 17:13:44] [PASS] Select Login With Email
+[2026-07-16 17:13:44] [INFO] Submit Empty Login Form
+[2026-07-16 17:13:45] [PASS] Submit Empty Login Form
+[2026-07-16 17:13:45] [INFO] Verify Required Email Validation
+[2026-07-16 17:13:46] [PASS] Verify Required Email Validation - Passed
+[2026-07-16 17:13:46] [INFO] Verify Required Password Validation
+[2026-07-16 17:13:46] [PASS] Verify Required Password Validation - Passed
+[2026-07-16 17:13:46] [INFO] Enter Invalid Email (aaa)
+[2026-07-16 17:13:47] [PASS] Enter Invalid Email (aaa) - Passed
+[2026-07-16 17:13:47] [INFO] Verify Invalid Email Format
+[2026-07-16 17:13:48] [PASS] Verify Invalid Email Format - Passed
+[2026-07-16 17:13:49] [INFO] Execution Finished

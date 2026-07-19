@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Shop</name>
+   <tag></tag>
+   <elementGuidId>e65a97f1-0bf1-4d26-8aa5-ac07c1fa4d72</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.v-btn--router.v-btn--text.font-weight-medium[href=&quot;\/en\/shop&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--router ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--text ') and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-medium ') and (@href = '/en/shop')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>bfe4fd4b-97a8-481d-baff-5551c238d1ed</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/en/shop</value>
+      <webElementGuid>5b0290dd-2b31-4e12-a00a-7c76195227eb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-capitalize mx-2 font-weight-medium h-100 v-btn v-btn--router v-btn--text theme--light v-size--default primary--text</value>
+      <webElementGuid>a7f90825-4988-4c26-a6aa-cebf8c50eb15</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    Shop
+                  </value>
+      <webElementGuid>ead14dd7-9585-488d-9265-8f493d07295f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-e5ae6919cfec15fa63d089b12b35fca3</value>
+      <webElementGuid>a9264dc5-cd16-4265-9de4-2260d6460da6</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--router ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--text ') and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-medium ') and (@href = '/en/shop')]</value>
+      <webElementGuid>561e9caf-c68d-4ff6-96a2-d5ef6e5f3837</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--router ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--text ') and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-medium ') and (@href = '/en/shop')]</value>
+      <webElementGuid>85b50ca3-d82e-4c76-b97b-171ed7d23907</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/en/shop' and (text() = '
+                    Shop
+                  ' or . = '
+                    Shop
+                  ')]</value>
+      <webElementGuid>a58cb3e8-8b29-481c-80c4-ecab0ca4f847</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

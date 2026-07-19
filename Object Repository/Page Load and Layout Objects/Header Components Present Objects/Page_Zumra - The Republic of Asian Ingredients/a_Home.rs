@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_Home</name>
+   <tag></tag>
+   <elementGuidId>69fe5e51-d3ba-4d00-9245-155070dce15a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.v-btn--router.v-btn--text.font-weight-medium[aria-current=&quot;page&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--router ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--text ') and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-medium ') and (@aria-current = 'page')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>02bce0ba-42ba-4bb2-982f-92f73f03afa7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>/en</value>
+      <webElementGuid>c5f84352-7432-45e2-8fa1-ebcd3a3078ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-current</name>
+      <type>Main</type>
+      <value>page</value>
+      <webElementGuid>373fe7c0-8a0e-49ba-8e80-da643efc5fa8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-capitalize mx-2 font-weight-medium h-100 v-btn--active v-btn v-btn--router v-btn--text theme--light v-size--default primary--text</value>
+      <webElementGuid>3682a094-6a25-4389-980d-896b44f935c3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                    Home
+                  </value>
+      <webElementGuid>3e560311-7cb4-4ba7-8186-c90341c7f2aa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-a169b3977e547e78bcc034d142e0520b</value>
+      <webElementGuid>2c156dfd-3739-4303-bb8e-f0f0d6845018</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--router ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--text ') and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-medium ') and (@aria-current = 'page')]</value>
+      <webElementGuid>d7d169c8-fedc-42a7-b8c7-6dd1a9f8f4d4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--router ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--text ') and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-medium ') and (@aria-current = 'page')]</value>
+      <webElementGuid>484adefb-bfba-4737-aaab-2fbb690405e5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = '/en' and (text() = '
+                    Home
+                  ' or . = '
+                    Home
+                  ')]</value>
+      <webElementGuid>0192732e-c5ef-42c0-8ba0-29240376a40a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

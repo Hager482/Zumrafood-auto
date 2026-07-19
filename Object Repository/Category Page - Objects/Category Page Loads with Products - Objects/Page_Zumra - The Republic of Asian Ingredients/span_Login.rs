@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Login</name>
+   <tag></tag>
+   <elementGuidId>1ea18d00-cf76-428a-a8ee-2872ce36d5a0</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-bold ') and contains(concat(' ', normalize-space(@class), ' '), ' d-block ') and (@data-v-0e78b60e = '')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.font-weight-bold.d-block[data-v-0e78b60e=&quot;&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>f6b5adf5-ca63-4acc-9083-b599ee8cef1e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-body-2 font-weight-bold d-block mt-n1</value>
+      <webElementGuid>e5c8db7c-db0f-4efe-a0c6-b1317794ca9a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                  Login
+                </value>
+      <webElementGuid>4884afb3-7c56-4f01-8ced-c1f6439fb9fd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-63fd10a44bae6700deaca695594d31e5</value>
+      <webElementGuid>56aba37c-0641-45bb-bf2a-6d8b3c4c828d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-bold ') and contains(concat(' ', normalize-space(@class), ' '), ' d-block ') and (@data-v-0e78b60e = '')]</value>
+      <webElementGuid>4e524e14-31fc-4221-ad4d-34c5e124af3a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' font-weight-bold ') and contains(concat(' ', normalize-space(@class), ' '), ' d-block ') and (@data-v-0e78b60e = '')]</value>
+      <webElementGuid>6114187b-f39f-47cf-a8d7-0482b823db24</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+                  Login
+                ' or . = '
+                  Login
+                ')]</value>
+      <webElementGuid>cd266fdd-9dff-4eb1-a8c0-74cd9e21ee0c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,23 @@
+========== EXECUTION ENVIRONMENT ==========
+
+Project        : Zumrahub Website
+Tester         : Mohamed Alshahat
+Framework      : Katalon Studio
+Language       : Groovy
+
+Browser        : Chrome
+Environment    : QA
+Execution      : Local
+
+Operating System : Windows 11
+OS Version       : 10.0
+Java Version     : 21.0.9
+User             : User
+
+Katalon Version : 11
+
+Suite Started : 2026-07-16 17:40:09
+Suite Ended   : 2026-07-16 17:40:31
+Duration      : 495614:40:32
+
+Generated : 2026-07-16 17:40:32

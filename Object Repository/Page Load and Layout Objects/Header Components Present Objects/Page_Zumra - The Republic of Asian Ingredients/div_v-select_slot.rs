@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_v-select_slot</name>
+   <tag></tag>
+   <elementGuidId>ba5e434b-23b9-46a3-9e10-a12a31fd3313</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.col[data-v-0e78b60e=&quot;&quot;]:nth-child(2) .v-select__slot</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' col ') and (@data-v-0e78b60e = '') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-select__slot ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>5ce34fea-8f80-4c45-8e00-7154c29fd279</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-select__slot</value>
+      <webElementGuid>63de4c81-1551-4c59-9f09-035de7658627</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-887ba4f1d98ed58242fb16f9b8743c3a</value>
+      <webElementGuid>c413f9ca-cdb9-48d1-ae18-50d63306bc0a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' col ') and (@data-v-0e78b60e = '') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-select__slot ')]</value>
+      <webElementGuid>fe7f29e8-a1ff-48af-97c8-3a702fb25e55</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' col ') and (@data-v-0e78b60e = '') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-select__slot ')]</value>
+      <webElementGuid>65c7b238-e256-4d82-8f03-598af084ab8b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

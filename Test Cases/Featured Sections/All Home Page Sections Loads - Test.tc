@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Verify that all home page sections are loaded successfully</description>
+   <name>All Home Page Sections Loads - Test</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2f8c47d3-d1a5-479f-b441-5e44a989679a</testCaseGuid>
+</TestCaseEntity>
