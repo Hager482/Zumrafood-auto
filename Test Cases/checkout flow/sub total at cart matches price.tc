@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>sub total at cart matches price</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a68e7ffd-2e15-4930-ad0e-2ac016adf400</testCaseGuid>
+</TestCaseEntity>

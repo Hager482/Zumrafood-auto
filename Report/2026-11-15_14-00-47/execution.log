@@ -1,0 +1,52 @@
+[2026-11-15 14:00:50] [INFO] Open ZumraFood Website
+[2026-11-15 14:01:04] [PASS] Open ZumraFood Website - Passed
+[2026-11-15 14:01:04] [INFO] Comment
+[2026-11-15 14:01:04] [PASS] Comment - Passed
+[2026-11-15 14:01:04] [INFO] Wait For Login Button
+[2026-11-15 14:01:13] [PASS] Wait For Login Button - Passed
+[2026-11-15 14:01:13] [INFO] Click Login Button
+[2026-11-15 14:01:26] [PASS] Click Login Button
+[2026-11-15 14:01:26] [INFO] Wait For Phone Field
+[2026-11-15 14:01:29] [PASS] Wait For Phone Field - Passed
+[2026-11-15 14:01:29] [INFO] Enter Phone Number
+[2026-11-15 14:01:37] [PASS] Enter Phone Number - Passed
+[2026-11-15 14:01:37] [INFO] Wait For Continue Button
+[2026-11-15 14:01:39] [PASS] Wait For Continue Button - Passed
+[2026-11-15 14:01:39] [INFO] Click Continue
+[2026-11-15 14:01:47] [PASS] Click Continue
+[2026-11-15 14:01:47] [INFO] Wait For OTP Fields
+[2026-11-15 14:02:13] [PASS] Wait For OTP Fields - Passed
+[2026-11-15 14:02:13] [INFO] Comment
+[2026-11-15 14:02:13] [PASS] Comment - Passed
+[2026-11-15 14:02:13] [INFO] Enter OTP Digit 1
+[2026-11-15 14:02:20] [PASS] Enter OTP Digit 1 - Passed
+[2026-11-15 14:02:20] [INFO] Enter OTP Digit 2
+[2026-11-15 14:02:26] [PASS] Enter OTP Digit 2 - Passed
+[2026-11-15 14:02:26] [INFO] Enter OTP Digit 3
+[2026-11-15 14:02:29] [PASS] Enter OTP Digit 3 - Passed
+[2026-11-15 14:02:29] [INFO] Enter OTP Digit 4
+[2026-11-15 14:02:32] [PASS] Enter OTP Digit 4 - Passed
+[2026-11-15 14:02:32] [INFO] Wait For Submit Button
+[2026-11-15 14:02:33] [PASS] Wait For Submit Button - Passed
+[2026-11-15 14:02:33] [INFO] Submit OTP
+[2026-11-15 14:02:37] [PASS] Submit OTP
+[2026-11-15 14:02:37] [INFO] Wait For Home Page
+[2026-11-15 14:02:46] [PASS] Wait For Home Page - Passed
+[2026-11-15 14:02:46] [INFO] Comment
+[2026-11-15 14:02:46] [PASS] Comment - Passed
+[2026-11-15 14:02:46] [INFO] Wait For Home Page
+[2026-11-15 14:02:46] [PASS] Wait For Home Page - Passed
+[2026-11-15 14:02:46] [INFO] Get Cart Count Before
+[2026-11-15 14:02:48] [PASS] Get Cart Count Before - Passed
+[2026-11-15 14:02:49] [INFO] Scroll To Add Button
+[2026-11-15 14:02:50] [PASS] Scroll To Add Button - Passed
+[2026-11-15 14:02:50] [INFO] Wait After Scroll
+[2026-11-15 14:02:51] [PASS] Wait After Scroll - Passed
+[2026-11-15 14:02:51] [INFO] Click Add To Cart
+[2026-11-15 14:02:51] [PASS] Click Add To Cart - Passed
+[2026-11-15 14:02:51] [INFO] Wait After Add
+[2026-11-15 14:02:54] [PASS] Wait After Add - Passed
+[2026-11-15 14:02:54] [INFO] Get Cart Count After
+[2026-11-15 14:03:06] [PASS] Get Cart Count After - Passed
+[2026-11-15 14:03:06] [INFO] Verify Cart Count Increased
+[2026-11-15 14:03:06] [FAIL] Verify Cart Count Increased - Failed

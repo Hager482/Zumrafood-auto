@@ -1,0 +1,44 @@
+[2026-11-15 16:16:26] [INFO] Open ZumraFood Website
+[2026-11-15 16:16:48] [PASS] Open ZumraFood Website - Passed
+[2026-11-15 16:16:48] [INFO] Comment
+[2026-11-15 16:16:49] [PASS] Comment - Passed
+[2026-11-15 16:16:49] [INFO] Wait For Login Button
+[2026-11-15 16:17:04] [PASS] Wait For Login Button - Passed
+[2026-11-15 16:17:04] [INFO] Click Login Button
+[2026-11-15 16:17:26] [PASS] Click Login Button
+[2026-11-15 16:17:26] [INFO] Wait For Phone Field
+[2026-11-15 16:17:37] [PASS] Wait For Phone Field - Passed
+[2026-11-15 16:17:37] [INFO] Enter Phone Number
+[2026-11-15 16:17:54] [PASS] Enter Phone Number - Passed
+[2026-11-15 16:17:54] [INFO] Wait For Continue Button
+[2026-11-15 16:18:00] [PASS] Wait For Continue Button - Passed
+[2026-11-15 16:18:00] [INFO] Click Continue
+[2026-11-15 16:18:05] [PASS] Click Continue
+[2026-11-15 16:18:05] [INFO] Wait For OTP Fields
+[2026-11-15 16:18:07] [PASS] Wait For OTP Fields - Passed
+[2026-11-15 16:18:07] [INFO] Comment
+[2026-11-15 16:18:07] [PASS] Comment - Passed
+[2026-11-15 16:18:07] [INFO] Enter OTP Digit 1
+[2026-11-15 16:18:08] [PASS] Enter OTP Digit 1 - Passed
+[2026-11-15 16:18:08] [INFO] Enter OTP Digit 2
+[2026-11-15 16:18:09] [PASS] Enter OTP Digit 2 - Passed
+[2026-11-15 16:18:09] [INFO] Enter OTP Digit 3
+[2026-11-15 16:18:11] [PASS] Enter OTP Digit 3 - Passed
+[2026-11-15 16:18:11] [INFO] Enter OTP Digit 4
+[2026-11-15 16:18:14] [PASS] Enter OTP Digit 4 - Passed
+[2026-11-15 16:18:15] [INFO] Wait For Submit Button
+[2026-11-15 16:18:15] [PASS] Wait For Submit Button - Passed
+[2026-11-15 16:18:16] [INFO] Submit OTP
+[2026-11-15 16:18:20] [PASS] Submit OTP
+[2026-11-15 16:18:20] [INFO] Wait For Home Page
+[2026-11-15 16:18:20] [PASS] Wait For Home Page - Passed
+[2026-11-15 16:18:20] [INFO] Comment
+[2026-11-15 16:18:20] [PASS] Comment - Passed
+[2026-11-15 16:18:26] [INFO] Comment
+[2026-11-15 16:18:26] [PASS] Comment - Passed
+[2026-11-15 16:18:26] [INFO] Comment
+[2026-11-15 16:18:26] [PASS] Comment - Passed
+[2026-11-15 16:18:26] [INFO] Wait For Home Page
+[2026-11-15 16:18:26] [PASS] Wait For Home Page - Passed
+[2026-11-15 16:18:26] [INFO] Get Cart Count Before
+[2026-11-15 16:18:26] [PASS] Get Cart Count Before - Passed

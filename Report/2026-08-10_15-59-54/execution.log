@@ -1,0 +1,228 @@
+[2026-08-10 15:59:56] [INFO] Open Browser
+[2026-08-10 16:00:02] [PASS] Open Browser - Passed
+[2026-08-10 16:00:02] [INFO] Maximize Window
+[2026-08-10 16:00:03] [PASS] Maximize Window - Passed
+[2026-08-10 16:00:03] [INFO] Navigate To URL
+[2026-08-10 16:00:05] [PASS] Navigate To URL - Passed
+[2026-08-10 16:00:05] [INFO] Wait For Page Load
+[2026-08-10 16:00:06] [PASS] Wait For Page Load - Passed
+[2026-08-10 16:00:10] [INFO] Refresh Page
+[2026-08-10 16:00:12] [PASS] Refresh Page - Passed
+[2026-08-10 16:00:12] [INFO] Comment
+[2026-08-10 16:00:12] [PASS] Comment - Passed
+[2026-08-10 16:00:12] [INFO] Comment
+[2026-08-10 16:00:12] [PASS] Comment - Passed
+[2026-08-10 16:00:13] [INFO] Comment
+[2026-08-10 16:00:13] [PASS] Comment - Passed
+[2026-08-10 16:00:13] [INFO] Click Element
+[2026-08-10 16:00:32] [PASS] Click Element
+[2026-08-10 16:00:32] [INFO] Delay 3 Seconds
+[2026-08-10 16:00:35] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:00:35] [INFO] Click Element
+[2026-08-10 16:00:39] [PASS] Click Element
+[2026-08-10 16:00:39] [INFO] Delay 3 Seconds
+[2026-08-10 16:00:42] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:00:42] [INFO] Click Element
+[2026-08-10 16:00:45] [PASS] Click Element
+[2026-08-10 16:00:45] [INFO] Delay 3 Seconds
+[2026-08-10 16:00:48] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:00:48] [INFO] Comment
+[2026-08-10 16:00:48] [PASS] Comment - Passed
+[2026-08-10 16:00:48] [INFO] Wait For Element Present
+[2026-08-10 16:00:48] [PASS] Wait For Element Present - Passed
+[2026-08-10 16:00:48] [INFO] Get Attribute
+[2026-08-10 16:00:48] [PASS] Get Attribute - Passed
+[2026-08-10 16:00:49] [INFO] Comment
+[2026-08-10 16:00:49] [PASS] Comment - Passed
+[2026-08-10 16:00:49] [INFO] Get Text
+[2026-08-10 16:00:49] [PASS] Get Text - Passed
+[2026-08-10 16:00:49] [INFO] Comment
+[2026-08-10 16:00:49] [PASS] Comment - Passed
+[2026-08-10 16:00:49] [INFO] Scroll To Element
+[2026-08-10 16:00:50] [PASS] Scroll To Element - Passed
+[2026-08-10 16:00:50] [INFO] Delay 1 Seconds
+[2026-08-10 16:00:51] [PASS] Delay 1 Seconds - Passed
+[2026-08-10 16:00:51] [INFO] Click Element
+[2026-08-10 16:00:54] [PASS] Click Element
+[2026-08-10 16:00:54] [INFO] Delay 2 Seconds
+[2026-08-10 16:00:56] [PASS] Delay 2 Seconds - Passed
+[2026-08-10 16:00:56] [INFO] Comment
+[2026-08-10 16:00:56] [PASS] Comment - Passed
+[2026-08-10 16:00:56] [INFO] Navigate To URL
+[2026-08-10 16:00:57] [PASS] Navigate To URL - Passed
+[2026-08-10 16:00:57] [INFO] Wait For Page Load
+[2026-08-10 16:00:59] [PASS] Wait For Page Load - Passed
+[2026-08-10 16:00:59] [INFO] Delay 2 Seconds
+[2026-08-10 16:01:01] [PASS] Delay 2 Seconds - Passed
+[2026-08-10 16:01:01] [INFO] Get Cart Count Before
+[2026-08-10 16:01:06] [PASS] Get Cart Count Before - Passed
+[2026-08-10 16:01:07] [INFO] Scroll To Add Button
+[2026-08-10 16:01:07] [PASS] Scroll To Add Button - Passed
+[2026-08-10 16:01:07] [INFO] Wait After Scroll
+[2026-08-10 16:01:08] [PASS] Wait After Scroll - Passed
+[2026-08-10 16:01:08] [INFO] Click Add To Cart
+[2026-08-10 16:01:09] [PASS] Click Add To Cart - Passed
+[2026-08-10 16:01:09] [INFO] Wait After Add
+[2026-08-10 16:01:11] [PASS] Wait After Add - Passed
+[2026-08-10 16:01:11] [INFO] Get Cart Count After
+[2026-08-10 16:01:12] [PASS] Get Cart Count After - Passed
+[2026-08-10 16:01:12] [INFO] Verify Cart Count Increased
+[2026-08-10 16:01:12] [PASS] Verify Cart Count Increased - Passed
+[2026-08-10 16:01:12] [INFO] Wait Cart Update
+[2026-08-10 16:01:12] [PASS] Wait Cart Update - Passed
+[2026-08-10 16:01:12] [INFO] Comment
+[2026-08-10 16:01:12] [PASS] Comment - Passed
+[2026-08-10 16:01:12] [INFO] Click Element
+[2026-08-10 16:01:15] [PASS] Click Element
+[2026-08-10 16:01:15] [INFO] Hide Iframes
+[2026-08-10 16:01:16] [PASS] Hide Iframes - Passed
+[2026-08-10 16:01:16] [INFO] Click Element
+[2026-08-10 16:01:20] [PASS] Click Element
+[2026-08-10 16:01:20] [INFO] Scroll To Element
+[2026-08-10 16:01:22] [PASS] Scroll To Element - Passed
+[2026-08-10 16:01:22] [INFO] Verify Element Present
+[2026-08-10 16:01:23] [PASS] Verify Element Present - Element Found
+[2026-08-10 16:01:23] [INFO] Click Element
+[2026-08-10 16:01:25] [PASS] Click Element
+[2026-08-10 16:01:25] [INFO] Click Element
+[2026-08-10 16:01:27] [PASS] Click Element
+[2026-08-10 16:01:27] [INFO] Verify Element Present
+[2026-08-10 16:01:30] [WARN] Verify Element Present - Element Not Found
+[2026-08-10 16:01:30] [INFO] Enter Text
+[2026-08-10 16:01:32] [PASS] Enter Text - Passed
+[2026-08-10 16:01:32] [INFO] Delay 1 Seconds
+[2026-08-10 16:01:33] [PASS] Delay 1 Seconds - Passed
+[2026-08-10 16:01:33] [INFO] Send Keys
+[2026-08-10 16:01:33] [PASS] Send Keys - Passed
+[2026-08-10 16:01:33] [INFO] Delay 1 Seconds
+[2026-08-10 16:01:34] [PASS] Delay 1 Seconds - Passed
+[2026-08-10 16:01:34] [INFO] Click Element
+[2026-08-10 16:01:36] [PASS] Click Element
+[2026-08-10 16:01:36] [INFO] Delay 2 Seconds
+[2026-08-10 16:01:38] [PASS] Delay 2 Seconds - Passed
+[2026-08-10 16:01:38] [INFO] Comment
+[2026-08-10 16:01:38] [PASS] Comment - Passed
+[2026-08-10 16:01:38] [INFO] Click Element
+[2026-08-10 16:01:40] [PASS] Click Element
+[2026-08-10 16:01:40] [INFO] Click Element
+[2026-08-10 16:01:43] [PASS] Click Element
+[2026-08-10 16:01:43] [INFO] Wait For Element Present
+[2026-08-10 16:01:46] [PASS] Wait For Element Present - Passed
+[2026-08-10 16:01:46] [INFO] Get Text
+[2026-08-10 16:01:46] [PASS] Get Text - Passed
+[2026-08-10 16:01:46] [INFO] Verify Match
+[2026-08-10 16:01:46] [PASS] Verify Match - Passed
+[2026-08-10 16:01:46] [INFO] Comment
+[2026-08-10 16:01:46] [PASS] Comment - Passed
+[2026-08-10 16:01:46] [INFO] Delay 3 Seconds
+[2026-08-10 16:01:49] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:01:49] [INFO] Comment
+[2026-08-10 16:01:49] [PASS] Comment - Passed
+[2026-08-10 16:01:49] [INFO] Click Element
+[2026-08-10 16:01:51] [PASS] Click Element
+[2026-08-10 16:01:51] [INFO] Delay 3 Seconds
+[2026-08-10 16:01:54] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:01:54] [INFO] Click Element
+[2026-08-10 16:01:57] [PASS] Click Element
+[2026-08-10 16:01:57] [INFO] Delay 3 Seconds
+[2026-08-10 16:02:00] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:02:00] [INFO] Click Element
+[2026-08-10 16:02:02] [PASS] Click Element
+[2026-08-10 16:02:02] [INFO] Delay 3 Seconds
+[2026-08-10 16:02:05] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:02:05] [INFO] Wait For Element Clickable
+[2026-08-10 16:02:05] [PASS] Wait For Element Clickable - Passed
+[2026-08-10 16:02:05] [INFO] Click Element
+[2026-08-10 16:02:07] [PASS] Click Element
+[2026-08-10 16:02:07] [INFO] Comment
+[2026-08-10 16:02:07] [PASS] Comment - Passed
+[2026-08-10 16:02:07] [INFO] Verify Element Present
+[2026-08-10 16:02:08] [PASS] Verify Element Present - Element Found
+[2026-08-10 16:02:08] [INFO] Comment
+[2026-08-10 16:02:08] [PASS] Comment - Passed
+[2026-08-10 16:02:08] [INFO] Navigate To URL
+[2026-08-10 16:02:09] [PASS] Navigate To URL - Passed
+[2026-08-10 16:02:09] [INFO] Wait For Page Load
+[2026-08-10 16:02:10] [PASS] Wait For Page Load - Passed
+[2026-08-10 16:02:10] [INFO] Delay 2 Seconds
+[2026-08-10 16:02:12] [PASS] Delay 2 Seconds - Passed
+[2026-08-10 16:02:12] [INFO] Start Cancel Order Flow
+[2026-08-10 16:02:12] [PASS] Start Cancel Order Flow - Passed
+[2026-08-10 16:02:12] [INFO] Open Profile Menu
+[2026-08-10 16:02:23] [PASS] Open Profile Menu
+[2026-08-10 16:02:23] [INFO] Open My Orders
+[2026-08-10 16:02:26] [PASS] Open My Orders
+[2026-08-10 16:02:26] [INFO] Wait Orders Page
+[2026-08-10 16:02:28] [PASS] Wait Orders Page - Passed
+[2026-08-10 16:02:28] [INFO] Processing Orders Found
+[2026-08-10 16:02:28] [PASS] Processing Orders Found - Passed
+[2026-08-10 16:02:28] [INFO] Remove iframe overlay
+[2026-08-10 16:02:28] [PASS] Remove iframe overlay - Passed
+[2026-08-10 16:02:28] [INFO] Scroll Order Arrow
+[2026-08-10 16:02:28] [PASS] Scroll Order Arrow - Passed
+[2026-08-10 16:02:28] [INFO] Wait Before Arrow Click
+[2026-08-10 16:02:29] [PASS] Wait Before Arrow Click - Passed
+[2026-08-10 16:02:29] [INFO] Click Order Arrow
+[2026-08-10 16:02:30] [PASS] Click Order Arrow - Passed
+[2026-08-10 16:02:30] [INFO] Wait Order Details
+[2026-08-10 16:02:33] [PASS] Wait Order Details - Passed
+[2026-08-10 16:02:33] [INFO] Wait Cancel Button
+[2026-08-10 16:02:33] [PASS] Wait Cancel Button - Passed
+[2026-08-10 16:02:33] [INFO] Scroll Cancel Button
+[2026-08-10 16:02:33] [PASS] Scroll Cancel Button - Passed
+[2026-08-10 16:02:33] [INFO] Click Cancel Order
+[2026-08-10 16:02:36] [PASS] Click Cancel Order
+[2026-08-10 16:02:36] [INFO] Open Cancel Reason Dropdown
+[2026-08-10 16:02:38] [PASS] Open Cancel Reason Dropdown
+[2026-08-10 16:02:38] [INFO] Select Other Reason
+[2026-08-10 16:02:40] [PASS] Select Other Reason
+[2026-08-10 16:02:40] [INFO] Wait Reason Text Area
+[2026-08-10 16:02:41] [PASS] Wait Reason Text Area - Passed
+[2026-08-10 16:02:41] [INFO] Enter Cancel Reason
+[2026-08-10 16:02:42] [PASS] Enter Cancel Reason - Passed
+[2026-08-10 16:02:42] [INFO] Submit Cancel Request
+[2026-08-10 16:02:44] [PASS] Submit Cancel Request
+[2026-08-10 16:02:44] [INFO] Wait After Submit
+[2026-08-10 16:02:44] [PASS] Wait After Submit - Passed
+[2026-08-10 16:02:44] [INFO] Wait Success Title
+[2026-08-10 16:02:45] [PASS] Wait Success Title - Passed
+[2026-08-10 16:02:45] [INFO] Verify Success Title
+[2026-08-10 16:02:45] [PASS] Verify Success Title - Passed
+[2026-08-10 16:02:45] [INFO] Wait Success Message
+[2026-08-10 16:02:46] [PASS] Wait Success Message - Passed
+[2026-08-10 16:02:46] [INFO] Verify Cancel Success Message
+[2026-08-10 16:02:46] [PASS] Verify Cancel Success Message - Passed
+[2026-08-10 16:02:46] [INFO] Cancel Order Completed
+[2026-08-10 16:02:46] [PASS] Cancel Order Completed - Passed
+[2026-08-10 16:02:46] [INFO] Delay 3 Seconds
+[2026-08-10 16:02:49] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:02:49] [INFO] Comment
+[2026-08-10 16:02:49] [PASS] Comment - Passed
+[2026-08-10 16:02:49] [INFO] Click Element
+[2026-08-10 16:02:51] [PASS] Click Element
+[2026-08-10 16:02:51] [INFO] Delay 3 Seconds
+[2026-08-10 16:02:54] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:02:54] [INFO] Click Element
+[2026-08-10 16:02:57] [PASS] Click Element
+[2026-08-10 16:02:57] [INFO] Delay 3 Seconds
+[2026-08-10 16:03:00] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:03:00] [INFO] Click Element
+[2026-08-10 16:03:24] [PASS] Click Element
+[2026-08-10 16:03:24] [INFO] Delay 3 Seconds
+[2026-08-10 16:03:27] [PASS] Delay 3 Seconds - Passed
+[2026-08-10 16:03:27] [INFO] Comment
+[2026-08-10 16:03:27] [PASS] Comment - Passed
+[2026-08-10 16:03:27] [INFO] Verify Element Present
+[2026-08-10 16:03:30] [PASS] Verify Element Present - Element Found
+[2026-08-10 16:03:30] [INFO] Comment
+[2026-08-10 16:03:30] [PASS] Comment - Passed
+[2026-08-10 16:03:30] [INFO] Get Attribute
+[2026-08-10 16:03:35] [PASS] Get Attribute - Passed
+[2026-08-10 16:03:35] [INFO] Comment
+[2026-08-10 16:03:35] [PASS] Comment - Passed
+[2026-08-10 16:03:35] [INFO] Comment
+[2026-08-10 16:03:35] [PASS] Comment - Passed
+[2026-08-10 16:03:35] [INFO] Comment
+[2026-08-10 16:03:35] [PASS] Comment - Passed
+[2026-08-10 16:03:35] [INFO] Comment
+[2026-08-10 16:03:35] [PASS] Comment - Passed

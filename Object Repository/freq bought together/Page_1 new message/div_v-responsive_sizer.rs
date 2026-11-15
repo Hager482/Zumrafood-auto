@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_v-responsive_sizer</name>
+   <tag></tag>
+   <elementGuidId>3f88b045-1e53-48e3-95a6-69c07a6df7a7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.d-flex[data-v-07bcf94f=&quot;&quot;]:nth-child(2) .v-responsive__sizer</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' d-flex ') and (@data-v-07bcf94f = '') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-responsive__sizer ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>c70338ee-1464-4547-b119-0fc4957d0a1c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-responsive__sizer</value>
+      <webElementGuid>263e06a3-1bc0-4bfe-a24c-6419f1d2b944</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-4a860290be831f8ec8ead50820dfa810</value>
+      <webElementGuid>e8f3a249-c356-4fd0-86b1-b3c4640f9e99</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' d-flex ') and (@data-v-07bcf94f = '') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-responsive__sizer ')]</value>
+      <webElementGuid>7e269471-a0ba-424f-bbde-970b7ca90e0d</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' d-flex ') and (@data-v-07bcf94f = '') and (position() = 2)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-responsive__sizer ')]</value>
+      <webElementGuid>f42d4879-f780-4d3f-97b5-6729cea73e58</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Chefs</name>
+   <tag></tag>
+   <elementGuidId>62e6038d-ee07-4e13-a488-40c1fa2fbcfb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='footer-accordion__content']//span[normalize-space()='Chefs']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a:nth-of-type(4) > span.text-black.d-block.font-14</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Chefs&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>e509bc9c-05eb-4a56-911c-e0a05c6098e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-black d-block font-14</value>
+      <webElementGuid>0ed0de42-47c8-4c2c-a598-63adc55800b9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                  Chefs
+                </value>
+      <webElementGuid>97e0e469-6d8a-4b60-9673-8657a7109403</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;footer&quot;)/footer[@class=&quot;v-footer py-3 pt-md-10 px-0 v-sheet theme--dark transparent&quot;]/div[@class=&quot;container&quot;]/div[@class=&quot;row footer-sections align-start&quot;]/div[@class=&quot;col-md-6 col-lg-2 col-12&quot;]/div[@class=&quot;footer-accordion__content&quot;]/a[4]/span[@class=&quot;text-black d-block font-14&quot;]</value>
+      <webElementGuid>d7c2a175-8bc7-481c-b792-158d0bc5cfc0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='footer']/footer/div/div/div[2]/div[2]/a[4]/span</value>
+      <webElementGuid>d0910df9-ce12-477d-b9db-c8a537529478</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Recipes'])[3]/following::span[1]</value>
+      <webElementGuid>34cb4dbc-0733-4c16-8f36-fd8b1e468480</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Contact Us'])[2]/following::span[2]</value>
+      <webElementGuid>4ca6e043-e9fc-44b1-8963-8b1c204daab6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Information'])[1]/preceding::span[1]</value>
+      <webElementGuid>be91503c-153d-4b0b-a66b-0667e6912919</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Customer Service'])[3]/preceding::span[3]</value>
+      <webElementGuid>81d02c76-bbf5-437f-9a0a-9f860bf229e5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/a[4]/span</value>
+      <webElementGuid>6722c14f-dcf9-44a7-bab2-945204c2f821</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+                  Chefs
+                ' or . = '
+                  Chefs
+                ')]</value>
+      <webElementGuid>81f0630f-f8da-4d26-a0b2-6346dd527e7e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

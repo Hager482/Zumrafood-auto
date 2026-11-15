@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Continue</name>
+   <tag></tag>
+   <elementGuidId>39ea4e42-ae93-4a4c-b662-25fbf806a75c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.v-btn--rounded.primary</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' primary ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>aeb13a75-0e80-463f-bf7e-48c924cb270a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>submit</value>
+      <webElementGuid>7ecbab2e-ae5f-4747-a8a4-058c092f604e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>font-weight-bold mt-6 v-btn v-btn--block v-btn--has-bg v-btn--rounded theme--light elevation-0 v-size--default primary</value>
+      <webElementGuid>f17d5c05-9baa-42a2-9750-ed7ab12179d8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+    Continue
+  </value>
+      <webElementGuid>85173225-bd52-4ed5-b00f-4ad016526410</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-edbc8f91c0e71619056fa0f2438a7a2e</value>
+      <webElementGuid>29f59827-6d2a-44f4-9660-d275e3002f5e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' primary ')]</value>
+      <webElementGuid>7aa4d7a2-422a-4cc3-bdd5-64236277a566</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' primary ')]</value>
+      <webElementGuid>94273e99-133c-401c-a6bb-e62a4ff893ee</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'submit' and (text() = '
+    Continue
+  ' or . = '
+    Continue
+  ')]</value>
+      <webElementGuid>c3bc2c8b-4013-4bea-91f7-0480f87208d3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

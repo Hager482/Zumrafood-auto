@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description>Verify that all Zumrahub Links Footer Links All Present And Not Broken</description>
-   <name>Footer Links All Present And Not Broken - Test</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>4767b63d-7485-4f6a-88eb-dd163b58e425</testCaseGuid>
-</TestCaseEntity>

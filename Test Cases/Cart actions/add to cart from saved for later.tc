@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>add to cart from saved for later</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ef913e64-6f94-439d-a358-3d5a969dcfa8</testCaseGuid>
+</TestCaseEntity>

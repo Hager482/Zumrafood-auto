@@ -1,0 +1,117 @@
+[2026-08-10 16:33:57] [INFO] Open Browser
+[2026-08-10 16:34:06] [PASS] Open Browser - Passed
+[2026-08-10 16:34:06] [INFO] Navigate To Zumrafood
+[2026-08-10 16:34:08] [PASS] Navigate To Zumrafood - Passed
+[2026-08-10 16:34:08] [INFO] Load Cookies
+[2026-08-10 16:34:23] [PASS] Load Cookies - Passed
+[2026-08-10 16:34:23] [INFO] Refresh Page
+[2026-08-10 16:34:24] [PASS] Refresh Page - Passed
+[2026-08-10 16:34:24] [INFO] Comment
+[2026-08-10 16:34:24] [PASS] Comment - Passed
+[2026-08-10 16:34:24] [INFO] Comment
+[2026-08-10 16:34:24] [PASS] Comment - Passed
+[2026-08-10 16:34:24] [INFO] Comment
+[2026-08-10 16:34:24] [PASS] Comment - Passed
+[2026-08-10 16:34:27] [INFO] Open Profile
+[2026-08-10 16:34:44] [WARN] Normal Click Failed... Trying JavaScript Click
+[2026-08-10 16:35:08] [PASS] Open Profile (JavaScript Click)
+[2026-08-10 16:35:08] [INFO] Wait For Profile
+[2026-08-10 16:35:11] [PASS] Wait For Profile - Passed
+[2026-08-10 16:35:11] [INFO] Open Account Details
+[2026-08-10 16:35:14] [PASS] Open Account Details
+[2026-08-10 16:35:14] [INFO] Wait For Account Details
+[2026-08-10 16:35:17] [PASS] Wait For Account Details - Passed
+[2026-08-10 16:35:17] [INFO] Wait For Wallet Balance
+[2026-08-10 16:35:17] [PASS] Wait For Wallet Balance - Passed
+[2026-08-10 16:35:17] [INFO] Get Wallet Balance Before Redemption
+[2026-08-10 16:35:18] [PASS] Get Wallet Balance Before Redemption - Passed
+[2026-08-10 16:35:18] [INFO] Comment
+[2026-08-10 16:35:18] [PASS] Comment - Passed
+[2026-08-10 16:35:18] [INFO] Open Zumra Points
+[2026-08-10 16:35:20] [PASS] Open Zumra Points
+[2026-08-10 16:35:20] [INFO] Wait For Zumra Points
+[2026-08-10 16:35:23] [PASS] Wait For Zumra Points - Passed
+[2026-08-10 16:35:23] [INFO] Get User Points Before Redemption
+[2026-08-10 16:35:24] [PASS] Get User Points Before Redemption - Passed
+[2026-08-10 16:35:24] [INFO] Comment
+[2026-08-10 16:35:24] [PASS] Comment - Passed
+[2026-08-10 16:35:24] [INFO] Open Send To Wallet Tab
+[2026-08-10 16:35:26] [PASS] Open Send To Wallet Tab
+[2026-08-10 16:35:26] [INFO] Wait For Send To Wallet Tab
+[2026-08-10 16:35:29] [PASS] Wait For Send To Wallet Tab - Passed
+[2026-08-10 16:35:30] [INFO] Comment
+[2026-08-10 16:35:30] [PASS] Comment - Passed
+[2026-08-10 16:35:31] [INFO] Comment
+[2026-08-10 16:35:31] [PASS] Comment - Passed
+[2026-08-10 16:35:31] [INFO] Comment
+[2026-08-10 16:35:31] [PASS] Comment - Passed
+[2026-08-10 16:35:31] [INFO] Comment
+[2026-08-10 16:35:31] [PASS] Comment - Passed
+[2026-08-10 16:35:32] [INFO] Comment
+[2026-08-10 16:35:32] [PASS] Comment - Passed
+[2026-08-10 16:35:32] [INFO] Comment
+[2026-08-10 16:35:32] [PASS] Comment - Passed
+[2026-08-10 16:35:33] [INFO] Comment
+[2026-08-10 16:35:33] [PASS] Comment - Passed
+[2026-08-10 16:35:33] [INFO] Comment
+[2026-08-10 16:35:33] [PASS] Comment - Passed
+[2026-08-10 16:35:34] [INFO] Comment
+[2026-08-10 16:35:34] [PASS] Comment - Passed
+[2026-08-10 16:35:34] [INFO] Comment
+[2026-08-10 16:35:34] [PASS] Comment - Passed
+[2026-08-10 16:35:34] [INFO] Comment
+[2026-08-10 16:35:34] [PASS] Comment - Passed
+[2026-08-10 16:35:35] [INFO] Comment
+[2026-08-10 16:35:35] [PASS] Comment - Passed
+[2026-08-10 16:35:36] [INFO] Comment
+[2026-08-10 16:35:36] [PASS] Comment - Passed
+[2026-08-10 16:35:36] [INFO] Comment
+[2026-08-10 16:35:36] [PASS] Comment - Passed
+[2026-08-10 16:35:36] [INFO] Comment
+[2026-08-10 16:35:36] [PASS] Comment - Passed
+[2026-08-10 16:35:36] [INFO] Comment
+[2026-08-10 16:35:36] [PASS] Comment - Passed
+[2026-08-10 16:35:37] [INFO] Comment
+[2026-08-10 16:35:37] [PASS] Comment - Passed
+[2026-08-10 16:35:38] [INFO] Comment
+[2026-08-10 16:35:38] [PASS] Comment - Passed
+[2026-08-10 16:35:38] [INFO] Comment
+[2026-08-10 16:35:38] [PASS] Comment - Passed
+[2026-08-10 16:35:38] [INFO] Comment
+[2026-08-10 16:35:38] [PASS] Comment - Passed
+[2026-08-10 16:35:39] [INFO] Comment
+[2026-08-10 16:35:39] [PASS] Comment - Passed
+[2026-08-10 16:35:39] [INFO] Comment
+[2026-08-10 16:35:39] [PASS] Comment - Passed
+[2026-08-10 16:35:39] [INFO] Comment
+[2026-08-10 16:35:39] [PASS] Comment - Passed
+[2026-08-10 16:35:40] [INFO] Comment
+[2026-08-10 16:35:40] [PASS] Comment - Passed
+[2026-08-10 16:35:41] [INFO] Comment
+[2026-08-10 16:35:41] [PASS] Comment - Passed
+[2026-08-10 16:35:41] [INFO] Comment
+[2026-08-10 16:35:41] [PASS] Comment - Passed
+[2026-08-10 16:35:41] [INFO] Comment
+[2026-08-10 16:35:41] [PASS] Comment - Passed
+[2026-08-10 16:35:42] [INFO] Comment
+[2026-08-10 16:35:42] [PASS] Comment - Passed
+[2026-08-10 16:35:43] [INFO] Comment
+[2026-08-10 16:35:43] [PASS] Comment - Passed
+[2026-08-10 16:35:43] [INFO] Comment
+[2026-08-10 16:35:43] [PASS] Comment - Passed
+[2026-08-10 16:35:43] [INFO] Comment
+[2026-08-10 16:35:43] [PASS] Comment - Passed
+[2026-08-10 16:35:43] [INFO] Comment
+[2026-08-10 16:35:43] [PASS] Comment - Passed
+[2026-08-10 16:35:44] [INFO] Comment
+[2026-08-10 16:35:44] [PASS] Comment - Passed
+[2026-08-10 16:35:44] [INFO] Comment
+[2026-08-10 16:35:44] [PASS] Comment - Passed
+[2026-08-10 16:35:45] [INFO] Comment
+[2026-08-10 16:35:45] [PASS] Comment - Passed
+[2026-08-10 16:35:45] [INFO] Comment
+[2026-08-10 16:35:45] [PASS] Comment - Passed
+[2026-08-10 16:35:45] [INFO] Comment
+[2026-08-10 16:35:45] [PASS] Comment - Passed
+[2026-08-10 16:35:45] [INFO] Close Browser
+[2026-08-10 16:35:46] [PASS] Close Browser - Passed

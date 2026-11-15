@@ -1,0 +1,150 @@
+[2026-08-10 14:51:31] [INFO] Open Browser
+[2026-08-10 14:51:37] [PASS] Open Browser - Passed
+[2026-08-10 14:51:37] [INFO] Open ZumraFood Website
+[2026-08-10 14:51:39] [PASS] Open ZumraFood Website - Passed
+[2026-08-10 14:51:39] [INFO] Load Saved Cookies
+[2026-08-10 14:51:50] [PASS] Load Saved Cookies - Passed
+[2026-08-10 14:51:50] [INFO] Refresh Page After Loading Cookies
+[2026-08-10 14:51:51] [PASS] Refresh Page After Loading Cookies - Passed
+[2026-08-10 14:51:51] [INFO] Open Profile Menu
+[2026-08-10 14:52:08] [PASS] Open Profile Menu
+[2026-08-10 14:52:08] [INFO] Wait For Profile Page
+[2026-08-10 14:52:09] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:52:09] [INFO] Wait For Profile Page
+[2026-08-10 14:52:12] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:52:12] [INFO] Open Zumra Points Tab
+[2026-08-10 14:52:16] [PASS] Open Zumra Points Tab
+[2026-08-10 14:52:16] [INFO] Wait For Zumra Points Tab
+[2026-08-10 14:52:18] [PASS] Wait For Zumra Points Tab - Passed
+[2026-08-10 14:52:18] [INFO] Get User Points - Attempt 1
+[2026-08-10 14:52:19] [PASS] Get User Points - Attempt 1 - Passed
+[2026-08-10 14:52:19] [INFO] Log User Points
+[2026-08-10 14:52:19] [PASS] Log User Points - Passed
+[2026-08-10 14:52:19] [INFO] Process Redeem Vouchers Tab
+[2026-08-10 14:52:19] [PASS] Process Redeem Vouchers Tab - Passed
+[2026-08-10 14:52:19] [INFO] Open Redeem Vouchers Tab
+[2026-08-10 14:52:21] [PASS] Open Redeem Vouchers Tab
+[2026-08-10 14:52:21] [INFO] Wait For Redeem Vouchers Content
+[2026-08-10 14:52:24] [PASS] Wait For Redeem Vouchers Content - Passed
+[2026-08-10 14:52:29] [INFO] Load More Check
+[2026-08-10 14:52:29] [PASS] Load More Check - Passed
+[2026-08-10 14:52:29] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:29] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:29] [INFO] Verify Redeem Items Exist
+[2026-08-10 14:52:29] [PASS] Verify Redeem Items Exist - Passed
+[2026-08-10 14:52:29] [INFO] Tab Summary
+[2026-08-10 14:52:29] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:29] [INFO] Tab Summary
+[2026-08-10 14:52:29] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:29] [INFO] Tab Summary
+[2026-08-10 14:52:29] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:29] [INFO] Tab Summary
+[2026-08-10 14:52:29] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:29] [INFO] Tab Summary
+[2026-08-10 14:52:29] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:29] [INFO] Tab Summary
+[2026-08-10 14:52:29] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:29] [INFO] Tab Summary
+[2026-08-10 14:52:29] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:29] [INFO] Process Send to Wallet Tab
+[2026-08-10 14:52:29] [PASS] Process Send to Wallet Tab - Passed
+[2026-08-10 14:52:29] [INFO] Open Send to Wallet Tab
+[2026-08-10 14:52:32] [PASS] Open Send to Wallet Tab
+[2026-08-10 14:52:32] [INFO] Wait For Send to Wallet Content
+[2026-08-10 14:52:35] [PASS] Wait For Send to Wallet Content - Passed
+[2026-08-10 14:52:40] [INFO] Load More Check
+[2026-08-10 14:52:40] [PASS] Load More Check - Passed
+[2026-08-10 14:52:40] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:40] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:40] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:40] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:40] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:40] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:40] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:40] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:40] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:40] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:40] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:41] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:41] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:41] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:41] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:41] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:41] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:41] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:41] [INFO] Verify Redeem Items Exist
+[2026-08-10 14:52:41] [PASS] Verify Redeem Items Exist - Passed
+[2026-08-10 14:52:41] [INFO] Tab Summary
+[2026-08-10 14:52:41] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:41] [INFO] Tab Summary
+[2026-08-10 14:52:41] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:41] [INFO] Tab Summary
+[2026-08-10 14:52:41] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:41] [INFO] Tab Summary
+[2026-08-10 14:52:41] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:41] [INFO] Tab Summary
+[2026-08-10 14:52:41] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:41] [INFO] Tab Summary
+[2026-08-10 14:52:41] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:41] [INFO] Tab Summary
+[2026-08-10 14:52:41] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:41] [INFO] Process Redeem Products Tab
+[2026-08-10 14:52:41] [PASS] Process Redeem Products Tab - Passed
+[2026-08-10 14:52:41] [INFO] Open Redeem Products Tab
+[2026-08-10 14:52:44] [PASS] Open Redeem Products Tab
+[2026-08-10 14:52:44] [INFO] Wait For Redeem Products Content
+[2026-08-10 14:52:47] [PASS] Wait For Redeem Products Content - Passed
+[2026-08-10 14:52:48] [INFO] Load More Items
+[2026-08-10 14:52:48] [PASS] Load More Items - Passed
+[2026-08-10 14:52:49] [INFO] Wait After Load More
+[2026-08-10 14:52:51] [PASS] Wait After Load More - Passed
+[2026-08-10 14:52:55] [INFO] Load More Check
+[2026-08-10 14:52:55] [PASS] Load More Check - Passed
+[2026-08-10 14:52:55] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:55] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:55] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:55] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:56] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:56] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:56] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:56] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:56] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:56] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:56] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:56] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:56] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:56] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:56] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:56] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:56] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:56] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:57] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:57] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:57] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:57] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:57] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:57] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:57] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:57] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:57] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:57] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:57] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:52:57] [PASS] Verify Inactive Redeem Button - Passed
+[2026-08-10 14:52:57] [INFO] Verify Redeem Items Exist
+[2026-08-10 14:52:57] [PASS] Verify Redeem Items Exist - Passed
+[2026-08-10 14:52:57] [INFO] Tab Summary
+[2026-08-10 14:52:57] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:57] [INFO] Tab Summary
+[2026-08-10 14:52:57] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:57] [INFO] Tab Summary
+[2026-08-10 14:52:57] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:57] [INFO] Tab Summary
+[2026-08-10 14:52:57] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:57] [INFO] Tab Summary
+[2026-08-10 14:52:57] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:57] [INFO] Tab Summary
+[2026-08-10 14:52:57] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:57] [INFO] Tab Summary
+[2026-08-10 14:52:57] [PASS] Tab Summary - Passed
+[2026-08-10 14:52:57] [INFO] Close Browser
+[2026-08-10 14:52:58] [PASS] Close Browser - Passed

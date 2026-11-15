@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>redeem coupon voucher</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7c4c1beb-1a3c-45f7-8dd5-7b7820dc282d</testCaseGuid>
+</TestCaseEntity>

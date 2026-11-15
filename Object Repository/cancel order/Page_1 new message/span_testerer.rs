@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_testerer</name>
+   <tag></tag>
+   <elementGuidId>f3d596f0-8834-4af0-8f4b-2f4e04e2b90f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.hidden-sm-and-down.text-capitalize.v-btn--active.v-btn.v-btn--router.v-btn--text.theme--light.v-size--default.transparent--text > span.v-btn__content > span.header-action-text > span.black--text</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//header[@id='header']/div/div/div/div[3]/div/a/span/span/span[2]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Welcome testerer&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>4f50827a-d50f-41c9-823d-6345338d5aa9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>black--text</value>
+      <webElementGuid>3279b832-ffc7-472c-8e61-377f4899c7c0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> testerer</value>
+      <webElementGuid>65f9603b-afb2-4a93-ab9b-f15b7ea36a03</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;v-toolbar__content&quot;]/div[@class=&quot;container px-0 px-sm-3&quot;]/div[@class=&quot;header-content d-flex align-center justify-space-between&quot;]/div[@class=&quot;user-section d-flex align-center&quot;]/div[@class=&quot;d-none d-md-block&quot;]/a[@class=&quot;hidden-sm-and-down text-capitalize v-btn--active v-btn v-btn--router v-btn--text theme--light v-size--default transparent--text&quot;]/span[@class=&quot;v-btn__content&quot;]/span[@class=&quot;header-action-text&quot;]/span[@class=&quot;black--text&quot;]</value>
+      <webElementGuid>68dfa564-2478-4ec2-bc95-641d51246c6b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='header']/div/div/div/div[3]/div/a/span/span/span[2]</value>
+      <webElementGuid>ece782b9-fea8-4c16-9c84-8926b3045153</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Welcome'])[1]/following::span[1]</value>
+      <webElementGuid>e5f183ee-a63e-47c2-889f-20b88f72bb63</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cairo'])[1]/following::span[4]</value>
+      <webElementGuid>651967d4-4769-4aed-a8b9-7db1a4bfa31c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='English'])[1]/preceding::span[8]</value>
+      <webElementGuid>73390620-d8dc-4223-b665-452d9ddd1df6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='​'])[2]/preceding::span[10]</value>
+      <webElementGuid>8c75455a-c497-473a-b26a-590df5273bc7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='testerer']/parent::*</value>
+      <webElementGuid>357b61ad-34c4-43c0-b43b-2ed1a20248d9</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/a/span/span/span[2]</value>
+      <webElementGuid>8ba76ffe-fea0-4f34-8c98-6f54cda09c0a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' testerer' or . = ' testerer')]</value>
+      <webElementGuid>623746fd-085d-421d-a9ff-5b81e6ac91ae</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

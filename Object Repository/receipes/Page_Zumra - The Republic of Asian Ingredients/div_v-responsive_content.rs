@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_v-responsive_content</name>
+   <tag></tag>
+   <elementGuidId>da5f9e2e-f0e2-4703-a333-561a7a53702c</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide ') and (position() = 1)]//*[@nuxt = '']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-responsive__content ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.swiper-slide:nth-child(1) [nuxt=&quot;&quot;] .v-responsive__content</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>ea78b224-9ae3-4742-9fe3-77c7d9e24de1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-responsive__content</value>
+      <webElementGuid>feb92589-dd37-41a2-b4ea-6405145d83a9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-25f486e232bdbb2d13286bc0676bcda7</value>
+      <webElementGuid>87718b4c-e7b3-4fea-bc45-9eccb4c2de76</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide ') and (position() = 1)]//*[@nuxt = '']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-responsive__content ')]</value>
+      <webElementGuid>2ade91c7-da6d-4eae-9ae5-370b3c9185f4</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide ') and (position() = 1)]//*[@nuxt = '']//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-responsive__content ')]</value>
+      <webElementGuid>ce6f2f32-d647-490b-9a04-960cc639dd60</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

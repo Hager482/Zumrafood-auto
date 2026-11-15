@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>ig</name>
+   <tag></tag>
+   <elementGuidId>c7797345-d763-4242-83a7-5c929ff24add</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[contains(@href,'instagram.com')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a:nth-of-type(2) > img.cursor-pointer</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;instagram icon&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>c8609f6f-6fa2-41fa-9ece-2c68b5ebd37c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/images/footer/new-design/instagram.svg</value>
+      <webElementGuid>f752b390-191a-44d7-bb91-42209bbac5b0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>instagram icon</value>
+      <webElementGuid>ca03a6bf-9f92-4341-bf13-f88f7a3afcca</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer</value>
+      <webElementGuid>f654f7e5-d820-40c5-a7ce-b69f03b1f14d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;footer&quot;)/footer[@class=&quot;v-footer py-3 pt-md-10 px-0 v-sheet theme--dark transparent&quot;]/div[@class=&quot;container&quot;]/div[@class=&quot;row footer-sections align-start&quot;]/div[@class=&quot;relative col-lg-3 col-12&quot;]/div[@class=&quot;d-flex align-center social-icons z-9&quot;]/a[2]/img[@class=&quot;cursor-pointer&quot;]</value>
+      <webElementGuid>d0c56aa5-4bc7-4c2c-a9fd-89ebfda688fb</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='footer']/footer/div/div/div/div[2]/a[2]/img</value>
+      <webElementGuid>3ec0ef43-3ece-4377-9529-74c75a4390a6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>//img[@alt='instagram icon']</value>
+      <webElementGuid>33225acc-41f7-417c-b13e-12c7edeb2f1b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/a[2]/img</value>
+      <webElementGuid>0093cee7-d0d2-4b13-afb1-1391621ee6e3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/images/footer/new-design/instagram.svg' and @alt = 'instagram icon']</value>
+      <webElementGuid>cd197281-698b-4606-b200-623087ff5ae7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

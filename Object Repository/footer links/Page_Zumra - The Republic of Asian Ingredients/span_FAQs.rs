@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_FAQs</name>
+   <tag></tag>
+   <elementGuidId>5ef23706-28a6-4349-ad5e-e12b897eb2d3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a:nth-of-type(6) > span.text-black.d-block.font-14</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@class='footer-accordion__content']//span[normalize-space()='FAQs']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;FAQs&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>27d61f99-974b-4f18-bc06-a02591adea4d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-black d-block font-14</value>
+      <webElementGuid>76705ee9-322e-4442-8e58-f1ded2b03c2c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                  FAQs
+                </value>
+      <webElementGuid>5a8ce67d-401f-4c16-8935-dbb8a506408d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;footer&quot;)/footer[@class=&quot;v-footer py-3 pt-md-10 px-0 v-sheet theme--dark transparent&quot;]/div[@class=&quot;container&quot;]/div[@class=&quot;row footer-sections align-start&quot;]/div[@class=&quot;col-lg-2 col-12&quot;]/div[@class=&quot;footer-accordion__content&quot;]/a[6]/span[@class=&quot;text-black d-block font-14&quot;]</value>
+      <webElementGuid>b2415498-cfeb-439c-8852-ad803647ad03</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='footer']/footer/div/div/div[3]/div[2]/a[6]/span</value>
+      <webElementGuid>3d422292-ecc8-48d1-8218-f8d3a96c00e4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cookies Policy'])[1]/following::span[1]</value>
+      <webElementGuid>4d56270b-5e9a-40b0-9675-3b43eba533fb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Terms and Conditions'])[1]/following::span[2]</value>
+      <webElementGuid>67660a73-11e9-4487-b30b-833639520b6d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Payment Methods'])[1]/preceding::span[1]</value>
+      <webElementGuid>7cb8c944-e254-465f-be7a-92e34cda2d6a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Free 14 day returns'])[1]/preceding::span[2]</value>
+      <webElementGuid>9be36df8-d9da-4cfb-9f1b-2f42c21d4a1f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='FAQs']/parent::*</value>
+      <webElementGuid>42c278f5-7280-4b73-997c-624168f1b76c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/a[6]/span</value>
+      <webElementGuid>5f6be911-34d5-4390-8ca0-1fee5a56bdf1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+                  FAQs
+                ' or . = '
+                  FAQs
+                ')]</value>
+      <webElementGuid>9fbe4efa-57ad-49f8-8c2c-dc1fc91374a4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

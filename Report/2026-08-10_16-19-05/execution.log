@@ -1,0 +1,66 @@
+[2026-08-10 16:19:07] [INFO] Open Browser
+[2026-08-10 16:19:15] [PASS] Open Browser - Passed
+[2026-08-10 16:19:15] [INFO] Navigate To Zumrafood
+[2026-08-10 16:19:16] [PASS] Navigate To Zumrafood - Passed
+[2026-08-10 16:19:16] [INFO] Load Cookies
+[2026-08-10 16:19:27] [PASS] Load Cookies - Passed
+[2026-08-10 16:19:27] [INFO] Refresh Page
+[2026-08-10 16:19:29] [PASS] Refresh Page - Passed
+[2026-08-10 16:19:29] [INFO] Comment
+[2026-08-10 16:19:29] [PASS] Comment - Passed
+[2026-08-10 16:19:29] [INFO] Comment
+[2026-08-10 16:19:29] [PASS] Comment - Passed
+[2026-08-10 16:19:29] [INFO] Comment
+[2026-08-10 16:19:29] [PASS] Comment - Passed
+[2026-08-10 16:19:29] [INFO] Open Profile
+[2026-08-10 16:19:45] [PASS] Open Profile
+[2026-08-10 16:19:45] [INFO] Wait For Profile
+[2026-08-10 16:19:48] [PASS] Wait For Profile - Passed
+[2026-08-10 16:19:48] [INFO] Wait For Wallet Balance
+[2026-08-10 16:19:48] [PASS] Wait For Wallet Balance - Passed
+[2026-08-10 16:19:48] [INFO] Get Wallet Balance Before Redemption
+[2026-08-10 16:19:49] [PASS] Get Wallet Balance Before Redemption - Passed
+[2026-08-10 16:19:49] [INFO] Comment
+[2026-08-10 16:19:49] [PASS] Comment - Passed
+[2026-08-10 16:19:49] [INFO] Open Zumra Points
+[2026-08-10 16:19:52] [PASS] Open Zumra Points
+[2026-08-10 16:19:52] [INFO] Wait For Zumra Points
+[2026-08-10 16:19:55] [PASS] Wait For Zumra Points - Passed
+[2026-08-10 16:19:55] [INFO] Get User Points Before Redemption
+[2026-08-10 16:19:55] [PASS] Get User Points Before Redemption - Passed
+[2026-08-10 16:19:56] [INFO] Comment
+[2026-08-10 16:19:56] [PASS] Comment - Passed
+[2026-08-10 16:19:56] [INFO] Open Send To Wallet Tab
+[2026-08-10 16:19:59] [PASS] Open Send To Wallet Tab
+[2026-08-10 16:19:59] [INFO] Wait For Send To Wallet Tab
+[2026-08-10 16:20:02] [PASS] Wait For Send To Wallet Tab - Passed
+[2026-08-10 16:20:03] [INFO] Comment
+[2026-08-10 16:20:03] [PASS] Comment - Passed
+[2026-08-10 16:20:03] [INFO] Comment
+[2026-08-10 16:20:03] [PASS] Comment - Passed
+[2026-08-10 16:20:04] [INFO] Comment
+[2026-08-10 16:20:04] [PASS] Comment - Passed
+[2026-08-10 16:20:04] [INFO] Comment
+[2026-08-10 16:20:04] [PASS] Comment - Passed
+[2026-08-10 16:20:04] [INFO] Comment
+[2026-08-10 16:20:04] [PASS] Comment - Passed
+[2026-08-10 16:20:04] [INFO] Scroll To Redeem Button
+[2026-08-10 16:20:04] [PASS] Scroll To Redeem Button - Passed
+[2026-08-10 16:20:04] [INFO] Wait Before Redeem
+[2026-08-10 16:20:05] [PASS] Wait Before Redeem - Passed
+[2026-08-10 16:20:05] [INFO] Click Redeem Button
+[2026-08-10 16:20:05] [PASS] Click Redeem Button - Passed
+[2026-08-10 16:20:05] [INFO] Comment
+[2026-08-10 16:20:05] [PASS] Comment - Passed
+[2026-08-10 16:20:05] [INFO] Wait For Confirm Button
+[2026-08-10 16:20:05] [PASS] Wait For Confirm Button - Passed
+[2026-08-10 16:20:05] [INFO] Confirm Redemption
+[2026-08-10 16:20:08] [PASS] Confirm Redemption
+[2026-08-10 16:20:08] [INFO] Wait After Redemption
+[2026-08-10 16:20:13] [PASS] Wait After Redemption - Passed
+[2026-08-10 16:20:13] [INFO] Get Points After Redemption
+[2026-08-10 16:20:13] [PASS] Get Points After Redemption - Passed
+[2026-08-10 16:20:13] [INFO] Comment
+[2026-08-10 16:20:13] [PASS] Comment - Passed
+[2026-08-10 16:20:13] [INFO] Verify Points Decreased After Redemption
+[2026-08-10 16:20:13] [PASS] Verify Points Decreased After Redemption - Passed

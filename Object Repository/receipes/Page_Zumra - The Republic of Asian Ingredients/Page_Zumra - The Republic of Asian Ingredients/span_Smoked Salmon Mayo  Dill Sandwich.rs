@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Smoked Salmon Mayo  Dill Sandwich</name>
+   <tag></tag>
+   <elementGuidId>a8e3732d-2bc6-4e4c-9945-74da6945047b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/div/div[2]/div/div/div/div[5]/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.text--disabled</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>span >> internal:has-text=&quot;Smoked Salmon Mayo &amp; Dill Sandwich&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>c70e6816-70a6-4e07-a86f-dc51c5634d6a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text--disabled</value>
+      <webElementGuid>224d1f09-2ffd-4df5-b2c4-2e0a1d46efd1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Smoked Salmon Mayo &amp; Dill Sandwich</value>
+      <webElementGuid>a174dff0-25d4-4f2e-847e-92cfdf7c7b69</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;v-application--wrap&quot;]/div[@class=&quot;header-cover&quot;]/div[@class=&quot;container py-3&quot;]/div[@class=&quot;row my-0 justify-center&quot;]/div[@class=&quot;col col-12&quot;]/div[@class=&quot;row row--dense align-center&quot;]/div[@class=&quot;col col-auto&quot;]/span[@class=&quot;text--disabled&quot;]</value>
+      <webElementGuid>f78ae525-36b9-4e78-bacd-130a79caea64</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/div/div[2]/div/div/div/div[5]/span</value>
+      <webElementGuid>2df67de3-39de-46c9-925f-cfd6e664f86f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Recipes'])[1]/following::span[2]</value>
+      <webElementGuid>74b9774a-8fd8-479e-8b3d-dfe89d454667</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Home'])[1]/following::span[3]</value>
+      <webElementGuid>d33f1a4b-f86c-454f-b376-302c7cb60345</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Log in'])[1]/preceding::span[1]</value>
+      <webElementGuid>c3987aca-b5c4-4781-aff4-0f8aec5ead20</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Home'])[2]/preceding::span[2]</value>
+      <webElementGuid>071e0192-9353-453c-8c77-9e335b8e7b12</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Smoked Salmon Mayo &amp; Dill Sandwich']/parent::*</value>
+      <webElementGuid>2826e57f-2450-4f49-a2e3-034095738303</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/span</value>
+      <webElementGuid>0b591234-fa0f-40a7-9635-78cba6b67c22</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Smoked Salmon Mayo &amp; Dill Sandwich' or . = 'Smoked Salmon Mayo &amp; Dill Sandwich')]</value>
+      <webElementGuid>270e0a39-0f1e-416c-ae07-a67fd9152d3c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

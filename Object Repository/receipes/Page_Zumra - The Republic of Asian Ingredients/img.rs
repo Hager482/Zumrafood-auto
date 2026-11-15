@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>img</name>
+   <tag></tag>
+   <elementGuidId>5aff4167-8204-4952-b4dd-4825b46563aa</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//header[@id='header']/div/div/div/div[3]/a[2]/span/span/img</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.v-badge.v-badge--overlap.theme--light > img</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#header >> internal:role=link >> nth=3</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>6780257e-0c44-451f-88b3-063a890bedc3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/images/header/cart.svg</value>
+      <webElementGuid>04541c03-2a7d-4247-9b6c-a82186af334f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;header&quot;)/div[@class=&quot;v-toolbar__content&quot;]/div[@class=&quot;container px-0 px-sm-3&quot;]/div[@class=&quot;header-content d-flex align-center justify-space-between&quot;]/div[@class=&quot;user-section d-flex align-center&quot;]/a[@class=&quot;v-btn v-btn--router v-btn--text theme--light elevation-0 v-size--default transparent--text&quot;]/span[@class=&quot;v-btn__content&quot;]/span[@class=&quot;v-badge v-badge--overlap theme--light&quot;]/img[1]</value>
+      <webElementGuid>78a9a280-e372-4b1a-80d1-ddb79ceeff6b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//header[@id='header']/div/div/div/div[3]/a[2]/span/span/img</value>
+      <webElementGuid>cf799483-3df7-4ccb-962f-876cd758f1ec</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/span/img</value>
+      <webElementGuid>5736bb06-33fc-40e3-870e-715b402fe59d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/images/header/cart.svg']</value>
+      <webElementGuid>28b5b3ce-47f6-4317-8234-e91ebc5e787e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

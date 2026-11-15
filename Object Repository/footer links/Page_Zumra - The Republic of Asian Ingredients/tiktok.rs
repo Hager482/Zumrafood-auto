@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>tiktok</name>
+   <tag></tag>
+   <elementGuidId>0aeba968-6d17-4015-a8ce-6bd1baa2af68</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[contains(@href,'tiktok.com')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a:nth-of-type(3) > img.cursor-pointer</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;tiktok icon&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>0de79229-853b-4036-b6ea-41ef3a4f56db</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/images/footer/new-design/tiktok.svg</value>
+      <webElementGuid>550a80ff-6dfe-442e-9ffb-b33abad04b95</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>tiktok icon</value>
+      <webElementGuid>d7874a48-8f84-4884-baa7-a18eadc68301</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer</value>
+      <webElementGuid>b6352f05-6d17-43b6-9897-c2d192569cc9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;footer&quot;)/footer[@class=&quot;v-footer py-3 pt-md-10 px-0 v-sheet theme--dark transparent&quot;]/div[@class=&quot;container&quot;]/div[@class=&quot;row footer-sections align-start&quot;]/div[@class=&quot;relative col-lg-3 col-12&quot;]/div[@class=&quot;d-flex align-center social-icons z-9&quot;]/a[3]/img[@class=&quot;cursor-pointer&quot;]</value>
+      <webElementGuid>9cc1227f-ebc3-4396-91ea-b894e989663e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='footer']/footer/div/div/div/div[2]/a[3]/img</value>
+      <webElementGuid>1c86dff4-108c-4e3d-af5f-96feff3e3c46</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>//img[@alt='tiktok icon']</value>
+      <webElementGuid>e8f87ab2-ed16-4889-8316-9a299c9b810c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a[3]/img</value>
+      <webElementGuid>f612036f-19af-4753-bf25-9034d3b1801c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/images/footer/new-design/tiktok.svg' and @alt = 'tiktok icon']</value>
+      <webElementGuid>50a95051-1bd4-4438-bdcf-a1eecadd1f10</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

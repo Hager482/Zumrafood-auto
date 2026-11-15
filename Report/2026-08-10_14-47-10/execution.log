@@ -1,0 +1,70 @@
+[2026-08-10 14:47:14] [INFO] Open Browser
+[2026-08-10 14:47:22] [PASS] Open Browser - Passed
+[2026-08-10 14:47:22] [INFO] Open ZumraFood Website
+[2026-08-10 14:47:24] [PASS] Open ZumraFood Website - Passed
+[2026-08-10 14:47:24] [INFO] Load Saved Cookies
+[2026-08-10 14:47:36] [PASS] Load Saved Cookies - Passed
+[2026-08-10 14:47:36] [INFO] Refresh Page After Loading Cookies
+[2026-08-10 14:47:37] [PASS] Refresh Page After Loading Cookies - Passed
+[2026-08-10 14:47:37] [INFO] Open Profile Menu
+[2026-08-10 14:47:55] [PASS] Open Profile Menu
+[2026-08-10 14:47:56] [INFO] Wait For Profile Page
+[2026-08-10 14:47:57] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:47:57] [INFO] Wait For Profile Page
+[2026-08-10 14:48:00] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:48:00] [INFO] Open Zumra Points Tab
+[2026-08-10 14:48:02] [PASS] Open Zumra Points Tab
+[2026-08-10 14:48:02] [INFO] Wait For Zumra Points Tab
+[2026-08-10 14:48:04] [PASS] Wait For Zumra Points Tab - Passed
+[2026-08-10 14:48:05] [INFO] Get User Points - Attempt 1
+[2026-08-10 14:48:05] [PASS] Get User Points - Attempt 1 - Passed
+[2026-08-10 14:48:05] [INFO] Wait For User Points
+[2026-08-10 14:48:06] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:06] [INFO] Get User Points - Attempt 2
+[2026-08-10 14:48:06] [PASS] Get User Points - Attempt 2 - Passed
+[2026-08-10 14:48:06] [INFO] Wait For User Points
+[2026-08-10 14:48:07] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:07] [INFO] Get User Points - Attempt 3
+[2026-08-10 14:48:08] [PASS] Get User Points - Attempt 3 - Passed
+[2026-08-10 14:48:08] [INFO] Wait For User Points
+[2026-08-10 14:48:09] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:09] [INFO] Get User Points - Attempt 4
+[2026-08-10 14:48:09] [PASS] Get User Points - Attempt 4 - Passed
+[2026-08-10 14:48:09] [INFO] Wait For User Points
+[2026-08-10 14:48:10] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:10] [INFO] Get User Points - Attempt 5
+[2026-08-10 14:48:11] [PASS] Get User Points - Attempt 5 - Passed
+[2026-08-10 14:48:11] [INFO] Wait For User Points
+[2026-08-10 14:48:12] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:12] [INFO] Get User Points - Attempt 6
+[2026-08-10 14:48:12] [PASS] Get User Points - Attempt 6 - Passed
+[2026-08-10 14:48:12] [INFO] Wait For User Points
+[2026-08-10 14:48:13] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:13] [INFO] Get User Points - Attempt 7
+[2026-08-10 14:48:14] [PASS] Get User Points - Attempt 7 - Passed
+[2026-08-10 14:48:14] [INFO] Wait For User Points
+[2026-08-10 14:48:15] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:15] [INFO] Get User Points - Attempt 8
+[2026-08-10 14:48:15] [PASS] Get User Points - Attempt 8 - Passed
+[2026-08-10 14:48:15] [INFO] Wait For User Points
+[2026-08-10 14:48:16] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:16] [INFO] Get User Points - Attempt 9
+[2026-08-10 14:48:17] [PASS] Get User Points - Attempt 9 - Passed
+[2026-08-10 14:48:17] [INFO] Wait For User Points
+[2026-08-10 14:48:18] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:18] [INFO] Get User Points - Attempt 10
+[2026-08-10 14:48:18] [PASS] Get User Points - Attempt 10 - Passed
+[2026-08-10 14:48:18] [INFO] Wait For User Points
+[2026-08-10 14:48:19] [PASS] Wait For User Points - Passed
+[2026-08-10 14:48:19] [INFO] Log User Points
+[2026-08-10 14:48:19] [PASS] Log User Points - Passed
+[2026-08-10 14:48:19] [INFO] Process Redeem Vouchers Tab
+[2026-08-10 14:48:19] [PASS] Process Redeem Vouchers Tab - Passed
+[2026-08-10 14:48:19] [INFO] Open Redeem Vouchers Tab
+[2026-08-10 14:48:22] [PASS] Open Redeem Vouchers Tab
+[2026-08-10 14:48:22] [INFO] Wait For Redeem Vouchers Content
+[2026-08-10 14:48:25] [PASS] Wait For Redeem Vouchers Content - Passed
+[2026-08-10 14:48:30] [INFO] Load More Check
+[2026-08-10 14:48:30] [PASS] Load More Check - Passed
+[2026-08-10 14:48:30] [INFO] Verify Inactive Redeem Button
+[2026-08-10 14:48:30] [PASS] Verify Inactive Redeem Button - Passed

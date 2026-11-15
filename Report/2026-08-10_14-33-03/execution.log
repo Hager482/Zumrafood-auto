@@ -1,0 +1,174 @@
+[2026-08-10 14:33:05] [INFO] Open Browser
+[2026-08-10 14:33:13] [PASS] Open Browser - Passed
+[2026-08-10 14:33:13] [INFO] Open ZumraFood Website
+[2026-08-10 14:33:14] [PASS] Open ZumraFood Website - Passed
+[2026-08-10 14:33:14] [INFO] Load Saved Cookies
+[2026-08-10 14:33:20] [PASS] Load Saved Cookies - Passed
+[2026-08-10 14:33:20] [INFO] Load Cookies
+[2026-08-10 14:33:20] [PASS] Load Cookies - Passed
+[2026-08-10 14:33:20] [INFO] Refresh Page After Loading Cookies
+[2026-08-10 14:33:22] [PASS] Refresh Page After Loading Cookies - Passed
+[2026-08-10 14:33:22] [INFO] Wait For Home Page
+[2026-08-10 14:33:24] [PASS] Wait For Home Page - Passed
+[2026-08-10 14:33:25] [INFO] Open Profile Menu
+[2026-08-10 14:33:41] [PASS] Open Profile Menu
+[2026-08-10 14:33:41] [INFO] Wait For Profile Page
+[2026-08-10 14:33:42] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:33:42] [INFO] Wait For Profile Page
+[2026-08-10 14:33:45] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:33:45] [INFO] Get Current URL
+[2026-08-10 14:33:46] [PASS] Get Current URL - Passed
+[2026-08-10 14:33:46] [INFO] Verify Account Details URL
+[2026-08-10 14:33:46] [PASS] Verify Account Details URL - Passed
+[2026-08-10 14:33:46] [INFO] Open Zumra Points Tab
+[2026-08-10 14:33:49] [PASS] Open Zumra Points Tab
+[2026-08-10 14:33:49] [INFO] Wait For Zumra Points Tab
+[2026-08-10 14:33:51] [PASS] Wait For Zumra Points Tab - Passed
+[2026-08-10 14:33:51] [INFO] Get Pending Points
+[2026-08-10 14:33:52] [PASS] Get Pending Points - Passed
+[2026-08-10 14:33:52] [INFO] Log Pending Points Before Order
+[2026-08-10 14:33:52] [PASS] Log Pending Points Before Order - Passed
+[2026-08-10 14:33:52] [INFO] Navigate To ZumraFood Home Page
+[2026-08-10 14:33:53] [PASS] Navigate To ZumraFood Home Page - Passed
+[2026-08-10 14:33:53] [INFO] Get Cart Count Before
+[2026-08-10 14:34:02] [PASS] Get Cart Count Before - Passed
+[2026-08-10 14:34:03] [INFO] Scroll To Add Button
+[2026-08-10 14:34:03] [PASS] Scroll To Add Button - Passed
+[2026-08-10 14:34:03] [INFO] Wait After Scroll
+[2026-08-10 14:34:04] [PASS] Wait After Scroll - Passed
+[2026-08-10 14:34:04] [INFO] Click Add To Cart
+[2026-08-10 14:34:04] [PASS] Click Add To Cart - Passed
+[2026-08-10 14:34:04] [INFO] Wait After Add
+[2026-08-10 14:34:06] [PASS] Wait After Add - Passed
+[2026-08-10 14:34:06] [INFO] Get Cart Count After
+[2026-08-10 14:34:06] [PASS] Get Cart Count After - Passed
+[2026-08-10 14:34:06] [INFO] Verify Cart Count Increased
+[2026-08-10 14:34:06] [PASS] Verify Cart Count Increased - Passed
+[2026-08-10 14:34:06] [INFO] Wait Cart Update
+[2026-08-10 14:34:06] [PASS] Wait Cart Update - Passed
+[2026-08-10 14:34:06] [INFO] Click Element
+[2026-08-10 14:34:09] [PASS] Click Element
+[2026-08-10 14:34:09] [INFO] Execute JavaScript
+[2026-08-10 14:34:10] [PASS] Execute JavaScript - Passed
+[2026-08-10 14:34:10] [INFO] Click Element
+[2026-08-10 14:34:14] [PASS] Click Element
+[2026-08-10 14:34:14] [INFO] Scroll To Element
+[2026-08-10 14:34:18] [PASS] Scroll To Element - Passed
+[2026-08-10 14:34:18] [INFO] Verify Element Present
+[2026-08-10 14:34:18] [PASS] Verify Element Present - Element Found
+[2026-08-10 14:34:18] [INFO] Verify Element Clickable
+[2026-08-10 14:34:18] [PASS] Verify Element Clickable - Passed
+[2026-08-10 14:34:18] [INFO] Comment
+[2026-08-10 14:34:18] [PASS] Comment - Passed
+[2026-08-10 14:34:18] [INFO] Click Element
+[2026-08-10 14:34:20] [PASS] Click Element
+[2026-08-10 14:34:20] [INFO] Comment
+[2026-08-10 14:34:20] [PASS] Comment - Passed
+[2026-08-10 14:34:20] [INFO] Click Element
+[2026-08-10 14:34:23] [PASS] Click Element
+[2026-08-10 14:34:23] [INFO] Click Element
+[2026-08-10 14:34:26] [PASS] Click Element
+[2026-08-10 14:34:26] [INFO] Click Element
+[2026-08-10 14:34:28] [PASS] Click Element
+[2026-08-10 14:34:28] [INFO] Wait For Element Present
+[2026-08-10 14:34:30] [PASS] Wait For Element Present - Passed
+[2026-08-10 14:34:30] [INFO] Get Text
+[2026-08-10 14:34:31] [PASS] Get Text - Passed
+[2026-08-10 14:34:31] [INFO] Verify Match
+[2026-08-10 14:34:31] [PASS] Verify Match - Passed
+[2026-08-10 14:34:31] [INFO] Wait After Order Creation
+[2026-08-10 14:34:36] [PASS] Wait After Order Creation - Passed
+[2026-08-10 14:34:36] [INFO] Open Profile Menu
+[2026-08-10 14:34:39] [PASS] Open Profile Menu
+[2026-08-10 14:34:39] [INFO] Wait For Profile Page
+[2026-08-10 14:34:39] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:34:39] [INFO] Wait For Profile Page
+[2026-08-10 14:34:42] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:34:42] [INFO] Get Current URL
+[2026-08-10 14:34:42] [PASS] Get Current URL - Passed
+[2026-08-10 14:34:42] [INFO] Verify Account Details URL
+[2026-08-10 14:34:42] [PASS] Verify Account Details URL - Passed
+[2026-08-10 14:34:42] [INFO] Open Zumra Points Tab
+[2026-08-10 14:34:44] [PASS] Open Zumra Points Tab
+[2026-08-10 14:34:44] [INFO] Wait For Zumra Points Tab
+[2026-08-10 14:34:46] [PASS] Wait For Zumra Points Tab - Passed
+[2026-08-10 14:34:46] [INFO] Get Pending Points
+[2026-08-10 14:34:47] [PASS] Get Pending Points - Passed
+[2026-08-10 14:34:47] [INFO] Log Pending Points After Order
+[2026-08-10 14:34:47] [PASS] Log Pending Points After Order - Passed
+[2026-08-10 14:34:47] [INFO] Verify Pending Points Increased
+[2026-08-10 14:34:47] [PASS] Verify Pending Points Increased - Passed
+[2026-08-10 14:34:47] [INFO] Start Cancel Order Flow
+[2026-08-10 14:34:47] [PASS] Start Cancel Order Flow - Passed
+[2026-08-10 14:34:47] [INFO] Open Profile Menu
+[2026-08-10 14:34:49] [PASS] Open Profile Menu
+[2026-08-10 14:34:49] [INFO] Open My Orders
+[2026-08-10 14:34:52] [PASS] Open My Orders
+[2026-08-10 14:34:52] [INFO] Wait Orders Page
+[2026-08-10 14:34:54] [PASS] Wait Orders Page - Passed
+[2026-08-10 14:34:54] [INFO] Processing Orders Found
+[2026-08-10 14:34:54] [PASS] Processing Orders Found - Passed
+[2026-08-10 14:34:54] [INFO] Remove iframe overlay
+[2026-08-10 14:34:54] [PASS] Remove iframe overlay - Passed
+[2026-08-10 14:34:55] [INFO] Scroll Order Arrow
+[2026-08-10 14:34:55] [PASS] Scroll Order Arrow - Passed
+[2026-08-10 14:34:55] [INFO] Wait Before Arrow Click
+[2026-08-10 14:34:56] [PASS] Wait Before Arrow Click - Passed
+[2026-08-10 14:34:56] [INFO] Click Order Arrow
+[2026-08-10 14:34:56] [PASS] Click Order Arrow - Passed
+[2026-08-10 14:34:56] [INFO] Wait Order Details
+[2026-08-10 14:34:59] [PASS] Wait Order Details - Passed
+[2026-08-10 14:34:59] [INFO] Wait Cancel Button
+[2026-08-10 14:34:59] [PASS] Wait Cancel Button - Passed
+[2026-08-10 14:34:59] [INFO] Scroll Cancel Button
+[2026-08-10 14:34:59] [PASS] Scroll Cancel Button - Passed
+[2026-08-10 14:34:59] [INFO] Click Cancel Order
+[2026-08-10 14:35:02] [PASS] Click Cancel Order
+[2026-08-10 14:35:02] [INFO] Open Cancel Reason Dropdown
+[2026-08-10 14:35:04] [PASS] Open Cancel Reason Dropdown
+[2026-08-10 14:35:04] [INFO] Select Other Reason
+[2026-08-10 14:35:06] [PASS] Select Other Reason
+[2026-08-10 14:35:06] [INFO] Wait Reason Text Area
+[2026-08-10 14:35:07] [PASS] Wait Reason Text Area - Passed
+[2026-08-10 14:35:07] [INFO] Enter Cancel Reason
+[2026-08-10 14:35:08] [PASS] Enter Cancel Reason - Passed
+[2026-08-10 14:35:08] [INFO] Submit Cancel Request
+[2026-08-10 14:35:10] [PASS] Submit Cancel Request
+[2026-08-10 14:35:10] [INFO] Wait After Submit
+[2026-08-10 14:35:10] [PASS] Wait After Submit - Passed
+[2026-08-10 14:35:10] [INFO] Wait Success Title
+[2026-08-10 14:35:11] [PASS] Wait Success Title - Passed
+[2026-08-10 14:35:11] [INFO] Verify Success Title
+[2026-08-10 14:35:12] [PASS] Verify Success Title - Passed
+[2026-08-10 14:35:12] [INFO] Wait Success Message
+[2026-08-10 14:35:12] [PASS] Wait Success Message - Passed
+[2026-08-10 14:35:12] [INFO] Verify Cancel Success Message
+[2026-08-10 14:35:12] [PASS] Verify Cancel Success Message - Passed
+[2026-08-10 14:35:12] [INFO] Cancel Order Completed
+[2026-08-10 14:35:12] [PASS] Cancel Order Completed - Passed
+[2026-08-10 14:35:12] [INFO] Wait After Order Cancellation
+[2026-08-10 14:35:17] [PASS] Wait After Order Cancellation - Passed
+[2026-08-10 14:35:17] [INFO] Open Profile Menu
+[2026-08-10 14:35:19] [PASS] Open Profile Menu
+[2026-08-10 14:35:19] [INFO] Wait For Profile Page
+[2026-08-10 14:35:20] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:35:20] [INFO] Wait For Profile Page
+[2026-08-10 14:35:23] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:35:23] [INFO] Get Current URL
+[2026-08-10 14:35:23] [PASS] Get Current URL - Passed
+[2026-08-10 14:35:23] [INFO] Verify Account Details URL
+[2026-08-10 14:35:23] [PASS] Verify Account Details URL - Passed
+[2026-08-10 14:35:23] [INFO] Open Zumra Points Tab
+[2026-08-10 14:35:25] [PASS] Open Zumra Points Tab
+[2026-08-10 14:35:25] [INFO] Wait For Zumra Points Tab
+[2026-08-10 14:35:27] [PASS] Wait For Zumra Points Tab - Passed
+[2026-08-10 14:35:27] [INFO] Get Pending Points
+[2026-08-10 14:35:28] [PASS] Get Pending Points - Passed
+[2026-08-10 14:35:28] [INFO] Log Pending Points After Cancellation
+[2026-08-10 14:35:28] [PASS] Log Pending Points After Cancellation - Passed
+[2026-08-10 14:35:28] [INFO] Verify Pending Points Decreased
+[2026-08-10 14:35:28] [PASS] Verify Pending Points Decreased - Passed
+[2026-08-10 14:35:28] [INFO] Verify Pending Points Restored
+[2026-08-10 14:35:28] [PASS] Verify Pending Points Restored - Passed
+[2026-08-10 14:35:28] [INFO] Close Browser
+[2026-08-10 14:35:29] [PASS] Close Browser - Passed

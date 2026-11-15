@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_2</name>
+   <tag></tag>
+   <elementGuidId>1299ac9a-cccd-418d-b8ce-a22b94ec54e4</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide ') and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide-next ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' quantity ')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.swiper-slide.swiper-slide-next .quantity</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>9d412c02-fe41-4726-bfc8-363eb0218dcd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>quantity</value>
+      <webElementGuid>2bd777cb-b227-41ac-bd19-dfe0bfbe77e0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>1</value>
+      <webElementGuid>2791e48d-73fb-4b85-a331-d63c9cfb883a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-94e728d0080a9dfe977a72326ab188c9</value>
+      <webElementGuid>a35cd943-225c-4f2e-916b-4a0af02b7c4b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide ') and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide-next ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' quantity ')]</value>
+      <webElementGuid>131253a3-cb46-479b-bb7d-79d0ff122ed5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide ') and contains(concat(' ', normalize-space(@class), ' '), ' swiper-slide-next ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' quantity ')]</value>
+      <webElementGuid>53b9ab2f-bee1-4f3f-8375-e7d52db4edf3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '1' or . = '1')]</value>
+      <webElementGuid>ae298663-0644-4723-8146-102a37dff93e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

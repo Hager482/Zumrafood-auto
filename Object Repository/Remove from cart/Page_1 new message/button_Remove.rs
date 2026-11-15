@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Remove</name>
+   <tag></tag>
+   <elementGuidId>6c23bc90-5b79-4925-be1a-898717b01f7f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.cart-item-cover:nth-child(1) .v-btn--outlined:nth-child(2)</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cart-item-cover ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--outlined ') and (position() = 2)]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>7185b6b8-f8e4-4cda-949f-6c35c46adffb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>cb127c88-cb91-426c-9ff9-f0b908926b8d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-capitalize font-weight-regular mx-3 v-btn v-btn--outlined v-btn--rounded theme--light v-size--default</value>
+      <webElementGuid>3a883758-e2b8-4c18-99b7-fc6de8b4f240</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Remove</value>
+      <webElementGuid>17235b9c-92a6-482a-a980-87d1753bbbb7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-9c56e4980a1b9f926dfe04d0caa95361</value>
+      <webElementGuid>7879cab0-02bc-48b7-a0e4-75b0cb4d0cb8</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cart-item-cover ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--outlined ') and (position() = 2)]</value>
+      <webElementGuid>cd2773dd-f4ec-457b-af32-a330568a4e91</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' cart-item-cover ') and (position() = 1)]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--outlined ') and (position() = 2)]</value>
+      <webElementGuid>8bd9c1d3-33c8-49bd-8d50-8cb48aaf7534</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = ' Remove' or . = ' Remove')]</value>
+      <webElementGuid>80784c39-c95c-45c5-bc18-0d47ede510a3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

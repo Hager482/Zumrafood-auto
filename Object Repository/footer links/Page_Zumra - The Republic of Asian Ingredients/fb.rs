@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>fb</name>
+   <tag></tag>
+   <elementGuidId>99362ab3-053d-41ca-95d9-ae0d68daec05</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[contains(@href,'facebook.com')]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>a > img.cursor-pointer</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;facebook icon&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>25d00f06-b681-4bde-a213-72b4cb9a7834</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>src</name>
+      <type>Main</type>
+      <value>/images/footer/new-design/facebook.svg</value>
+      <webElementGuid>4b619daf-d576-4b1e-8b81-90e9df4630f3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>alt</name>
+      <type>Main</type>
+      <value>facebook icon</value>
+      <webElementGuid>b8fa9c4e-1656-42ac-84dd-0558a081c810</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>cursor-pointer</value>
+      <webElementGuid>bca0352e-c549-4d00-b93d-3b1cbefdbcf2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;footer&quot;)/footer[@class=&quot;v-footer py-3 pt-md-10 px-0 v-sheet theme--dark transparent&quot;]/div[@class=&quot;container&quot;]/div[@class=&quot;row footer-sections align-start&quot;]/div[@class=&quot;relative col-lg-3 col-12&quot;]/div[@class=&quot;d-flex align-center social-icons z-9&quot;]/a[1]/img[@class=&quot;cursor-pointer&quot;]</value>
+      <webElementGuid>05c39f4d-31f9-42cd-9a3a-7b2ebede207e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='footer']/footer/div/div/div/div[2]/a/img</value>
+      <webElementGuid>6c8aae45-35a2-4624-bd6a-91bd4bd42693</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:img</name>
+      <type>Main</type>
+      <value>//img[@alt='facebook icon']</value>
+      <webElementGuid>47c92c63-1056-4946-9467-1b9bdf309da6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/a/img</value>
+      <webElementGuid>4261f9b4-01e2-4a61-8352-c7c090cdc341</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//img[@src = '/images/footer/new-design/facebook.svg' and @alt = 'facebook icon']</value>
+      <webElementGuid>1d5620a0-d797-4943-a3be-b3e0bbe67c8e</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

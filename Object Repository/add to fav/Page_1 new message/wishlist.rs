@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>wishlist</name>
+   <tag></tag>
+   <elementGuidId>4def36f2-f99c-42d4-a285-b5cbe26a9a19</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[normalize-space()='Wishlist']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>.profile-tabs__tab.justify-space-between:nth-child(3)</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>37dd7a39-2d3b-40f8-b74b-a3e4d644ac09</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>profile-tabs__tab mb-2 cursor-pointer d-flex align-center justify-space-between</value>
+      <webElementGuid>604681e1-64ef-4341-9144-77766efedde7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Wishlist  9</value>
+      <webElementGuid>70b6d4a2-9c8f-4505-864b-ba14116e50f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-c2118cdf56f4e165e2332afa14eae062</value>
+      <webElementGuid>9338438a-691d-4471-ac6f-2c360adbfb8d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' profile-tabs__tab ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-space-between ') and (position() = 3)]</value>
+      <webElementGuid>d48d98cc-0dd1-4711-a518-3ac81623be41</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' profile-tabs__tab ') and contains(concat(' ', normalize-space(@class), ' '), ' justify-space-between ') and (position() = 3)]</value>
+      <webElementGuid>0c89ef9c-9be1-484c-93ba-9dbecbfdf84c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[(text() = ' Wishlist  9' or . = ' Wishlist  9')]</value>
+      <webElementGuid>bf26b7d0-e5e3-4847-ae1e-36e0c410f301</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

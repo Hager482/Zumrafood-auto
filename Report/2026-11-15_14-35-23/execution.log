@@ -1,0 +1,102 @@
+[2026-11-15 14:35:26] [INFO] Open ZumraFood Website
+[2026-11-15 14:35:40] [PASS] Open ZumraFood Website - Passed
+[2026-11-15 14:35:40] [INFO] Comment
+[2026-11-15 14:35:40] [PASS] Comment - Passed
+[2026-11-15 14:35:41] [INFO] Wait For Login Button
+[2026-11-15 14:35:48] [PASS] Wait For Login Button - Passed
+[2026-11-15 14:35:48] [INFO] Click Login Button
+[2026-11-15 14:36:02] [PASS] Click Login Button
+[2026-11-15 14:36:02] [INFO] Wait For Phone Field
+[2026-11-15 14:36:04] [PASS] Wait For Phone Field - Passed
+[2026-11-15 14:36:04] [INFO] Enter Phone Number
+[2026-11-15 14:36:11] [PASS] Enter Phone Number - Passed
+[2026-11-15 14:36:11] [INFO] Wait For Continue Button
+[2026-11-15 14:36:13] [PASS] Wait For Continue Button - Passed
+[2026-11-15 14:36:13] [INFO] Click Continue
+[2026-11-15 14:36:22] [PASS] Click Continue
+[2026-11-15 14:36:22] [INFO] Wait For OTP Fields
+[2026-11-15 14:36:30] [PASS] Wait For OTP Fields - Passed
+[2026-11-15 14:36:30] [INFO] Comment
+[2026-11-15 14:36:31] [PASS] Comment - Passed
+[2026-11-15 14:36:31] [INFO] Enter OTP Digit 1
+[2026-11-15 14:36:39] [PASS] Enter OTP Digit 1 - Passed
+[2026-11-15 14:36:39] [INFO] Enter OTP Digit 2
+[2026-11-15 14:36:47] [PASS] Enter OTP Digit 2 - Passed
+[2026-11-15 14:36:47] [INFO] Enter OTP Digit 3
+[2026-11-15 14:36:54] [PASS] Enter OTP Digit 3 - Passed
+[2026-11-15 14:36:54] [INFO] Enter OTP Digit 4
+[2026-11-15 14:37:00] [PASS] Enter OTP Digit 4 - Passed
+[2026-11-15 14:37:00] [INFO] Wait For Submit Button
+[2026-11-15 14:37:01] [PASS] Wait For Submit Button - Passed
+[2026-11-15 14:37:01] [INFO] Submit OTP
+[2026-11-15 14:37:03] [PASS] Submit OTP
+[2026-11-15 14:37:04] [INFO] Wait For Home Page
+[2026-11-15 14:37:04] [PASS] Wait For Home Page - Passed
+[2026-11-15 14:37:04] [INFO] Comment
+[2026-11-15 14:37:04] [PASS] Comment - Passed
+[2026-11-15 14:37:13] [INFO] Comment
+[2026-11-15 14:37:13] [PASS] Comment - Passed
+[2026-11-15 14:37:19] [INFO] Comment
+[2026-11-15 14:37:19] [PASS] Comment - Passed
+[2026-11-15 14:37:19] [INFO] Wait For Home Page
+[2026-11-15 14:37:19] [PASS] Wait For Home Page - Passed
+[2026-11-15 14:37:19] [INFO] Get Cart Count Before
+[2026-11-15 14:37:19] [PASS] Get Cart Count Before - Passed
+[2026-11-15 14:37:20] [INFO] Scroll To Add Button
+[2026-11-15 14:37:20] [PASS] Scroll To Add Button - Passed
+[2026-11-15 14:37:20] [INFO] Wait After Scroll
+[2026-11-15 14:37:21] [PASS] Wait After Scroll - Passed
+[2026-11-15 14:37:21] [INFO] Click Add To Cart
+[2026-11-15 14:37:21] [PASS] Click Add To Cart - Passed
+[2026-11-15 14:37:21] [INFO] Wait After Add
+[2026-11-15 14:37:23] [PASS] Wait After Add - Passed
+[2026-11-15 14:37:23] [INFO] Get Cart Count After
+[2026-11-15 14:37:24] [PASS] Get Cart Count After - Passed
+[2026-11-15 14:37:24] [INFO] Verify Cart Count Increased
+[2026-11-15 14:37:24] [PASS] Verify Cart Count Increased - Passed
+[2026-11-15 14:37:24] [INFO] Wait Cart Update
+[2026-11-15 14:37:24] [PASS] Wait Cart Update - Passed
+[2026-11-15 14:37:24] [INFO] Click Element
+[2026-11-15 14:37:26] [PASS] Click Element
+[2026-11-15 14:37:26] [INFO] Hide Iframes
+[2026-11-15 14:37:26] [PASS] Hide Iframes - Passed
+[2026-11-15 14:37:26] [INFO] Click Element
+[2026-11-15 14:37:51] [WARN] Normal Click Failed... Trying JavaScript Click
+[2026-11-15 14:37:51] [PASS] Click Element (JavaScript Click)
+[2026-11-15 14:37:51] [INFO] Verify Address Popup
+[2026-11-15 14:37:52] [PASS] Verify Address Popup - Element Found
+[2026-11-15 14:37:52] [INFO] Comment
+[2026-11-15 14:37:52] [PASS] Comment - Passed
+[2026-11-15 14:37:52] [INFO] Enter title
+[2026-11-15 14:37:53] [PASS] Enter title - Passed
+[2026-11-15 14:37:53] [INFO] Enter full_name
+[2026-11-15 14:37:54] [PASS] Enter full_name - Passed
+[2026-11-15 14:37:54] [INFO] Enter phone_number
+[2026-11-15 14:37:55] [PASS] Enter phone_number - Passed
+[2026-11-15 14:37:55] [INFO] Enter street
+[2026-11-15 14:37:57] [PASS] Enter street - Passed
+[2026-11-15 14:37:57] [INFO] Enter building
+[2026-11-15 14:37:57] [PASS] Enter building - Passed
+[2026-11-15 14:37:57] [INFO] Enter floor
+[2026-11-15 14:37:58] [PASS] Enter floor - Passed
+[2026-11-15 14:37:58] [INFO] Enter flat
+[2026-11-15 14:37:59] [PASS] Enter flat - Passed
+[2026-11-15 14:37:59] [INFO] Wait For Map
+[2026-11-15 14:38:09] [PASS] Wait For Map - Passed
+[2026-11-15 14:38:09] [INFO] Click Map
+[2026-11-15 14:38:21] [PASS] Click Map
+[2026-11-15 14:38:21] [INFO] Click Element
+[2026-11-15 14:38:24] [PASS] Click Element
+[2026-11-15 14:38:24] [INFO] Refresh Page
+[2026-11-15 14:38:25] [PASS] Refresh Page - Passed
+[2026-11-15 14:38:25] [INFO] Wait for Home Page
+[2026-11-15 14:38:25] [PASS] Wait for Home Page - Passed
+[2026-11-15 14:38:25] [INFO] Refresh Page
+[2026-11-15 14:38:26] [PASS] Refresh Page - Passed
+[2026-11-15 14:38:26] [INFO] Wait for Home Page
+[2026-11-15 14:38:26] [PASS] Wait for Home Page - Passed
+[2026-11-15 14:38:26] [INFO] Click Element
+[2026-11-15 14:38:59] [WARN] Normal Click Failed... Trying JavaScript Click
+[2026-11-15 14:39:00] [PASS] Click Element (JavaScript Click)
+[2026-11-15 14:39:00] [INFO] Scroll To Delivery Options
+[2026-11-15 14:39:12] [FAIL] Scroll To Delivery Options - Failed

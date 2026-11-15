@@ -1,0 +1,120 @@
+[2026-08-10 15:39:22] [INFO] Open Browser
+[2026-08-10 15:39:28] [PASS] Open Browser - Passed
+[2026-08-10 15:39:28] [INFO] Open ZumraFood Website
+[2026-08-10 15:39:30] [PASS] Open ZumraFood Website - Passed
+[2026-08-10 15:39:30] [INFO] Wait For ZumraFood Page
+[2026-08-10 15:39:32] [PASS] Wait For ZumraFood Page - Passed
+[2026-08-10 15:39:32] [INFO] Load Authentication Cookies
+[2026-08-10 15:39:45] [PASS] Load Authentication Cookies - Passed
+[2026-08-10 15:39:45] [INFO] Refresh Page After Loading Cookies
+[2026-08-10 15:39:54] [PASS] Refresh Page After Loading Cookies - Passed
+[2026-08-10 15:39:54] [INFO] Test Start
+[2026-08-10 15:39:54] [PASS] Test Start - Passed
+[2026-08-10 15:39:54] [INFO] Open User Profile
+[2026-08-10 15:40:11] [PASS] Open User Profile
+[2026-08-10 15:40:11] [INFO] Wait For User Profile
+[2026-08-10 15:40:14] [PASS] Wait For User Profile - Passed
+[2026-08-10 15:40:14] [INFO] Wait For Zumra Points Tab
+[2026-08-10 15:40:15] [PASS] Wait For Zumra Points Tab - Passed
+[2026-08-10 15:40:15] [INFO] Open Zumra Points Tab
+[2026-08-10 15:40:18] [PASS] Open Zumra Points Tab
+[2026-08-10 15:40:18] [INFO] Wait For Zumra Points
+[2026-08-10 15:40:21] [PASS] Wait For Zumra Points - Passed
+[2026-08-10 15:40:21] [INFO] Get User Points
+[2026-08-10 15:40:22] [PASS] Get User Points - Passed
+[2026-08-10 15:40:22] [INFO] User Points
+[2026-08-10 15:40:22] [PASS] User Points - Passed
+[2026-08-10 15:40:22] [INFO] Wait For Redeem Products Tab
+[2026-08-10 15:40:23] [PASS] Wait For Redeem Products Tab - Passed
+[2026-08-10 15:40:23] [INFO] Open Redeem Products Tab
+[2026-08-10 15:40:26] [PASS] Open Redeem Products Tab
+[2026-08-10 15:40:26] [INFO] Wait For Redeem Products
+[2026-08-10 15:40:30] [PASS] Wait For Redeem Products - Passed
+[2026-08-10 15:40:30] [INFO] Wait For Active Redeem Products Panel
+[2026-08-10 15:40:31] [PASS] Wait For Active Redeem Products Panel - Passed
+[2026-08-10 15:40:32] [INFO] Redeem Product Cards
+[2026-08-10 15:40:32] [PASS] Redeem Product Cards - Passed
+[2026-08-10 15:40:33] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:33] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:33] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:33] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:34] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:34] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:34] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:34] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:36] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:36] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:36] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:36] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:37] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:37] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:37] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:37] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:39] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:39] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:39] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:39] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:39] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:39] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:40] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:40] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:41] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:41] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:41] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:41] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:42] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:42] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:42] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:42] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:43] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:43] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:43] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:43] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:44] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:44] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:44] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:44] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:45] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:45] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:45] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:45] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:45] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:45] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:46] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:46] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:47] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:47] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:47] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:47] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:47] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:47] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:48] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:48] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:49] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:49] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:49] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:49] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:49] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:49] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:50] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:50] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:51] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:51] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:51] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:51] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:51] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:51] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:52] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:52] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:52] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:52] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:53] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:53] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:53] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:53] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:53] [INFO] Skip Invalid Redeem Card
+[2026-08-10 15:40:53] [PASS] Skip Invalid Redeem Card - Passed
+[2026-08-10 15:40:54] [INFO] No Redeemable Product
+[2026-08-10 15:40:54] [PASS] No Redeemable Product - Passed
+[2026-08-10 15:40:54] [INFO] Close Browser
+[2026-08-10 15:40:55] [PASS] Close Browser - Passed

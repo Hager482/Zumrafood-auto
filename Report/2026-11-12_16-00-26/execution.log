@@ -1,0 +1,17 @@
+[2026-11-12 16:00:28] [INFO] Open ZumraFood Website
+[2026-11-12 16:00:40] [PASS] Open ZumraFood Website - Passed
+[2026-11-12 16:00:40] [INFO] Comment
+[2026-11-12 16:00:40] [PASS] Comment - Passed
+[2026-11-12 16:00:41] [INFO] Wait For Login Button
+[2026-11-12 16:00:48] [PASS] Wait For Login Button - Passed
+[2026-11-12 16:00:48] [INFO] Click Login Button
+[2026-11-12 16:00:52] [PASS] Click Login Button
+[2026-11-12 16:00:52] [INFO] Wait For Phone Field
+[2026-11-12 16:00:53] [PASS] Wait For Phone Field - Passed
+[2026-11-12 16:00:53] [INFO] Enter Phone Number
+[2026-11-12 16:00:55] [PASS] Enter Phone Number - Passed
+[2026-11-12 16:00:55] [INFO] Wait For Continue Button
+[2026-11-12 16:01:16] [PASS] Wait For Continue Button - Passed
+[2026-11-12 16:01:16] [INFO] Click Continue
+[2026-11-12 16:01:27] [WARN] Normal Click Failed... Trying JavaScript Click
+[2026-11-12 16:01:39] [FAIL] Click Continue

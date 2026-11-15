@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Today Delivery_v-icon notranslate them_77c19e</name>
+   <tag></tag>
+   <elementGuidId>021e214f-9736-47b4-8490-8db8e10bc1ba</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/main/div/div/div/div/div/div[2]/div[4]/div[2]/div/div[2]/div/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=option[name=&quot;Schedule Delivery&quot;i] >> span</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>cbf9d258-4862-4089-a1ec-d146777c464c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>b94fd805-c029-4812-a5d0-dc458d55739f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-icon notranslate theme--light grey--text text--lighten-2</value>
+      <webElementGuid>fef2bc25-ebdc-4178-bb20-932469810163</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;v-application--wrap&quot;]/main[@class=&quot;v-main&quot;]/div[@class=&quot;v-main__wrap&quot;]/div[@class=&quot;payment-page&quot;]/div[@class=&quot;container&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col-md-8 col-12&quot;]/div[@class=&quot;shipping-step mt-6&quot;]/div[@class=&quot;v-card v-card--flat v-sheet theme--light rounded-0 transparent&quot;]/div[@class=&quot;v-list v-sheet theme--light transparent&quot;]/div[@class=&quot;delivery-option-cover v-item-group theme--light v-list-item-group&quot;]/div[@class=&quot;d-inline-flex delivery-option v-list-item v-list-item--dense v-list-item--link theme--light&quot;]/div[@class=&quot;v-list-item__icon my-3 mx-2&quot;]/span[@class=&quot;v-icon notranslate theme--light grey--text text--lighten-2&quot;]</value>
+      <webElementGuid>38d3c84b-780c-487f-8379-1eef500f28a6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/main/div/div/div/div/div/div[2]/div[4]/div[2]/div/div[2]/div/span</value>
+      <webElementGuid>281cc33f-2fe6-4bb0-bbfe-63f4b12bde99</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Today Delivery'])[1]/following::span[1]</value>
+      <webElementGuid>1b89dd3c-8e15-47f8-ba4f-6c91224091ea</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Delivery Options'])[1]/following::span[2]</value>
+      <webElementGuid>4eb4d3da-8336-4826-9899-8fafef64bdd4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Schedule Delivery'])[1]/preceding::span[1]</value>
+      <webElementGuid>8f05fab0-35b4-4c62-9f3a-2e5e743c5c38</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bibigo Offer'])[1]/preceding::span[2]</value>
+      <webElementGuid>c22c786c-ed1c-4616-a28a-dc9aa66ea5a7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div[2]/div/span</value>
+      <webElementGuid>ad05a7d8-08cd-4015-91a1-5839ee55a809</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

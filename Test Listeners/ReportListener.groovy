@@ -36,50 +36,54 @@ class ReportListener {
 	
 	def beforeSuite(TestSuiteContext context){
 	
-        SuiteManager.startSuite()	
+		SuiteManager.startSuite()
 		LogManager.initialize()
 		
 		LogManager.info("Execution Started")
 	}
 	
-	 @BeforeTestCase
-    def beforeTestCase(TestCaseContext context) {
+	@BeforeTestCase
+def beforeTestCase(TestCaseContext context) {
 
-		DashboardManager.total++
-		
-        ReportManager.startTest(context.getTestCaseId())
+	println("===== BEFORE TEST CASE =====")
+	
+	LogManager.initialize()
 
-    }
 
-    @AfterTestCase
-    def afterTestCase(TestCaseContext context) {
+	DashboardManager.total++
 
-        if (context.getTestCaseStatus().equalsIgnoreCase("PASSED")) {
+	ReportManager.startTest(context.getTestCaseId())
+
+}
+	@AfterTestCase
+	def afterTestCase(TestCaseContext context) {
+
+		if (context.getTestCaseStatus().equalsIgnoreCase("PASSED")) {
 
 			DashboardManager.passed++
-            ReportManager.getTest().log(Status.PASS, "Test Passed")
+			ReportManager.getTest().log(Status.PASS, "Test Passed")
 
-        }
-        else {
+		}
+		else {
 			DashboardManager.failed++
 			
-            String image = ScreenshotManager.capture(context.getTestCaseId())
+			String image = ScreenshotManager.capture(context.getTestCaseId())
 
-    ReportManager.getTest().fail(context.getMessage())
+	ReportManager.getTest().fail(context.getMessage())
 
-    if(context.getMessage()!=null){
+	if(context.getMessage()!=null){
 
-        ReportManager.getTest().fail(
-            "<details><summary><b>Exception Details</b></summary>"
-            + context.getMessage()
-            + "</details>"
-        )
+		ReportManager.getTest().fail(
+			"<details><summary><b>Exception Details</b></summary>"
+			+ context.getMessage()
+			+ "</details>"
+		)
 
-    }
+	}
 
-    ReportManager.getTest().addScreenCaptureFromPath(image)
+	ReportManager.getTest().addScreenCaptureFromPath(image)
 
-        }
+		}
 		
 		long duration = ReportManager.stopTimer()
 		
@@ -88,27 +92,27 @@ class ReportListener {
 				duration +
 				" ms")
 
-    }
+	}
 
-    @AfterTestSuite
-    def afterSuite(TestSuiteContext context) {
+	@AfterTestSuite
+	def afterSuite(TestSuiteContext context) {
 
 		println "========== AFTER SUITE =========="
 
-    SuiteManager.endSuite()
+	SuiteManager.endSuite()
 
-    ReportManager.flush()
+	ReportManager.flush()
 
-    try {
+	try {
 
-        EnvironmentManager.createEnvironmentFile()
+		EnvironmentManager.createEnvironmentFile()
 
-    }
-    catch(Exception e){
+	}
+	catch(Exception e){
 
-        e.printStackTrace()
+		e.printStackTrace()
 
-    }
+	}
 
-    }
+	}
 }

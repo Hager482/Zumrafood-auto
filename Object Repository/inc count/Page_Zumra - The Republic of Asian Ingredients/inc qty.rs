@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>inc qty</name>
+   <tag></tag>
+   <elementGuidId>fa7bb790-68af-4667-8486-b66aa4b40e30</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[contains(@class,'cart-item')]//button[contains(@class,'cart-item-count-btn')][2]&#xd;
+</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>.cart-item-count-btn-toggle > button:nth-child(3) >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>svg</value>
+      <webElementGuid>0518830a-7856-4079-b7de-748b33f9af34</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xmlns</name>
+      <type>Main</type>
+      <value>http://www.w3.org/2000/svg</value>
+      <webElementGuid>c90f7dd7-0537-4387-a83b-b22709992b56</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>viewBox</name>
+      <type>Main</type>
+      <value>0 0 24 24</value>
+      <webElementGuid>2569cb72-2cb0-476f-bfa6-e1dcc26a89be</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>img</value>
+      <webElementGuid>b5813ab7-8568-40cd-9dc9-6cade2a20616</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>80a3fecb-2f13-4136-b346-65cd6c1d6c2d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>v-icon__svg</value>
+      <webElementGuid>f9dd4e77-4d27-4ba3-a04c-4f6fad97f3d1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;v-application--wrap&quot;]/main[@class=&quot;v-main&quot;]/div[@class=&quot;v-main__wrap&quot;]/div[@class=&quot;container py-5&quot;]/div[@class=&quot;row w-full mx-auto justify-center&quot;]/div[@class=&quot;col col-12&quot;]/div[1]/div[1]/div[@class=&quot;row justify-center&quot;]/div[@class=&quot;px-1 px-sm-3 col-md-8 col-12&quot;]/div[@class=&quot;cart-items-cover&quot;]/div[@class=&quot;mx-auto transparent v-card v-card--flat v-sheet theme--light rounded-0&quot;]/div[@class=&quot;mb-5 cart-item-cover position-relative mb-4&quot;]/div[@class=&quot;d-block d-md-flex&quot;]/div[@class=&quot;w-full&quot;]/div[@class=&quot;pa-2 flex-grow-1&quot;]/div[@class=&quot;d-block d-md-flex justify-space-between&quot;]/div[@class=&quot;d-flex d-md-block align-center justify-space-between&quot;]/div[@class=&quot;d-flex d-md-none justify-center&quot;]/div[@class=&quot;add-cart-cover&quot;]/div[@class=&quot;cart-item-count-btn-toggle&quot;]/button[@class=&quot;cart-item-count-btn counter v-btn v-btn--has-bg v-btn--tile theme--dark v-size--default primary&quot;]/span[@class=&quot;v-btn__content&quot;]/span[@class=&quot;v-icon notranslate theme--dark white--text&quot;]/svg[@class=&quot;v-icon__svg&quot;]</value>
+      <webElementGuid>8d1288f4-4933-47a2-819a-36cd565900c2</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='(3 Reviews)'])[1]/following::*[name()='svg'][2]</value>
+      <webElementGuid>7b203f40-4bc1-49c4-a932-bed59d1215c2</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Bibigo Offer'])[1]/following::*[name()='svg'][2]</value>
+      <webElementGuid>6ddc669c-f276-40e0-bafe-7182f2fc542b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Save For Later'])[1]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>e748f312-7255-45ad-b6a3-a66d6a68c38c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Remove'])[1]/preceding::*[name()='svg'][1]</value>
+      <webElementGuid>04b578e7-fa2e-4982-b4b9-58c66d8e0af2</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,32 @@
+[2026-11-12 16:10:29] [INFO] Open Browser
+[2026-11-12 16:10:56] [PASS] Open Browser - Passed
+[2026-11-12 16:10:56] [INFO] Navigate To Zumra
+[2026-11-12 16:11:02] [PASS] Navigate To Zumra - Passed
+[2026-11-12 16:11:03] [INFO] Click Login
+[2026-11-12 16:11:27] [PASS] Click Login
+[2026-11-12 16:11:27] [INFO] Enter Mobile Number
+[2026-11-12 16:11:46] [PASS] Enter Mobile Number - Passed
+[2026-11-12 16:11:46] [INFO] Click Continue
+[2026-11-12 16:11:57] [PASS] Click Continue
+[2026-11-12 16:11:57] [INFO] Enter OTP Digit 1
+[2026-11-12 16:12:11] [PASS] Enter OTP Digit 1 - Passed
+[2026-11-12 16:12:11] [INFO] Enter OTP Digit 2
+[2026-11-12 16:12:19] [PASS] Enter OTP Digit 2 - Passed
+[2026-11-12 16:12:19] [INFO] Enter OTP Digit 3
+[2026-11-12 16:12:28] [PASS] Enter OTP Digit 3 - Passed
+[2026-11-12 16:12:33] [INFO] Enter OTP Digit 4
+[2026-11-12 16:12:42] [PASS] Enter OTP Digit 4 - Passed
+[2026-11-12 16:12:42] [INFO] Submit OTP
+[2026-11-12 16:12:54] [PASS] Submit OTP
+[2026-11-12 16:12:54] [INFO] Get Current URL
+[2026-11-12 16:12:57] [PASS] Get Current URL - Passed
+[2026-11-12 16:12:57] [INFO] Verify Login Success
+[2026-11-12 16:12:58] [PASS] Verify Login Success - Passed
+[2026-11-12 16:12:58] [INFO] Wait After Login
+[2026-11-12 16:13:00] [PASS] Wait After Login - Passed
+[2026-11-12 16:13:00] [INFO] Wait For Cookies Creation
+[2026-11-12 16:13:03] [PASS] Wait For Cookies Creation - Passed
+[2026-11-12 16:13:03] [INFO] Save Login Cookies
+[2026-11-12 16:13:06] [PASS] Save Login Cookies - Passed
+[2026-11-12 16:13:08] [INFO] Close Browser
+[2026-11-12 16:13:40] [PASS] Close Browser - Passed

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>path_path</name>
+   <tag></tag>
+   <elementGuidId>a728c9c3-278c-40fb-a26d-498c0fa351be</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@aria-label='Rating 5 of 5']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>button[aria-label=&quot;Rating\ 4\ of\ 5&quot;].notranslate.v-icon--link.yellow--text path</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>path</value>
+      <webElementGuid>adf3cce6-044a-422f-831d-fac80bb92677</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>d</name>
+      <type>Main</type>
+      <value>M12,17.27L18.18,21L16.54,13.97L22,9.24L14.81,8.62L12,2L9.19,8.62L2,9.24L7.45,13.97L5.82,21L12,17.27Z</value>
+      <webElementGuid>9e3bf61a-ecaa-4468-8f0e-9ecf8a324573</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7b016e457c8f4cd9bcc300626b664feb</value>
+      <webElementGuid>8bf57a5d-12ac-4233-b607-aea8c8e463f7</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//button[(@aria-label = 'Rating 4 of 5') and @class and contains(concat(' ', normalize-space(@class), ' '), ' notranslate ') and contains(concat(' ', normalize-space(@class), ' '), ' v-icon--link ') and contains(concat(' ', normalize-space(@class), ' '), ' yellow--text ')]//path</value>
+      <webElementGuid>febb9ce3-141d-4365-b203-deda0fcc8f73</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[(@aria-label = 'Rating 4 of 5') and @class and contains(concat(' ', normalize-space(@class), ' '), ' notranslate ') and contains(concat(' ', normalize-space(@class), ' '), ' v-icon--link ') and contains(concat(' ', normalize-space(@class), ' '), ' yellow--text ')]//path</value>
+      <webElementGuid>917c21c5-eebc-4d58-84c9-b971f5f995dd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

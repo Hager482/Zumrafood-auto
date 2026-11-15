@@ -87,11 +87,11 @@ public class ReportManager {
 		
 			dashboard.info("Executed By : Mohamed Alshahat")
 				
-			dashboard.pass("Passed : " + DashboardManager.passed)
+			dashboard.info("Passed : " + DashboardManager.passed)
 		
-			dashboard.fail("Failed : " + DashboardManager.failed)
+			dashboard.info("Failed : " + DashboardManager.failed)
 		
-			dashboard.skip("Skipped : " + DashboardManager.skipped)
+			dashboard.info("Skipped : " + DashboardManager.skipped)
 		
 			dashboard.info("Total : " + DashboardManager.total)
 		
@@ -100,6 +100,17 @@ public class ReportManager {
 				+ String.format("%.2f", DashboardManager.getPassRate())
 				+ "%"
 			)
+		
+			if (DashboardManager.failed == 0) {
+				dashboard.pass("Execution Summary - All tests passed")
+			}
+			else {
+				dashboard.fail(
+					"Execution Summary - "
+					+ DashboardManager.failed
+					+ " test(s) failed"
+				)
+			}
 		
               getExtent().flush()
 }

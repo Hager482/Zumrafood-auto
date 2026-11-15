@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_tawk-message-preview-content</name>
+   <tag></tag>
+   <elementGuidId>1516afb5-d11b-4d7a-801c-a18ff6ce107e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#tawk-message-preview-content</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'tawk-message-preview-content']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>d50df67e-ece2-4f10-b383-1880e90a344f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>tawk-message-preview-content</value>
+      <webElementGuid>f7fa6390-0b17-49ab-911b-037b08bccff5</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>tawk-message-preview-content</value>
+      <webElementGuid>6b6bce66-5ea3-49e8-96d6-78e5a6b165df</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Hi! How can we help?I have a questionTell me more</value>
+      <webElementGuid>5c3879be-fbc8-4b2f-bba6-7751ecc7d5cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-203cef479af93fcc271c2013736653df</value>
+      <webElementGuid>c514db57-00d4-4681-bb8a-b9b4d04cf75e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'tawk-message-preview-content']</value>
+      <webElementGuid>a20f593f-a5c7-42d2-bd26-29f075dc92ba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/freq bought together/Page_1 new message/iframe_kpjvgv6f7a6g1775487767333</value>
+      <webElementGuid>21dca157-8b01-4806-a4d7-2ab7411bc2d6</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'tawk-message-preview-content']</value>
+      <webElementGuid>9cb5c927-bcc9-469d-8e2a-9dd2b3b93b67</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//div[@id = 'tawk-message-preview-content' and (text() = ' Hi! How can we help?I have a questionTell me more' or . = ' Hi! How can we help?I have a questionTell me more')]</value>
+      <webElementGuid>7c9b97e2-215b-4705-9c13-f396d80c3850</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

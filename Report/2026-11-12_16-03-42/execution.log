@@ -1,0 +1,12 @@
+[2026-11-12 16:03:45] [INFO] Open Browser
+[2026-11-12 16:04:08] [PASS] Open Browser - Passed
+[2026-11-12 16:04:08] [INFO] Navigate To Zumra
+[2026-11-12 16:04:19] [PASS] Navigate To Zumra - Passed
+[2026-11-12 16:04:19] [INFO] Click Login
+[2026-11-12 16:04:40] [PASS] Click Login
+[2026-11-12 16:04:40] [INFO] Enter Mobile Number
+[2026-11-12 16:05:06] [PASS] Enter Mobile Number - Passed
+[2026-11-12 16:05:06] [INFO] Click Continue
+[2026-11-12 16:05:26] [PASS] Click Continue
+[2026-11-12 16:05:26] [INFO] Enter OTP Digit 1
+[2026-11-12 16:05:37] [FAIL] Enter OTP Digit 1 - Failed

@@ -1,0 +1,102 @@
+[2026-11-15 14:22:21] [INFO] Open ZumraFood Website
+[2026-11-15 14:22:29] [PASS] Open ZumraFood Website - Passed
+[2026-11-15 14:22:29] [INFO] Comment
+[2026-11-15 14:22:29] [PASS] Comment - Passed
+[2026-11-15 14:22:29] [INFO] Wait For Login Button
+[2026-11-15 14:22:35] [PASS] Wait For Login Button - Passed
+[2026-11-15 14:22:35] [INFO] Click Login Button
+[2026-11-15 14:22:38] [PASS] Click Login Button
+[2026-11-15 14:22:38] [INFO] Wait For Phone Field
+[2026-11-15 14:22:41] [PASS] Wait For Phone Field - Passed
+[2026-11-15 14:22:41] [INFO] Enter Phone Number
+[2026-11-15 14:22:42] [PASS] Enter Phone Number - Passed
+[2026-11-15 14:22:42] [INFO] Wait For Continue Button
+[2026-11-15 14:22:43] [PASS] Wait For Continue Button - Passed
+[2026-11-15 14:22:43] [INFO] Click Continue
+[2026-11-15 14:22:45] [PASS] Click Continue
+[2026-11-15 14:22:45] [INFO] Wait For OTP Fields
+[2026-11-15 14:22:47] [PASS] Wait For OTP Fields - Passed
+[2026-11-15 14:22:47] [INFO] Comment
+[2026-11-15 14:22:47] [PASS] Comment - Passed
+[2026-11-15 14:22:47] [INFO] Enter OTP Digit 1
+[2026-11-15 14:22:48] [PASS] Enter OTP Digit 1 - Passed
+[2026-11-15 14:22:48] [INFO] Enter OTP Digit 2
+[2026-11-15 14:22:49] [PASS] Enter OTP Digit 2 - Passed
+[2026-11-15 14:22:49] [INFO] Enter OTP Digit 3
+[2026-11-15 14:22:50] [PASS] Enter OTP Digit 3 - Passed
+[2026-11-15 14:22:50] [INFO] Enter OTP Digit 4
+[2026-11-15 14:22:51] [PASS] Enter OTP Digit 4 - Passed
+[2026-11-15 14:22:51] [INFO] Wait For Submit Button
+[2026-11-15 14:22:51] [PASS] Wait For Submit Button - Passed
+[2026-11-15 14:22:51] [INFO] Submit OTP
+[2026-11-15 14:22:54] [PASS] Submit OTP
+[2026-11-15 14:22:54] [INFO] Wait For Home Page
+[2026-11-15 14:22:54] [PASS] Wait For Home Page - Passed
+[2026-11-15 14:22:54] [INFO] Comment
+[2026-11-15 14:22:54] [PASS] Comment - Passed
+[2026-11-15 14:23:00] [INFO] Comment
+[2026-11-15 14:23:00] [PASS] Comment - Passed
+[2026-11-15 14:23:07] [INFO] Comment
+[2026-11-15 14:23:07] [PASS] Comment - Passed
+[2026-11-15 14:23:07] [INFO] Wait For Home Page
+[2026-11-15 14:23:07] [PASS] Wait For Home Page - Passed
+[2026-11-15 14:23:08] [INFO] Comment
+[2026-11-15 14:23:08] [PASS] Comment - Passed
+[2026-11-15 14:23:08] [INFO] Comment
+[2026-11-15 14:23:08] [PASS] Comment - Passed
+[2026-11-15 14:23:08] [INFO] Scroll To Add Button
+[2026-11-15 14:23:08] [PASS] Scroll To Add Button - Passed
+[2026-11-15 14:23:08] [INFO] Wait After Scroll
+[2026-11-15 14:23:09] [PASS] Wait After Scroll - Passed
+[2026-11-15 14:23:09] [INFO] Click Add To Cart
+[2026-11-15 14:23:09] [PASS] Click Add To Cart - Passed
+[2026-11-15 14:23:11] [INFO] Comment
+[2026-11-15 14:23:11] [PASS] Comment - Passed
+[2026-11-15 14:23:11] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:12] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:13] [INFO] Comment
+[2026-11-15 14:23:13] [PASS] Comment - Passed
+[2026-11-15 14:23:13] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:14] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:15] [INFO] Comment
+[2026-11-15 14:23:15] [PASS] Comment - Passed
+[2026-11-15 14:23:15] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:16] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:18] [INFO] Comment
+[2026-11-15 14:23:18] [PASS] Comment - Passed
+[2026-11-15 14:23:18] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:19] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:20] [INFO] Comment
+[2026-11-15 14:23:20] [PASS] Comment - Passed
+[2026-11-15 14:23:20] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:21] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:22] [INFO] Comment
+[2026-11-15 14:23:22] [PASS] Comment - Passed
+[2026-11-15 14:23:22] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:23] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:23] [INFO] Comment
+[2026-11-15 14:23:23] [PASS] Comment - Passed
+[2026-11-15 14:23:23] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:24] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:25] [INFO] Comment
+[2026-11-15 14:23:25] [PASS] Comment - Passed
+[2026-11-15 14:23:25] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:26] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:27] [INFO] Comment
+[2026-11-15 14:23:27] [PASS] Comment - Passed
+[2026-11-15 14:23:27] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:28] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:29] [INFO] Comment
+[2026-11-15 14:23:29] [PASS] Comment - Passed
+[2026-11-15 14:23:29] [INFO] Wait For Cart Badge Update
+[2026-11-15 14:23:30] [PASS] Wait For Cart Badge Update - Passed
+[2026-11-15 14:23:31] [INFO] Comment
+[2026-11-15 14:23:31] [PASS] Comment - Passed
+[2026-11-15 14:23:31] [INFO] Wait Cart Update
+[2026-11-15 14:23:31] [PASS] Wait Cart Update - Passed
+[2026-11-15 14:23:32] [INFO] Comment
+[2026-11-15 14:23:32] [PASS] Comment - Passed
+[2026-11-15 14:23:32] [INFO] Comment
+[2026-11-15 14:23:32] [PASS] Comment - Passed
+[2026-11-15 14:23:32] [INFO] Verify Cart Count Increased
+[2026-11-15 14:23:32] [FAIL] Verify Cart Count Increased - Failed

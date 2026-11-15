@@ -1,0 +1,48 @@
+[2026-08-10 15:03:04] [INFO] Open Browser
+[2026-08-10 15:03:12] [PASS] Open Browser - Passed
+[2026-08-10 15:03:12] [INFO] Maximize Window
+[2026-08-10 15:03:12] [PASS] Maximize Window - Passed
+[2026-08-10 15:03:12] [INFO] Open ZumraFood Website
+[2026-08-10 15:03:14] [PASS] Open ZumraFood Website - Passed
+[2026-08-10 15:03:14] [INFO] Wait For ZumraFood Page
+[2026-08-10 15:03:16] [PASS] Wait For ZumraFood Page - Passed
+[2026-08-10 15:03:16] [INFO] Load Authentication Cookies
+[2026-08-10 15:03:28] [PASS] Load Authentication Cookies - Passed
+[2026-08-10 15:03:28] [INFO] Refresh Page After Loading Cookies
+[2026-08-10 15:03:31] [PASS] Refresh Page After Loading Cookies - Passed
+[2026-08-10 15:03:31] [INFO] Test Start
+[2026-08-10 15:03:31] [PASS] Test Start - Passed
+[2026-08-10 15:03:31] [INFO] Test Start
+[2026-08-10 15:03:31] [PASS] Test Start - Passed
+[2026-08-10 15:03:31] [INFO] Test Start
+[2026-08-10 15:03:31] [PASS] Test Start - Passed
+[2026-08-10 15:03:32] [INFO] Open User Profile
+[2026-08-10 15:03:50] [PASS] Open User Profile
+[2026-08-10 15:03:51] [INFO] Wait For User Profile
+[2026-08-10 15:03:54] [PASS] Wait For User Profile - Passed
+[2026-08-10 15:03:54] [INFO] Profile Navigation
+[2026-08-10 15:03:54] [PASS] Profile Navigation - Passed
+[2026-08-10 15:03:54] [INFO] Wait For Zumra Points Tab
+[2026-08-10 15:03:57] [PASS] Wait For Zumra Points Tab - Passed
+[2026-08-10 15:03:57] [INFO] Open Zumra Points Tab
+[2026-08-10 15:03:59] [PASS] Open Zumra Points Tab
+[2026-08-10 15:03:59] [INFO] Wait For Zumra Points Content
+[2026-08-10 15:04:02] [PASS] Wait For Zumra Points Content - Passed
+[2026-08-10 15:04:02] [INFO] Zumra Points Navigation
+[2026-08-10 15:04:02] [PASS] Zumra Points Navigation - Passed
+[2026-08-10 15:04:02] [INFO] Get User Points
+[2026-08-10 15:04:02] [PASS] Get User Points - Passed
+[2026-08-10 15:04:02] [INFO] User Points
+[2026-08-10 15:04:02] [PASS] User Points - Passed
+[2026-08-10 15:04:02] [INFO] Wait For Active Voucher Panel
+[2026-08-10 15:04:03] [PASS] Wait For Active Voucher Panel - Passed
+[2026-08-10 15:04:03] [INFO] Available Vouchers
+[2026-08-10 15:04:03] [PASS] Available Vouchers - Passed
+[2026-08-10 15:04:04] [INFO] Voucher Details
+[2026-08-10 15:04:04] [PASS] Voucher Details - Passed
+[2026-08-10 15:04:04] [INFO] Voucher Details
+[2026-08-10 15:04:04] [PASS] Voucher Details - Passed
+[2026-08-10 15:04:04] [INFO] Insufficient Points
+[2026-08-10 15:04:04] [PASS] Insufficient Points - Passed
+[2026-08-10 15:04:04] [INFO] Insufficient Points
+[2026-08-10 15:04:04] [PASS] Insufficient Points - Passed

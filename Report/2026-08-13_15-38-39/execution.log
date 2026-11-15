@@ -1,0 +1,297 @@
+[2026-08-13 15:38:39] [INFO] Execution Started
+[2026-08-13 15:38:43] [INFO] Open ZumraFood Website
+[2026-08-13 15:39:01] [PASS] Open ZumraFood Website - Passed
+[2026-08-13 15:39:01] [INFO] Load Login Cookies
+[2026-08-13 15:39:08] [PASS] Load Login Cookies - Passed
+[2026-08-13 15:39:08] [INFO] Refresh After Cookies
+[2026-08-13 15:39:11] [PASS] Refresh After Cookies - Passed
+[2026-08-13 15:39:11] [INFO] Wait For Home Page
+[2026-08-13 15:39:18] [PASS] Wait For Home Page - Passed
+[2026-08-13 15:39:19] [INFO] Open Cart
+[2026-08-13 15:39:38] [PASS] Open Cart
+[2026-08-13 15:39:38] [INFO] Get Cart Count Before
+[2026-08-13 15:39:44] [PASS] Get Cart Count Before - Passed
+[2026-08-13 15:39:44] [INFO] Log Cart Count Before
+[2026-08-13 15:39:44] [PASS] Log Cart Count Before - Passed
+[2026-08-13 15:39:45] [INFO] Scroll To Recommended Section
+[2026-08-13 15:39:45] [PASS] Scroll To Recommended Section - Passed
+[2026-08-13 15:39:45] [INFO] Wait After Scroll
+[2026-08-13 15:39:48] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:39:49] [INFO] Scroll To Product 1
+[2026-08-13 15:39:49] [PASS] Scroll To Product 1 - Passed
+[2026-08-13 15:39:49] [INFO] Wait Before Click
+[2026-08-13 15:39:50] [PASS] Wait Before Click - Passed
+[2026-08-13 15:39:50] [INFO] Add Product 1
+[2026-08-13 15:39:52] [PASS] Add Product 1 - Passed
+[2026-08-13 15:39:52] [INFO] Wait After Add
+[2026-08-13 15:39:54] [PASS] Wait After Add - Passed
+[2026-08-13 15:39:55] [INFO] Scroll To Product 2
+[2026-08-13 15:39:55] [PASS] Scroll To Product 2 - Passed
+[2026-08-13 15:39:55] [INFO] Wait Before Click
+[2026-08-13 15:39:56] [PASS] Wait Before Click - Passed
+[2026-08-13 15:39:56] [INFO] Add Product 2
+[2026-08-13 15:39:56] [PASS] Add Product 2 - Passed
+[2026-08-13 15:39:56] [INFO] Wait After Add
+[2026-08-13 15:39:58] [PASS] Wait After Add - Passed
+[2026-08-13 15:39:58] [INFO] Get Cart Count After
+[2026-08-13 15:39:58] [PASS] Get Cart Count After - Passed
+[2026-08-13 15:39:58] [INFO] Log Cart Count After
+[2026-08-13 15:39:58] [PASS] Log Cart Count After - Passed
+[2026-08-13 15:39:58] [INFO] Verify Cart Count Increased
+[2026-08-13 15:39:58] [PASS] Verify Cart Count Increased - Passed
+[2026-08-13 15:39:58] [INFO] Close Browser
+[2026-08-13 15:40:00] [PASS] Close Browser - Passed
+[2026-08-13 15:40:01] [INFO] Open ZumraFood Website
+[2026-08-13 15:40:10] [PASS] Open ZumraFood Website - Passed
+[2026-08-13 15:40:10] [INFO] Load Login Cookies
+[2026-08-13 15:40:20] [PASS] Load Login Cookies - Passed
+[2026-08-13 15:40:20] [INFO] Refresh After Cookies
+[2026-08-13 15:40:23] [PASS] Refresh After Cookies - Passed
+[2026-08-13 15:40:23] [INFO] Wait After Login
+[2026-08-13 15:40:28] [PASS] Wait After Login - Passed
+[2026-08-13 15:40:28] [INFO] Get Cart Count Before
+[2026-08-13 15:40:41] [PASS] Get Cart Count Before - Passed
+[2026-08-13 15:40:42] [INFO] Scroll To Add Button
+[2026-08-13 15:40:42] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:40:42] [INFO] Wait After Scroll
+[2026-08-13 15:40:43] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:40:43] [INFO] Click Add To Cart
+[2026-08-13 15:40:44] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:40:44] [INFO] Wait After Add
+[2026-08-13 15:40:46] [PASS] Wait After Add - Passed
+[2026-08-13 15:40:46] [INFO] Scroll To Add Button
+[2026-08-13 15:40:46] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:40:46] [INFO] Wait After Scroll
+[2026-08-13 15:40:47] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:40:47] [INFO] Click Add To Cart
+[2026-08-13 15:40:48] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:40:48] [INFO] Wait After Add
+[2026-08-13 15:40:50] [PASS] Wait After Add - Passed
+[2026-08-13 15:40:50] [INFO] Scroll To Add Button
+[2026-08-13 15:40:50] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:40:50] [INFO] Wait After Scroll
+[2026-08-13 15:40:51] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:40:51] [INFO] Click Add To Cart
+[2026-08-13 15:40:52] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:40:52] [INFO] Wait After Add
+[2026-08-13 15:40:54] [PASS] Wait After Add - Passed
+[2026-08-13 15:40:54] [INFO] Get Cart Count After
+[2026-08-13 15:40:56] [PASS] Get Cart Count After - Passed
+[2026-08-13 15:40:56] [INFO] Verify Cart Count Increased
+[2026-08-13 15:40:56] [PASS] Verify Cart Count Increased - Passed
+[2026-08-13 15:40:56] [INFO] Wait Cart Update
+[2026-08-13 15:40:56] [PASS] Wait Cart Update - Passed
+[2026-08-13 15:40:56] [INFO] Scroll Cart Icon
+[2026-08-13 15:40:56] [PASS] Scroll Cart Icon - Passed
+[2026-08-13 15:40:56] [INFO] Open Cart
+[2026-08-13 15:40:59] [PASS] Open Cart
+[2026-08-13 15:40:59] [INFO] Wait Element Visible
+[2026-08-13 15:41:02] [PASS] Wait Element Visible - Passed
+[2026-08-13 15:41:02] [INFO] Wait Element Visible
+[2026-08-13 15:41:03] [PASS] Wait Element Visible - Passed
+[2026-08-13 15:41:03] [INFO] Get Number From Text
+[2026-08-13 15:41:03] [PASS] Get Number From Text - Passed
+[2026-08-13 15:41:03] [INFO] Get Number From Text
+[2026-08-13 15:41:04] [PASS] Get Number From Text - Passed
+[2026-08-13 15:41:04] [INFO] Scroll Save For Later
+[2026-08-13 15:41:04] [PASS] Scroll Save For Later - Passed
+[2026-08-13 15:41:04] [INFO] Save Product For Later
+[2026-08-13 15:41:06] [PASS] Save Product For Later
+[2026-08-13 15:41:06] [INFO] Wait Save Button Removed
+[2026-08-13 15:41:17] [PASS] Wait Save Button Removed - Passed
+[2026-08-13 15:41:17] [INFO] Get Number From Text
+[2026-08-13 15:41:17] [PASS] Get Number From Text - Passed
+[2026-08-13 15:41:17] [INFO] Get Number From Text
+[2026-08-13 15:41:18] [PASS] Get Number From Text - Passed
+[2026-08-13 15:41:18] [INFO] Verify Cart Count Decreased
+[2026-08-13 15:41:18] [PASS] Verify Cart Count Decreased - Passed
+[2026-08-13 15:41:18] [INFO] Verify Saved Count Increased
+[2026-08-13 15:41:18] [PASS] Verify Saved Count Increased - Passed
+[2026-08-13 15:41:18] [INFO] Open Saved For Later
+[2026-08-13 15:41:21] [PASS] Open Saved For Later
+[2026-08-13 15:41:21] [INFO] Scroll Add To Cart
+[2026-08-13 15:41:21] [PASS] Scroll Add To Cart - Passed
+[2026-08-13 15:41:21] [INFO] Add Product Back To Cart
+[2026-08-13 15:41:22] [PASS] Add Product Back To Cart - Passed
+[2026-08-13 15:41:22] [INFO] Wait Cart Update
+[2026-08-13 15:41:24] [PASS] Wait Cart Update - Passed
+[2026-08-13 15:41:24] [INFO] Get Number From Text
+[2026-08-13 15:41:25] [PASS] Get Number From Text - Passed
+[2026-08-13 15:41:25] [INFO] Get Number From Text
+[2026-08-13 15:41:25] [PASS] Get Number From Text - Passed
+[2026-08-13 15:41:25] [INFO] Verify Cart Restored
+[2026-08-13 15:41:25] [PASS] Verify Cart Restored - Passed
+[2026-08-13 15:41:25] [INFO] Verify Saved For Later Restored
+[2026-08-13 15:41:25] [PASS] Verify Saved For Later Restored - Passed
+[2026-08-13 15:41:25] [INFO] Close Browser
+[2026-08-13 15:41:26] [PASS] Close Browser - Passed
+[2026-08-13 15:41:26] [INFO] Open ZumraFood Website
+[2026-08-13 15:41:33] [PASS] Open ZumraFood Website - Passed
+[2026-08-13 15:41:33] [INFO] Load Login Cookies
+[2026-08-13 15:41:39] [PASS] Load Login Cookies - Passed
+[2026-08-13 15:41:39] [INFO] Refresh After Loading Cookies
+[2026-08-13 15:41:41] [PASS] Refresh After Loading Cookies - Passed
+[2026-08-13 15:41:41] [INFO] Wait For Home Page
+[2026-08-13 15:41:48] [PASS] Wait For Home Page - Passed
+[2026-08-13 15:41:48] [INFO] Get Cart Count Before
+[2026-08-13 15:42:04] [PASS] Get Cart Count Before - Passed
+[2026-08-13 15:42:04] [INFO] Scroll To Add Button
+[2026-08-13 15:42:04] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:42:04] [INFO] Wait After Scroll
+[2026-08-13 15:42:05] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:42:05] [INFO] Click Add To Cart
+[2026-08-13 15:42:06] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:42:06] [INFO] Wait After Add
+[2026-08-13 15:42:08] [PASS] Wait After Add - Passed
+[2026-08-13 15:42:08] [INFO] Scroll To Add Button
+[2026-08-13 15:42:09] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:42:09] [INFO] Wait After Scroll
+[2026-08-13 15:42:10] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:42:10] [INFO] Click Add To Cart
+[2026-08-13 15:42:10] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:42:10] [INFO] Wait After Add
+[2026-08-13 15:42:12] [PASS] Wait After Add - Passed
+[2026-08-13 15:42:12] [INFO] Get Cart Count After
+[2026-08-13 15:42:13] [PASS] Get Cart Count After - Passed
+[2026-08-13 15:42:13] [INFO] Verify Cart Count Increased
+[2026-08-13 15:42:13] [PASS] Verify Cart Count Increased - Passed
+[2026-08-13 15:42:13] [INFO] Wait Cart Update
+[2026-08-13 15:42:13] [PASS] Wait Cart Update - Passed
+[2026-08-13 15:42:13] [INFO] Open Cart
+[2026-08-13 15:42:15] [PASS] Open Cart
+[2026-08-13 15:42:15] [INFO] Click Clear Cart
+[2026-08-13 15:42:20] [PASS] Click Clear Cart
+[2026-08-13 15:42:20] [INFO] Confirm Clear Cart
+[2026-08-13 15:42:23] [PASS] Confirm Clear Cart
+[2026-08-13 15:42:23] [INFO] Verify Empty Cart Message
+[2026-08-13 15:42:24] [PASS] Verify Empty Cart Message - Passed
+[2026-08-13 15:42:24] [INFO] Verify Empty Cart Message Visible
+[2026-08-13 15:42:25] [PASS] Verify Empty Cart Message Visible - Passed
+[2026-08-13 15:42:25] [INFO] Verify Continue Shopping Button
+[2026-08-13 15:42:25] [PASS] Verify Continue Shopping Button - Passed
+[2026-08-13 15:42:25] [INFO] Click Continue Shopping
+[2026-08-13 15:42:28] [PASS] Click Continue Shopping
+[2026-08-13 15:42:28] [INFO] Get Current URL
+[2026-08-13 15:42:34] [PASS] Get Current URL - Passed
+[2026-08-13 15:42:34] [INFO] Verify Home URL
+[2026-08-13 15:42:34] [PASS] Verify Home URL - Passed
+[2026-08-13 15:42:34] [INFO] Close Browser
+[2026-08-13 15:42:35] [PASS] Close Browser - Passed
+[2026-08-13 15:42:35] [INFO] Open ZumraFood Website
+[2026-08-13 15:42:41] [PASS] Open ZumraFood Website - Passed
+[2026-08-13 15:42:41] [INFO] Load Login Cookies
+[2026-08-13 15:42:51] [PASS] Load Login Cookies - Passed
+[2026-08-13 15:42:51] [INFO] Refresh After Loading Cookies
+[2026-08-13 15:42:53] [PASS] Refresh After Loading Cookies - Passed
+[2026-08-13 15:42:53] [INFO] Wait For Home Page
+[2026-08-13 15:43:08] [PASS] Wait For Home Page - Passed
+[2026-08-13 15:43:08] [INFO] Get Cart Count Before
+[2026-08-13 15:43:10] [PASS] Get Cart Count Before - Passed
+[2026-08-13 15:43:10] [INFO] Scroll To Add Button
+[2026-08-13 15:43:11] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:43:11] [INFO] Wait After Scroll
+[2026-08-13 15:43:12] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:43:12] [INFO] Click Add To Cart
+[2026-08-13 15:43:12] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:43:12] [INFO] Wait After Add
+[2026-08-13 15:43:14] [PASS] Wait After Add - Passed
+[2026-08-13 15:43:14] [INFO] Scroll To Add Button
+[2026-08-13 15:43:15] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:43:15] [INFO] Wait After Scroll
+[2026-08-13 15:43:16] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:43:16] [INFO] Click Add To Cart
+[2026-08-13 15:43:16] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:43:16] [INFO] Wait After Add
+[2026-08-13 15:43:18] [PASS] Wait After Add - Passed
+[2026-08-13 15:43:18] [INFO] Scroll To Add Button
+[2026-08-13 15:43:18] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:43:18] [INFO] Wait After Scroll
+[2026-08-13 15:43:19] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:43:19] [INFO] Click Add To Cart
+[2026-08-13 15:43:19] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:43:19] [INFO] Wait After Add
+[2026-08-13 15:43:21] [PASS] Wait After Add - Passed
+[2026-08-13 15:43:21] [INFO] Get Cart Count After
+[2026-08-13 15:43:22] [PASS] Get Cart Count After - Passed
+[2026-08-13 15:43:22] [INFO] Verify Cart Count Increased
+[2026-08-13 15:43:22] [PASS] Verify Cart Count Increased - Passed
+[2026-08-13 15:43:22] [INFO] Wait Cart Update
+[2026-08-13 15:43:22] [PASS] Wait Cart Update - Passed
+[2026-08-13 15:43:22] [INFO] Open Cart
+[2026-08-13 15:43:24] [PASS] Open Cart
+[2026-08-13 15:43:25] [INFO] Get Cart Count Before Decrease
+[2026-08-13 15:43:26] [PASS] Get Cart Count Before Decrease - Passed
+[2026-08-13 15:43:26] [INFO] Wait Minus Button
+[2026-08-13 15:43:36] [PASS] Wait Minus Button - Passed
+[2026-08-13 15:43:36] [INFO] Click Minus Button
+[2026-08-13 15:43:36] [PASS] Click Minus Button - Passed
+[2026-08-13 15:43:36] [INFO] Wait Quantity Decrease
+[2026-08-13 15:43:37] [PASS] Wait Quantity Decrease - Passed
+[2026-08-13 15:43:37] [INFO] Wait Cart Update
+[2026-08-13 15:43:39] [PASS] Wait Cart Update - Passed
+[2026-08-13 15:43:39] [INFO] Get Cart Count After Decrease
+[2026-08-13 15:43:39] [PASS] Get Cart Count After Decrease - Passed
+[2026-08-13 15:43:39] [INFO] Verify Quantity Decreased
+[2026-08-13 15:43:39] [PASS] Verify Quantity Decreased - Passed
+[2026-08-13 15:43:39] [INFO] Close Browser
+[2026-08-13 15:43:40] [PASS] Close Browser - Passed
+[2026-08-13 15:43:40] [INFO] Open ZumraFood Website
+[2026-08-13 15:43:46] [PASS] Open ZumraFood Website - Passed
+[2026-08-13 15:43:46] [INFO] Load Login Cookies
+[2026-08-13 15:43:51] [PASS] Load Login Cookies - Passed
+[2026-08-13 15:43:51] [INFO] Refresh After Loading Cookies
+[2026-08-13 15:43:53] [PASS] Refresh After Loading Cookies - Passed
+[2026-08-13 15:43:53] [INFO] Wait After Login
+[2026-08-13 15:43:55] [PASS] Wait After Login - Passed
+[2026-08-13 15:43:55] [INFO] Get Cart Count Before
+[2026-08-13 15:43:59] [PASS] Get Cart Count Before - Passed
+[2026-08-13 15:44:07] [INFO] Scroll To Add Button
+[2026-08-13 15:44:07] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:44:07] [INFO] Wait After Scroll
+[2026-08-13 15:44:08] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:44:08] [INFO] Click Add To Cart
+[2026-08-13 15:44:09] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:44:09] [INFO] Wait After Add
+[2026-08-13 15:44:11] [PASS] Wait After Add - Passed
+[2026-08-13 15:44:11] [INFO] Scroll To Add Button
+[2026-08-13 15:44:11] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:44:11] [INFO] Wait After Scroll
+[2026-08-13 15:44:12] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:44:12] [INFO] Click Add To Cart
+[2026-08-13 15:44:12] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:44:12] [INFO] Wait After Add
+[2026-08-13 15:44:14] [PASS] Wait After Add - Passed
+[2026-08-13 15:44:14] [INFO] Scroll To Add Button
+[2026-08-13 15:44:15] [PASS] Scroll To Add Button - Passed
+[2026-08-13 15:44:15] [INFO] Wait After Scroll
+[2026-08-13 15:44:16] [PASS] Wait After Scroll - Passed
+[2026-08-13 15:44:16] [INFO] Click Add To Cart
+[2026-08-13 15:44:16] [PASS] Click Add To Cart - Passed
+[2026-08-13 15:44:16] [INFO] Wait After Add
+[2026-08-13 15:44:18] [PASS] Wait After Add - Passed
+[2026-08-13 15:44:18] [INFO] Get Cart Count After
+[2026-08-13 15:44:20] [PASS] Get Cart Count After - Passed
+[2026-08-13 15:44:20] [INFO] Verify Cart Count Increased
+[2026-08-13 15:44:20] [PASS] Verify Cart Count Increased - Passed
+[2026-08-13 15:44:20] [INFO] Wait Cart Update
+[2026-08-13 15:44:20] [PASS] Wait Cart Update - Passed
+[2026-08-13 15:44:20] [INFO] Open Cart
+[2026-08-13 15:44:22] [PASS] Open Cart
+[2026-08-13 15:44:22] [INFO] Get Cart Count Before Increase
+[2026-08-13 15:44:25] [PASS] Get Cart Count Before Increase - Passed
+[2026-08-13 15:44:25] [INFO] Scroll Plus Button
+[2026-08-13 15:44:25] [PASS] Scroll Plus Button - Passed
+[2026-08-13 15:44:25] [INFO] Click Plus Button
+[2026-08-13 15:44:25] [PASS] Click Plus Button - Passed
+[2026-08-13 15:44:25] [INFO] Wait Quantity Update
+[2026-08-13 15:44:27] [PASS] Wait Quantity Update - Passed
+[2026-08-13 15:44:27] [INFO] Verify Plus Button Clicked
+[2026-08-13 15:44:27] [PASS] Verify Plus Button Clicked - Passed
+[2026-08-13 15:44:27] [INFO] Wait Cart Update
+[2026-08-13 15:44:29] [PASS] Wait Cart Update - Passed
+[2026-08-13 15:44:29] [INFO] Get Cart Count After Increase
+[2026-08-13 15:44:29] [PASS] Get Cart Count After Increase - Passed
+[2026-08-13 15:44:29] [INFO] Verify Quantity Increased
+[2026-08-13 15:44:29] [PASS] Verify Quantity Increased - Passed
+[2026-08-13 15:44:29] [INFO] Close Browser
+[2026-08-13 15:44:30] [PASS] Close Browser - Passed

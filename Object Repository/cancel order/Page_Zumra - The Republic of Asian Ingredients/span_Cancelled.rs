@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Cancelled</name>
+   <tag></tag>
+   <elementGuidId>52e2fbcf-cd29-41cf-9d12-615ef3f44471</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>span.zf-order-list-card__status.font-weight-bold.status-cover.v-chip.v-chip--outlined.theme--light.v-size--small</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/main/div/div/div/div[2]/div/div/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>span >> internal:has-text=&quot;Cancelled&quot;i >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>6875bdd5-1c2e-4581-9ca6-81a2ef051c3b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>zf-order-list-card__status font-weight-bold status-cover v-chip v-chip--outlined theme--light v-size--small</value>
+      <webElementGuid>e96294bc-291e-4130-9869-c2664a914aaa</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+    Cancelled
+  </value>
+      <webElementGuid>ae5d427d-8923-4226-a371-38abafad7090</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;v-application--wrap&quot;]/main[@class=&quot;v-main&quot;]/div[@class=&quot;v-main__wrap&quot;]/div[@class=&quot;container px-0 px-md-5 py-5&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;px-8 px-md-10 col-lg-9 col-12&quot;]/div[@class=&quot;order-details-cover pt-3 pt-md-2&quot;]/div[@class=&quot;d-flex align-center justify-space-between&quot;]/span[@class=&quot;zf-order-list-card__status font-weight-bold status-cover v-chip v-chip--outlined theme--light v-size--small&quot;]</value>
+      <webElementGuid>159fc87b-3fcb-46d4-9e56-3ba41f10b60f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/main/div/div/div/div[2]/div/div/span</value>
+      <webElementGuid>73bd5f12-2b66-4284-b10b-2f2647b123cb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Back'])[1]/following::span[1]</value>
+      <webElementGuid>b6b9a92c-12cd-485f-93a9-364dc48f0804</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Logout'])[2]/following::span[3]</value>
+      <webElementGuid>9c4e7a1c-b848-4168-ae20-c56d9ee74c4b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Processing'])[1]/preceding::span[2]</value>
+      <webElementGuid>b05429cd-169d-48ec-876d-38a46076ad8e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//main/div/div/div/div[2]/div/div/span</value>
+      <webElementGuid>3396db09-61e5-4a8b-891b-ab931217f134</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+    Cancelled
+  ' or . = '
+    Cancelled
+  ')]</value>
+      <webElementGuid>c3cd3f1b-4add-4774-9253-d27ea659b0c6</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

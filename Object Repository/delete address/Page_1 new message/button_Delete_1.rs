@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_Delete_1</name>
+   <tag></tag>
+   <elementGuidId>ec110c24-4eee-494a-8d49-f37e1866ff18</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.primary.v-btn--rounded.v-btn.v-btn--has-bg.theme--dark</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' primary ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--has-bg ') and contains(concat(' ', normalize-space(@class), ' '), ' theme--dark ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value></value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>57363343-87da-41d7-a057-338e87f106c1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>14dd3954-4d65-4b81-a4ae-b1cf67129a57</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>rounded-100 mt-3 mt-md-0 text-white v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-0 v-size--small primary</value>
+      <webElementGuid>81739488-27e6-4477-91f6-5060e309fb96</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+          Delete
+        </value>
+      <webElementGuid>f2d0fc20-ba15-4322-a1c4-54c22f465459</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-ea7c8d0c0ed8e754daf1d7a7b9eec658</value>
+      <webElementGuid>15d298a9-5522-47bd-ae58-15620d4828e9</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' primary ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--has-bg ') and contains(concat(' ', normalize-space(@class), ' '), ' theme--dark ')]</value>
+      <webElementGuid>ac53983e-b5aa-4b7f-8ef4-e44ddbcd5788</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' primary ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--has-bg ') and contains(concat(' ', normalize-space(@class), ' '), ' theme--dark ')]</value>
+      <webElementGuid>dbbabccd-d25d-44cd-9633-cb400ac28200</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[@type = 'button' and (text() = '
+          Delete
+        ' or . = '
+          Delete
+        ')]</value>
+      <webElementGuid>7d2eb9c7-9de3-4ed9-bff2-30d2284f3cce</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

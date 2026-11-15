@@ -1,0 +1,74 @@
+[2026-08-10 14:42:50] [INFO] Open Browser
+[2026-08-10 14:42:56] [PASS] Open Browser - Passed
+[2026-08-10 14:42:56] [INFO] Open ZumraFood Website
+[2026-08-10 14:42:59] [PASS] Open ZumraFood Website - Passed
+[2026-08-10 14:42:59] [INFO] Load Saved Cookies
+[2026-08-10 14:43:03] [PASS] Load Saved Cookies - Passed
+[2026-08-10 14:43:03] [INFO] Refresh Page After Loading Cookies
+[2026-08-10 14:43:04] [PASS] Refresh Page After Loading Cookies - Passed
+[2026-08-10 14:43:04] [INFO] Test Started
+[2026-08-10 14:43:04] [PASS] Test Started - Passed
+[2026-08-10 14:43:04] [INFO] Open Profile Menu
+[2026-08-10 14:43:20] [PASS] Open Profile Menu
+[2026-08-10 14:43:20] [INFO] Wait For Profile Page
+[2026-08-10 14:43:22] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:43:22] [INFO] Wait For Profile Page
+[2026-08-10 14:43:25] [PASS] Wait For Profile Page - Passed
+[2026-08-10 14:43:25] [INFO] Get Current URL
+[2026-08-10 14:43:25] [PASS] Get Current URL - Passed
+[2026-08-10 14:43:25] [INFO] Verify Account Details URL
+[2026-08-10 14:43:25] [PASS] Verify Account Details URL - Passed
+[2026-08-10 14:43:25] [INFO] Open Zumra Points Tab
+[2026-08-10 14:43:28] [PASS] Open Zumra Points Tab
+[2026-08-10 14:43:28] [INFO] Wait For Zumra Points Tab
+[2026-08-10 14:43:30] [PASS] Wait For Zumra Points Tab - Passed
+[2026-08-10 14:43:30] [INFO] Get User Points - Attempt 1
+[2026-08-10 14:43:30] [PASS] Get User Points - Attempt 1 - Passed
+[2026-08-10 14:43:30] [INFO] Log User Points
+[2026-08-10 14:43:30] [PASS] Log User Points - Passed
+[2026-08-10 14:43:30] [INFO] Open Redeem Vouchers Tab
+[2026-08-10 14:43:30] [PASS] Open Redeem Vouchers Tab - Passed
+[2026-08-10 14:43:30] [INFO] Open Redeem Vouchers Tab
+[2026-08-10 14:43:34] [PASS] Open Redeem Vouchers Tab
+[2026-08-10 14:43:34] [INFO] Wait For Redeem Vouchers Tab
+[2026-08-10 14:43:36] [PASS] Wait For Redeem Vouchers Tab - Passed
+[2026-08-10 14:43:36] [INFO] Check Redeem Button State
+[2026-08-10 14:43:36] [PASS] Check Redeem Button State - Passed
+[2026-08-10 14:43:36] [INFO] Skip Redeem Vouchers Tab
+[2026-08-10 14:43:36] [PASS] Skip Redeem Vouchers Tab - Passed
+[2026-08-10 14:43:36] [INFO] Open Send to Wallet Tab
+[2026-08-10 14:43:36] [PASS] Open Send to Wallet Tab - Passed
+[2026-08-10 14:43:36] [INFO] Open Send to Wallet Tab
+[2026-08-10 14:43:39] [PASS] Open Send to Wallet Tab
+[2026-08-10 14:43:39] [INFO] Wait For Send to Wallet Tab
+[2026-08-10 14:43:41] [PASS] Wait For Send to Wallet Tab - Passed
+[2026-08-10 14:43:43] [INFO] Check Redeem Button State
+[2026-08-10 14:43:43] [PASS] Check Redeem Button State - Passed
+[2026-08-10 14:43:43] [INFO] Get Points Before Redemption
+[2026-08-10 14:43:43] [PASS] Get Points Before Redemption - Passed
+[2026-08-10 14:43:43] [INFO] Log Points Before Redemption
+[2026-08-10 14:43:43] [PASS] Log Points Before Redemption - Passed
+[2026-08-10 14:43:45] [INFO] Log Redeem Points
+[2026-08-10 14:43:45] [PASS] Log Redeem Points - Passed
+[2026-08-10 14:43:45] [INFO] Scroll To Redeem Button
+[2026-08-10 14:43:45] [PASS] Scroll To Redeem Button - Passed
+[2026-08-10 14:43:45] [INFO] Wait Before Redeem
+[2026-08-10 14:43:46] [PASS] Wait Before Redeem - Passed
+[2026-08-10 14:43:46] [INFO] Click Redeem Button
+[2026-08-10 14:43:46] [PASS] Click Redeem Button - Passed
+[2026-08-10 14:43:46] [INFO] Wait For Confirm Button
+[2026-08-10 14:43:47] [PASS] Wait For Confirm Button - Passed
+[2026-08-10 14:43:47] [INFO] Scroll To Confirm Button
+[2026-08-10 14:43:47] [PASS] Scroll To Confirm Button - Passed
+[2026-08-10 14:43:47] [INFO] Confirm Redemption
+[2026-08-10 14:43:50] [PASS] Confirm Redemption
+[2026-08-10 14:43:50] [INFO] Wait After Redemption
+[2026-08-10 14:43:53] [PASS] Wait After Redemption - Passed
+[2026-08-10 14:43:53] [INFO] Get Points After Redemption
+[2026-08-10 14:43:54] [PASS] Get Points After Redemption - Passed
+[2026-08-10 14:43:54] [INFO] Log Points After Redemption
+[2026-08-10 14:43:54] [PASS] Log Points After Redemption - Passed
+[2026-08-10 14:43:54] [INFO] Log Expected Points
+[2026-08-10 14:43:54] [PASS] Log Expected Points - Passed
+[2026-08-10 14:43:54] [INFO] Verify Points After Redemption
+[2026-08-10 14:43:54] [PASS] Verify Points After Redemption - Passed

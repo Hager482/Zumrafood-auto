@@ -1,0 +1,277 @@
+[2026-08-13 16:13:00] [INFO] Execution Started
+[2026-08-13 16:13:03] [INFO] Open ZumraFood Website
+[2026-08-13 16:13:12] [PASS] Open ZumraFood Website - Passed
+[2026-08-13 16:13:12] [INFO] Wait For Home Page
+[2026-08-13 16:13:17] [PASS] Wait For Home Page - Passed
+[2026-08-13 16:13:18] [INFO] Scroll To Footer Link
+[2026-08-13 16:13:25] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:13:25] [INFO] Click Footer Link
+[2026-08-13 16:13:31] [PASS] Click Footer Link
+[2026-08-13 16:13:31] [INFO] Wait For Page
+[2026-08-13 16:13:34] [PASS] Wait For Page - Passed
+[2026-08-13 16:13:34] [INFO] Get Current URL
+[2026-08-13 16:13:34] [PASS] Get Current URL - Passed
+[2026-08-13 16:13:34] [INFO] Verify URL
+[2026-08-13 16:13:34] [PASS] Verify URL - Passed
+[2026-08-13 16:13:34] [INFO] Get Window Title
+[2026-08-13 16:13:34] [PASS] Get Window Title - Passed
+[2026-08-13 16:13:34] [INFO] Verify Window Title
+[2026-08-13 16:13:34] [PASS] Verify Window Title - Passed
+[2026-08-13 16:13:34] [INFO] Verify Text Present
+[2026-08-13 16:13:35] [PASS] Verify Text Present - Passed
+[2026-08-13 16:13:35] [INFO] Log Result
+[2026-08-13 16:13:35] [PASS] Log Result - Passed
+[2026-08-13 16:13:35] [INFO] Navigate Back
+[2026-08-13 16:13:35] [PASS] Navigate Back - Passed
+[2026-08-13 16:13:35] [INFO] Wait After Back
+[2026-08-13 16:13:38] [PASS] Wait After Back - Passed
+[2026-08-13 16:13:38] [INFO] Scroll To Footer Link
+[2026-08-13 16:13:43] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:13:43] [INFO] Click Footer Link
+[2026-08-13 16:13:46] [PASS] Click Footer Link
+[2026-08-13 16:13:46] [INFO] Wait For Page
+[2026-08-13 16:13:49] [PASS] Wait For Page - Passed
+[2026-08-13 16:13:49] [INFO] Get Current URL
+[2026-08-13 16:13:49] [PASS] Get Current URL - Passed
+[2026-08-13 16:13:49] [INFO] Verify URL
+[2026-08-13 16:13:49] [PASS] Verify URL - Passed
+[2026-08-13 16:13:49] [INFO] Get Window Title
+[2026-08-13 16:13:49] [PASS] Get Window Title - Passed
+[2026-08-13 16:13:49] [INFO] Verify Window Title
+[2026-08-13 16:13:49] [PASS] Verify Window Title - Passed
+[2026-08-13 16:13:49] [INFO] Verify Text Present
+[2026-08-13 16:13:50] [PASS] Verify Text Present - Passed
+[2026-08-13 16:13:50] [INFO] Log Result
+[2026-08-13 16:13:50] [PASS] Log Result - Passed
+[2026-08-13 16:13:50] [INFO] Navigate Back
+[2026-08-13 16:13:50] [PASS] Navigate Back - Passed
+[2026-08-13 16:13:50] [INFO] Wait After Back
+[2026-08-13 16:13:53] [PASS] Wait After Back - Passed
+[2026-08-13 16:13:53] [INFO] Scroll To Footer Link
+[2026-08-13 16:13:56] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:13:56] [INFO] Click Footer Link
+[2026-08-13 16:13:59] [PASS] Click Footer Link
+[2026-08-13 16:13:59] [INFO] Wait For Page
+[2026-08-13 16:14:02] [PASS] Wait For Page - Passed
+[2026-08-13 16:14:02] [INFO] Get Current URL
+[2026-08-13 16:14:02] [PASS] Get Current URL - Passed
+[2026-08-13 16:14:02] [INFO] Verify URL
+[2026-08-13 16:14:02] [PASS] Verify URL - Passed
+[2026-08-13 16:14:02] [INFO] Get Window Title
+[2026-08-13 16:14:02] [PASS] Get Window Title - Passed
+[2026-08-13 16:14:02] [INFO] Verify Window Title
+[2026-08-13 16:14:02] [PASS] Verify Window Title - Passed
+[2026-08-13 16:14:02] [INFO] Verify Text Present
+[2026-08-13 16:14:03] [PASS] Verify Text Present - Passed
+[2026-08-13 16:14:03] [INFO] Log Result
+[2026-08-13 16:14:03] [PASS] Log Result - Passed
+[2026-08-13 16:14:03] [INFO] Navigate Back
+[2026-08-13 16:14:03] [PASS] Navigate Back - Passed
+[2026-08-13 16:14:03] [INFO] Wait After Back
+[2026-08-13 16:14:06] [PASS] Wait After Back - Passed
+[2026-08-13 16:14:06] [INFO] Scroll To Footer Link
+[2026-08-13 16:14:10] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:14:10] [INFO] Click Footer Link
+[2026-08-13 16:14:12] [PASS] Click Footer Link
+[2026-08-13 16:14:12] [INFO] Wait For Page
+[2026-08-13 16:14:15] [PASS] Wait For Page - Passed
+[2026-08-13 16:14:15] [INFO] Get Current URL
+[2026-08-13 16:14:16] [PASS] Get Current URL - Passed
+[2026-08-13 16:14:16] [INFO] Verify URL
+[2026-08-13 16:14:16] [PASS] Verify URL - Passed
+[2026-08-13 16:14:16] [INFO] Get Window Title
+[2026-08-13 16:14:16] [PASS] Get Window Title - Passed
+[2026-08-13 16:14:16] [INFO] Verify Window Title
+[2026-08-13 16:14:16] [PASS] Verify Window Title - Passed
+[2026-08-13 16:14:16] [INFO] Verify Text Present
+[2026-08-13 16:14:16] [PASS] Verify Text Present - Passed
+[2026-08-13 16:14:16] [INFO] Log Result
+[2026-08-13 16:14:16] [PASS] Log Result - Passed
+[2026-08-13 16:14:16] [INFO] Navigate Back
+[2026-08-13 16:14:16] [PASS] Navigate Back - Passed
+[2026-08-13 16:14:16] [INFO] Wait After Back
+[2026-08-13 16:14:19] [PASS] Wait After Back - Passed
+[2026-08-13 16:14:19] [INFO] Scroll To Footer Link
+[2026-08-13 16:14:23] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:14:23] [INFO] Click Footer Link
+[2026-08-13 16:14:26] [PASS] Click Footer Link
+[2026-08-13 16:14:26] [INFO] Wait For Page
+[2026-08-13 16:14:29] [PASS] Wait For Page - Passed
+[2026-08-13 16:14:29] [INFO] Get Current URL
+[2026-08-13 16:14:29] [PASS] Get Current URL - Passed
+[2026-08-13 16:14:29] [INFO] Verify URL
+[2026-08-13 16:14:29] [PASS] Verify URL - Passed
+[2026-08-13 16:14:29] [INFO] Get Window Title
+[2026-08-13 16:14:29] [PASS] Get Window Title - Passed
+[2026-08-13 16:14:29] [INFO] Verify Window Title
+[2026-08-13 16:14:29] [PASS] Verify Window Title - Passed
+[2026-08-13 16:14:29] [INFO] Verify Text Present
+[2026-08-13 16:14:30] [PASS] Verify Text Present - Passed
+[2026-08-13 16:14:30] [INFO] Log Result
+[2026-08-13 16:14:30] [PASS] Log Result - Passed
+[2026-08-13 16:14:30] [INFO] Navigate Back
+[2026-08-13 16:14:30] [PASS] Navigate Back - Passed
+[2026-08-13 16:14:30] [INFO] Wait After Back
+[2026-08-13 16:14:34] [PASS] Wait After Back - Passed
+[2026-08-13 16:14:34] [INFO] Scroll To Footer Link
+[2026-08-13 16:14:37] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:14:37] [INFO] Click Footer Link
+[2026-08-13 16:14:40] [PASS] Click Footer Link
+[2026-08-13 16:14:40] [INFO] Wait For Page
+[2026-08-13 16:14:43] [PASS] Wait For Page - Passed
+[2026-08-13 16:14:43] [INFO] Get Current URL
+[2026-08-13 16:14:43] [PASS] Get Current URL - Passed
+[2026-08-13 16:14:44] [INFO] Verify URL
+[2026-08-13 16:14:44] [PASS] Verify URL - Passed
+[2026-08-13 16:14:44] [INFO] Get Window Title
+[2026-08-13 16:14:44] [PASS] Get Window Title - Passed
+[2026-08-13 16:14:44] [INFO] Verify Window Title
+[2026-08-13 16:14:44] [PASS] Verify Window Title - Passed
+[2026-08-13 16:14:44] [INFO] Verify Text Present
+[2026-08-13 16:14:44] [PASS] Verify Text Present - Passed
+[2026-08-13 16:14:44] [INFO] Log Result
+[2026-08-13 16:14:44] [PASS] Log Result - Passed
+[2026-08-13 16:14:44] [INFO] Navigate Back
+[2026-08-13 16:14:44] [PASS] Navigate Back - Passed
+[2026-08-13 16:14:44] [INFO] Wait After Back
+[2026-08-13 16:14:47] [PASS] Wait After Back - Passed
+[2026-08-13 16:14:47] [INFO] Scroll To Footer Link
+[2026-08-13 16:14:51] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:14:51] [INFO] Click Footer Link
+[2026-08-13 16:14:54] [PASS] Click Footer Link
+[2026-08-13 16:14:54] [INFO] Wait For Page
+[2026-08-13 16:14:57] [PASS] Wait For Page - Passed
+[2026-08-13 16:14:57] [INFO] Get Current URL
+[2026-08-13 16:14:57] [PASS] Get Current URL - Passed
+[2026-08-13 16:14:57] [INFO] Verify URL
+[2026-08-13 16:14:57] [PASS] Verify URL - Passed
+[2026-08-13 16:14:57] [INFO] Get Window Title
+[2026-08-13 16:14:57] [PASS] Get Window Title - Passed
+[2026-08-13 16:14:57] [INFO] Verify Window Title
+[2026-08-13 16:14:57] [PASS] Verify Window Title - Passed
+[2026-08-13 16:14:57] [INFO] Verify Text Present
+[2026-08-13 16:14:58] [PASS] Verify Text Present - Passed
+[2026-08-13 16:14:58] [INFO] Log Result
+[2026-08-13 16:14:58] [PASS] Log Result - Passed
+[2026-08-13 16:14:58] [INFO] Navigate Back
+[2026-08-13 16:14:59] [PASS] Navigate Back - Passed
+[2026-08-13 16:14:59] [INFO] Wait After Back
+[2026-08-13 16:15:02] [PASS] Wait After Back - Passed
+[2026-08-13 16:15:02] [INFO] Scroll To Footer Link
+[2026-08-13 16:15:06] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:15:06] [INFO] Click Footer Link
+[2026-08-13 16:15:09] [PASS] Click Footer Link
+[2026-08-13 16:15:09] [INFO] Wait For Page
+[2026-08-13 16:15:12] [PASS] Wait For Page - Passed
+[2026-08-13 16:15:12] [INFO] Get Current URL
+[2026-08-13 16:15:12] [PASS] Get Current URL - Passed
+[2026-08-13 16:15:12] [INFO] Verify URL
+[2026-08-13 16:15:12] [PASS] Verify URL - Passed
+[2026-08-13 16:15:12] [INFO] Get Window Title
+[2026-08-13 16:15:12] [PASS] Get Window Title - Passed
+[2026-08-13 16:15:12] [INFO] Verify Window Title
+[2026-08-13 16:15:12] [PASS] Verify Window Title - Passed
+[2026-08-13 16:15:12] [INFO] Verify Text Present
+[2026-08-13 16:15:13] [PASS] Verify Text Present - Passed
+[2026-08-13 16:15:13] [INFO] Log Result
+[2026-08-13 16:15:13] [PASS] Log Result - Passed
+[2026-08-13 16:15:13] [INFO] Navigate Back
+[2026-08-13 16:15:13] [PASS] Navigate Back - Passed
+[2026-08-13 16:15:13] [INFO] Wait After Back
+[2026-08-13 16:15:16] [PASS] Wait After Back - Passed
+[2026-08-13 16:15:16] [INFO] Scroll To Footer Link
+[2026-08-13 16:15:20] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:15:20] [INFO] Click Footer Link
+[2026-08-13 16:15:23] [PASS] Click Footer Link
+[2026-08-13 16:15:23] [INFO] Wait For Page
+[2026-08-13 16:15:26] [PASS] Wait For Page - Passed
+[2026-08-13 16:15:26] [INFO] Get Current URL
+[2026-08-13 16:15:26] [PASS] Get Current URL - Passed
+[2026-08-13 16:15:26] [INFO] Verify URL
+[2026-08-13 16:15:26] [PASS] Verify URL - Passed
+[2026-08-13 16:15:26] [INFO] Get Window Title
+[2026-08-13 16:15:26] [PASS] Get Window Title - Passed
+[2026-08-13 16:15:26] [INFO] Verify Window Title
+[2026-08-13 16:15:26] [PASS] Verify Window Title - Passed
+[2026-08-13 16:15:26] [INFO] Verify Text Present
+[2026-08-13 16:15:27] [PASS] Verify Text Present - Passed
+[2026-08-13 16:15:27] [INFO] Log Result
+[2026-08-13 16:15:27] [PASS] Log Result - Passed
+[2026-08-13 16:15:27] [INFO] Navigate Back
+[2026-08-13 16:15:27] [PASS] Navigate Back - Passed
+[2026-08-13 16:15:27] [INFO] Wait After Back
+[2026-08-13 16:15:30] [PASS] Wait After Back - Passed
+[2026-08-13 16:15:30] [INFO] Scroll To Footer Link
+[2026-08-13 16:15:33] [PASS] Scroll To Footer Link - Passed
+[2026-08-13 16:15:33] [INFO] Click Footer Link
+[2026-08-13 16:15:36] [PASS] Click Footer Link
+[2026-08-13 16:15:36] [INFO] Wait For Page
+[2026-08-13 16:15:39] [PASS] Wait For Page - Passed
+[2026-08-13 16:15:39] [INFO] Get Current URL
+[2026-08-13 16:15:39] [PASS] Get Current URL - Passed
+[2026-08-13 16:15:39] [INFO] Verify URL
+[2026-08-13 16:15:39] [PASS] Verify URL - Passed
+[2026-08-13 16:15:39] [INFO] Get Window Title
+[2026-08-13 16:15:39] [PASS] Get Window Title - Passed
+[2026-08-13 16:15:39] [INFO] Verify Window Title
+[2026-08-13 16:15:39] [PASS] Verify Window Title - Passed
+[2026-08-13 16:15:39] [INFO] Verify Text Present
+[2026-08-13 16:15:39] [PASS] Verify Text Present - Passed
+[2026-08-13 16:15:39] [INFO] Log Result
+[2026-08-13 16:15:39] [PASS] Log Result - Passed
+[2026-08-13 16:15:39] [INFO] Navigate Back
+[2026-08-13 16:15:39] [PASS] Navigate Back - Passed
+[2026-08-13 16:15:39] [INFO] Wait After Back
+[2026-08-13 16:15:42] [PASS] Wait After Back - Passed
+[2026-08-13 16:15:42] [INFO] Close Browser
+[2026-08-13 16:15:45] [PASS] Close Browser - Passed
+[2026-08-13 16:15:46] [INFO] Open ZumraFood Website
+[2026-08-13 16:15:53] [PASS] Open ZumraFood Website - Passed
+[2026-08-13 16:15:53] [INFO] Scroll To Facebook Icon
+[2026-08-13 16:16:04] [PASS] Scroll To Facebook Icon - Passed
+[2026-08-13 16:16:04] [INFO] Click Facebook Icon
+[2026-08-13 16:16:09] [PASS] Click Facebook Icon
+[2026-08-13 16:16:09] [INFO] Wait For Facebook Page
+[2026-08-13 16:16:12] [PASS] Wait For Facebook Page - Passed
+[2026-08-13 16:16:12] [INFO] Switch To Facebook Tab
+[2026-08-13 16:16:13] [PASS] Switch To Facebook Tab - Passed
+[2026-08-13 16:16:13] [INFO] Get Facebook URL
+[2026-08-13 16:16:15] [PASS] Get Facebook URL - Passed
+[2026-08-13 16:16:15] [INFO] Verify Facebook URL
+[2026-08-13 16:16:15] [PASS] Verify Facebook URL - Passed
+[2026-08-13 16:16:15] [INFO] Close Facebook Tab
+[2026-08-13 16:16:16] [PASS] Close Facebook Tab - Passed
+[2026-08-13 16:16:16] [INFO] Switch Back To Main Tab
+[2026-08-13 16:16:16] [PASS] Switch Back To Main Tab - Passed
+[2026-08-13 16:16:16] [INFO] Click Instagram Icon
+[2026-08-13 16:16:19] [PASS] Click Instagram Icon
+[2026-08-13 16:16:19] [INFO] Wait For Instagram Page
+[2026-08-13 16:16:29] [PASS] Wait For Instagram Page - Passed
+[2026-08-13 16:16:29] [INFO] Switch To Instagram Tab
+[2026-08-13 16:16:29] [PASS] Switch To Instagram Tab - Passed
+[2026-08-13 16:16:29] [INFO] Wait For Instagram Page Load
+[2026-08-13 16:16:29] [PASS] Wait For Instagram Page Load - Passed
+[2026-08-13 16:16:29] [INFO] Get Instagram URL
+[2026-08-13 16:16:29] [PASS] Get Instagram URL - Passed
+[2026-08-13 16:16:29] [INFO] Verify Instagram URL
+[2026-08-13 16:16:29] [PASS] Verify Instagram URL - Passed
+[2026-08-13 16:16:29] [INFO] Close Instagram Tab
+[2026-08-13 16:16:29] [PASS] Close Instagram Tab - Passed
+[2026-08-13 16:16:29] [INFO] Switch Back To Main Tab
+[2026-08-13 16:16:29] [PASS] Switch Back To Main Tab - Passed
+[2026-08-13 16:16:29] [INFO] Click TikTok Icon
+[2026-08-13 16:16:32] [PASS] Click TikTok Icon
+[2026-08-13 16:16:32] [INFO] Wait For TikTok Page
+[2026-08-13 16:16:35] [PASS] Wait For TikTok Page - Passed
+[2026-08-13 16:16:35] [INFO] Switch To TikTok Tab
+[2026-08-13 16:16:35] [PASS] Switch To TikTok Tab - Passed
+[2026-08-13 16:16:35] [INFO] Get TikTok URL
+[2026-08-13 16:16:35] [PASS] Get TikTok URL - Passed
+[2026-08-13 16:16:35] [INFO] Verify TikTok URL
+[2026-08-13 16:16:35] [PASS] Verify TikTok URL - Passed
+[2026-08-13 16:16:35] [INFO] Close TikTok Tab
+[2026-08-13 16:16:35] [PASS] Close TikTok Tab - Passed
+[2026-08-13 16:16:36] [INFO] Switch Back To Main Tab
+[2026-08-13 16:16:36] [PASS] Switch Back To Main Tab - Passed
+[2026-08-13 16:16:36] [INFO] Close Browser
+[2026-08-13 16:16:36] [PASS] Close Browser - Passed

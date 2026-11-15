@@ -1,0 +1,21 @@
+[2026-11-15 14:21:00] [INFO] Open ZumraFood Website
+[2026-11-15 14:21:10] [PASS] Open ZumraFood Website - Passed
+[2026-11-15 14:21:10] [INFO] Comment
+[2026-11-15 14:21:10] [PASS] Comment - Passed
+[2026-11-15 14:21:10] [INFO] Wait For Login Button
+[2026-11-15 14:21:17] [PASS] Wait For Login Button - Passed
+[2026-11-15 14:21:17] [INFO] Click Login Button
+[2026-11-15 14:21:21] [PASS] Click Login Button
+[2026-11-15 14:21:21] [INFO] Wait For Phone Field
+[2026-11-15 14:21:23] [PASS] Wait For Phone Field - Passed
+[2026-11-15 14:21:23] [INFO] Enter Phone Number
+[2026-11-15 14:21:24] [PASS] Enter Phone Number - Passed
+[2026-11-15 14:21:24] [INFO] Wait For Continue Button
+[2026-11-15 14:21:25] [PASS] Wait For Continue Button - Passed
+[2026-11-15 14:21:25] [INFO] Click Continue
+[2026-11-15 14:21:27] [PASS] Click Continue
+[2026-11-15 14:21:27] [INFO] Wait For OTP Fields
+[2026-11-15 14:21:48] [PASS] Wait For OTP Fields - Passed
+[2026-11-15 14:21:48] [INFO] Comment
+[2026-11-15 14:21:48] [PASS] Comment - Passed
+[2026-11-15 14:21:48] [INFO] Enter OTP Digit 1

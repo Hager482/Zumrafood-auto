@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Welcome</name>
+   <tag></tag>
+   <elementGuidId>a655d6ba-884a-471c-927c-c70c0d61c34b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.v-btn--router[href=&quot;\/en\/my-account\/details\/account-details&quot;] .header-action-subtext</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//a[@href='/en/my-account/details/account-details']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>0e50a621-71f7-4b56-8050-a0b3dca3b74e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>grey-text header-action-subtext</value>
+      <webElementGuid>d09f6f57-133d-417d-9ccb-9a46bbadc896</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value> Welcome </value>
+      <webElementGuid>dd1123fe-4eeb-46b3-9f5f-43cd8e8eddab</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-07e888b4c8e0a2fb2c9a8de6f7be4ef7</value>
+      <webElementGuid>f3ebff7f-b310-4a4e-82a2-9b593b6b71ac</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--router ') and (@href = '/en/my-account/details/account-details')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' header-action-subtext ')]</value>
+      <webElementGuid>1d628791-c42d-4ca7-907a-471873f209c0</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--router ') and (@href = '/en/my-account/details/account-details')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' header-action-subtext ')]</value>
+      <webElementGuid>6a2630ac-51f9-4f68-8f75-f353334375eb</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = ' Welcome ' or . = ' Welcome ')]</value>
+      <webElementGuid>72a7fb73-7f72-4fc3-aecd-674bb6e0f5b4</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

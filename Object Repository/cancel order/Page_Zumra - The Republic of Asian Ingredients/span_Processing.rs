@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Processing</name>
+   <tag></tag>
+   <elementGuidId>2ade5491-23e4-4dc3-84a7-0b6c1d89e0e3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>div.d-flex.align-center > span.zf-order-list-card__status.v-chip.v-chip--outlined.theme--light.v-size--small</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='app']/div/main/div/div/div/div[2]/div/div/div[2]/div/div/div/div[2]/div/span</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>span >> internal:has-text=&quot;Processing&quot;i >> nth=2</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>1595baf8-1a2c-4ef5-b197-1cacf6a7e86a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>zf-order-list-card__status v-chip v-chip--outlined theme--light v-size--small</value>
+      <webElementGuid>c8fd154c-bade-4854-82d5-2c6826a21938</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+                Processing
+              </value>
+      <webElementGuid>12d0f66c-886a-451a-b13a-e1ca367b36e2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;app&quot;)/div[@class=&quot;v-application--wrap&quot;]/main[@class=&quot;v-main&quot;]/div[@class=&quot;v-main__wrap&quot;]/div[@class=&quot;container px-0 px-md-5 py-5&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;px-8 px-md-10 col-lg-9 col-12&quot;]/div[1]/div[@class=&quot;row&quot;]/div[@class=&quot;col col-12&quot;]/div[@class=&quot;row&quot;]/div[@class=&quot;col col-12&quot;]/div[@class=&quot;zf-order-list-card mb-4&quot;]/div[@class=&quot;zf-order-list-card__top zf-order-list-card__top--desktop&quot;]/div[@class=&quot;d-flex align-center&quot;]/span[@class=&quot;zf-order-list-card__status v-chip v-chip--outlined theme--light v-size--small&quot;]</value>
+      <webElementGuid>da661fbc-2f00-46c2-b882-584d63777d07</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='app']/div/main/div/div/div/div[2]/div/div/div[2]/div/div/div/div[2]/div/span</value>
+      <webElementGuid>ea884ce9-dd26-463c-b40f-d5ee1ed9de0f</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Processing'])[1]/following::span[1]</value>
+      <webElementGuid>2b5452ed-b6f3-470a-ad70-1fe405200cd4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Order Number : #140891050341'])[1]/following::span[3]</value>
+      <webElementGuid>6d334d98-beb1-4d45-9f65-d3722d2aeaba</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='On Wednesday, April 15, 2026'])[1]/preceding::span[2]</value>
+      <webElementGuid>ad4a34ce-deca-4d61-a6e1-c9e8afbd1044</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[2]/div/div/div/div[2]/div/span</value>
+      <webElementGuid>7439e35d-6e11-4ae0-a22f-fa14123633f0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = '
+                Processing
+              ' or . = '
+                Processing
+              ')]</value>
+      <webElementGuid>512ebeee-3bd8-42c6-b800-06545f2383be</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

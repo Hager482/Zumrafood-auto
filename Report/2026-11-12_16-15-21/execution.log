@@ -1,0 +1,40 @@
+[2026-11-12 16:15:23] [INFO] Open ZumraFood Website
+[2026-11-12 16:15:32] [PASS] Open ZumraFood Website - Passed
+[2026-11-12 16:15:32] [INFO] Comment
+[2026-11-12 16:15:32] [PASS] Comment - Passed
+[2026-11-12 16:15:32] [INFO] Wait For Login Button
+[2026-11-12 16:15:38] [PASS] Wait For Login Button - Passed
+[2026-11-12 16:15:38] [INFO] Click Login Button
+[2026-11-12 16:15:41] [PASS] Click Login Button
+[2026-11-12 16:15:41] [INFO] Wait For Phone Field
+[2026-11-12 16:15:43] [PASS] Wait For Phone Field - Passed
+[2026-11-12 16:15:43] [INFO] Enter Phone Number
+[2026-11-12 16:15:45] [PASS] Enter Phone Number - Passed
+[2026-11-12 16:15:45] [INFO] Wait For Continue Button
+[2026-11-12 16:15:45] [PASS] Wait For Continue Button - Passed
+[2026-11-12 16:15:45] [INFO] Click Continue
+[2026-11-12 16:15:48] [PASS] Click Continue
+[2026-11-12 16:15:48] [INFO] Wait For OTP Fields
+[2026-11-12 16:15:50] [PASS] Wait For OTP Fields - Passed
+[2026-11-12 16:15:50] [INFO] Comment
+[2026-11-12 16:15:50] [PASS] Comment - Passed
+[2026-11-12 16:15:50] [INFO] Enter OTP Digit 1
+[2026-11-12 16:15:51] [PASS] Enter OTP Digit 1 - Passed
+[2026-11-12 16:15:51] [INFO] Enter OTP Digit 2
+[2026-11-12 16:15:52] [PASS] Enter OTP Digit 2 - Passed
+[2026-11-12 16:15:52] [INFO] Enter OTP Digit 3
+[2026-11-12 16:15:53] [PASS] Enter OTP Digit 3 - Passed
+[2026-11-12 16:15:53] [INFO] Enter OTP Digit 4
+[2026-11-12 16:15:54] [PASS] Enter OTP Digit 4 - Passed
+[2026-11-12 16:15:54] [INFO] Wait For Submit Button
+[2026-11-12 16:15:54] [PASS] Wait For Submit Button - Passed
+[2026-11-12 16:15:54] [INFO] Submit OTP
+[2026-11-12 16:15:57] [PASS] Submit OTP
+[2026-11-12 16:15:57] [INFO] Wait For Home Page
+[2026-11-12 16:15:58] [PASS] Wait For Home Page - Passed
+[2026-11-12 16:15:58] [INFO] Comment
+[2026-11-12 16:15:58] [PASS] Comment - Passed
+[2026-11-12 16:15:58] [INFO] Wait For Home Page
+[2026-11-12 16:15:58] [PASS] Wait For Home Page - Passed
+[2026-11-12 16:15:58] [INFO] Get Cart Count Before
+[2026-11-12 16:16:13] [FAIL] Get Cart Count Before - Failed
