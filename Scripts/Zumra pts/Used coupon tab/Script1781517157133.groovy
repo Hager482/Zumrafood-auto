@@ -90,8 +90,7 @@ TestObject zumraTab = new TestObject()
 zumraTab.addProperty(
 "xpath",
 ConditionType.EQUALS,
-"//span[normalize-space()='Zumra Points']" +
-"/ancestor::div[contains(@class,'profile-tabs__tab')]"
+"//span[normalize-space()='Zumra Points']/ancestor::div[contains(@class,'profile-tabs__tab')]"
 )
 
 UIActions.click(zumraTab)
@@ -103,7 +102,7 @@ TestObject couponsTab = new TestObject()
 couponsTab.addProperty(
 "xpath",
 ConditionType.EQUALS,
-"//div[@role='tab' and normalize-space()='Coupons']"
+"//button[@role='tab' and normalize-space()='Coupons']"
 )
 
 UIActions.click(couponsTab)
@@ -116,45 +115,49 @@ UIActions.comment(
 
 // ================= GET COUPON CODE AND TITLE =================
 
-TestObject couponCodeTitle = new TestObject()
+// =====================================================
+// GET COUPON CODE
+// =====================================================
 
-couponCodeTitle.addProperty(
-"xpath",
-ConditionType.EQUALS,
-"//span[@class='coupon-code' and @title][1]"
+TestObject couponCodeElement = new TestObject()
+
+couponCodeElement.addProperty(
+    "xpath",
+    ConditionType.EQUALS,
+    "//button[contains(@class,'points-coupons__code--desktop')]"
 )
 
-UIActions.waitForElementPresent(
-couponCodeTitle,
-10
-)
+UIActions.waitForElementPresent(couponCodeElement, 10)
 
-String couponCode =
-UIActions.getAttribute(
-couponCodeTitle,
-"title"
+String couponCode = UIActions.getAttribute(
+    couponCodeElement,
+    "title"
 ).trim()
 
 UIActions.comment(
-"✓ Found Coupon Code: ${couponCode}"
+    "Found Coupon Code: ${couponCode}"
 )
 
-// Get coupon TITLE
+// =====================================================
+// GET COUPON TITLE
+// =====================================================
+
 TestObject couponTitleElement = new TestObject()
 
 couponTitleElement.addProperty(
-"xpath",
-ConditionType.EQUALS,
-"(//div[@class='v-list-item__title']//span)[16]"
+    "xpath",
+    ConditionType.EQUALS,
+    "//p[contains(@class,'points-coupons__title')]"
 )
 
-String couponTitle =
-UIActions.getText(
-couponTitleElement
+UIActions.waitForElementPresent(couponTitleElement, 10)
+
+String couponTitle = UIActions.getText(
+    couponTitleElement
 ).trim()
 
 UIActions.comment(
-"✓ Found Coupon Title: ${couponTitle}"
+    "Found Coupon Title: ${couponTitle}"
 )
 
 // ================= CLICK COPY BUTTON =================
@@ -164,7 +167,7 @@ TestObject copyButton = new TestObject()
 copyButton.addProperty(
 "xpath",
 ConditionType.EQUALS,
-"(//button[@type='button'])[32]"
+"//button[contains(@class,'points-coupons__code--desktop')]"
 )
 
 UIActions.scrollToElement(
@@ -237,7 +240,7 @@ TestObject usedCoupons = new TestObject()
 usedCoupons.addProperty(
 "xpath",
 ConditionType.EQUALS,
-"(//button[.//span[normalize-space()='Used']])[2]"
+"//button[normalize-space()='Used']"
 )
 
 UIActions.waitForElementClickable(
@@ -256,12 +259,10 @@ UIActions.comment(
 TestObject usedCouponTitle = new TestObject()
 
 usedCouponTitle.addProperty(
-"xpath",
-ConditionType.EQUALS,
-"//div[@class='v-list-item__title']//span" +
-"[normalize-space()='${couponTitle}']"
+    "xpath",
+    ConditionType.EQUALS,
+    "//div[contains(@class,'points-coupons__item')]//p[contains(@class,'points-coupons__title') and normalize-space()='${couponTitle}']"
 )
-
 boolean couponInUsed =
 UIActions.verifyElementPresent(
 usedCouponTitle,
@@ -332,11 +333,10 @@ UIActions.comment(
 TestObject availableCouponCode = new TestObject()
 
 availableCouponCode.addProperty(
-"xpath",
-ConditionType.EQUALS,
-"//span[@class='coupon-code' and @title='${couponCode}']"
+    "xpath",
+    ConditionType.EQUALS,
+    "//div[contains(@class,'points-coupons__item')]//button[contains(@class,'points-coupons__code--desktop') and @title='${couponCode}']"
 )
-
 boolean couponBackInAvailable =
 UIActions.verifyElementPresent(
 availableCouponCode,

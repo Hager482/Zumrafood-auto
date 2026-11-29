@@ -10,6 +10,7 @@ import java.io.File
 import framework.ReportMetadata
 
 import org.openqa.selenium.Keys
+import org.openqa.selenium.WebElement
 
 
 ReportMetadata.set(
@@ -60,127 +61,240 @@ CustomKeywords.'actions.CartActions.addRandomItemsAndVerifyCart'(
 
 UIActions.comment("🛒 START ORDER FLOW")
 
+
 UIActions.click(findTestObject('Cart empty/Page_Zumra - The Republic of Asian Ingredients/img_img'))
 
-TestObject checkoutBtn = findTestObject('cancel order/Page_1 new message/button_Proceed To Checkout')
+   
+// ===== FIRST PROCEED TO CHECKOUT: CART → CHECKOUT =====
 
-UIActions.executeJavaScript("""
-    document.querySelectorAll('iframe').forEach(function(f){
-        f.style.display='none';
-        f.style.pointerEvents='none';
-        f.style.visibility='hidden';
-    });
-""", null)
-
-UIActions.waitForElementClickable(checkoutBtn, 20)
-UIActions.click(checkoutBtn)
-
-boolean isToday = false
-
-TestObject todayBtn = new TestObject()
-todayBtn.addProperty(
-    "xpath",
-    ConditionType.EQUALS,
-    "//div[@role='option'][contains(.,'Today Delivery')]"
+TestObject proceedBtn = findTestObject(
+	'cancel order/Page_1 new message/button_Proceed To Checkout'
 )
 
-if (UIActions.verifyElementPresent(todayBtn, 5) &&
-    UIActions.verifyElementClickable(todayBtn)) {
+UIActions.waitForElementPresent(proceedBtn, 10)
 
-    try {
-        UIActions.waitForElementClickable(todayBtn, 5)
-        UIActions.click(todayBtn)
+WebElement proceedElement = UIActions.findWebElement(proceedBtn, 10)
 
-        isToday = true
-        UIActions.comment("✅ Today Delivery selected")
+// Scroll to button
+UIActions.executeJavaScript(
+	"arguments[0].scrollIntoView({block: 'center'});",
+	[proceedElement]
+)
 
-    } catch (Exception e) {
-        UIActions.comment("⚠️ Today exists but not clickable")
-    }
-}
+UIActions.delay(2)
 
-if (!isToday) {
+// Click using JavaScript (diagnostic workaround)
+UIActions.executeJavaScript(
+	"arguments[0].click();",
+	[proceedElement]
+)
 
-    UIActions.comment("⚠️ Today unavailable → selecting Schedule")
+// Verify checkout opened
+TestObject todayDelivery = new TestObject()
 
-    TestObject schedule = new TestObject()
-    schedule.addProperty(
-        "xpath",
-        ConditionType.EQUALS,
-        "//div[@role='option'][contains(.,'Schedule')]"
-    )
+todayDelivery.addProperty(
+	"xpath",
+	ConditionType.EQUALS,
+	"//div[@role='option' and .//div[contains(text(),'Today Delivery')]]"
+)
 
-    UIActions.waitForElementClickable(schedule, 10)
-    UIActions.click(schedule)
+assert UIActions.verifyElementPresent(todayDelivery, 10) :
+	"Checkout page did not open"
 
-    TestObject date = new TestObject()
-    date.addProperty(
-        "xpath",
-        ConditionType.EQUALS,
-        "(//div[contains(@class,'v-date-picker-table')]//button[not(@disabled)])[1]"
-    )
+UIActions.comment("Checkout page opened successfully")
+		// ===== FIRST PROCEED TO CHECKOUT: CART → CHECKOUT =====
 
-    UIActions.waitForElementClickable(date, 10)
-    UIActions.click(date)
+		UIActions.scrollToElement(
+			findTestObject('cancel order/Page_1 new message/div_Today Delivery'), 10
+		)
 
-    TestObject slot = new TestObject()
-    slot.addProperty(
-        "xpath",
-        ConditionType.EQUALS,
-        "(//div[@role='option' and not(contains(@class,'disabled'))])[1]"
-    )
+		boolean isTodaySelected = false
 
-    UIActions.waitForElementClickable(slot, 10)
-    UIActions.click(slot)
+		// ===== TODAY DELIVERY =====
 
-    TestObject continueBtn = new TestObject()
-    continueBtn.addProperty(
-        "xpath",
-        ConditionType.EQUALS,
-        "//button[.//span[normalize-space()='Continue']]"
-    )
+		TestObject today = new TestObject()
 
-    UIActions.waitForElementClickable(continueBtn, 10)
-    UIActions.click(continueBtn)
+		today.addProperty("xpath", ConditionType.EQUALS,
+			"//div[@role='option' and .//div[contains(text(),'Today Delivery')]]")
 
-    UIActions.comment("✅ Schedule Delivery selected")
-}
+		boolean todayAvailable =
+			UIActions.verifyElementPresent(today, 3) &&
+			UIActions.verifyElementClickable(today)
 
-UIActions.click(findTestObject('cancel order/Page_1 new message/button_Proceed To Checkout'))
+		if (todayAvailable) {
+
+			UIActions.comment("✅ Today Delivery selected")
+
+			UIActions.click(today)
+
+			isTodaySelected = true
+
+		} else {
+
+			UIActions.comment("⚠️ Today disabled → Schedule Delivery")
+
+			// ===== SCHEDULE DELIVERY =====
+
+			TestObject schedule = new TestObject()
+
+			schedule.addProperty("xpath", ConditionType.EQUALS,
+				"//div[@role='option' and .//div[contains(text(),'Schedule Delivery')]]")
+
+			UIActions.click(schedule)
+
+			// ===== SELECT FIRST AVAILABLE CALENDAR DATE ONLY =====
+
+			TestObject dateObj = new TestObject()
+
+			dateObj.addProperty("xpath", ConditionType.EQUALS,
+				"(//div[contains(@class,'v-date-picker-month__day')]/button[not(@disabled) and not(contains(@class,'v-btn--disabled'))])[1]"
+			)
+
+			WebElement firstAvailableDate = UIActions.findWebElement(dateObj, 10)
+
+			assert firstAvailableDate != null :
+				"No available scheduled delivery date found"
+
+			String selectedDate = firstAvailableDate.getAttribute("aria-label")
+
+			UIActions.comment("📅 Selecting first available date: " + selectedDate)
+
+			firstAvailableDate.click()
+
+			UIActions.delay(2)
+
+			UIActions.comment("✅ Scheduled delivery date selected")
+
+			// ===== OLD DATE + TIME SLOT FLOW (KEEP FOR FUTURE USE) =====
+
+			/*
+			TestObject dateObj = new TestObject()
+
+			dateObj.addProperty("xpath", ConditionType.EQUALS,
+				"//div[contains(@class,'v-date-picker-table')]//button[not(@disabled)]"
+			)
+
+			List<WebElement> dates = UIActions.findWebElements(dateObj, 10)
+
+			boolean booked = false
+
+			for (WebElement date : dates) {
+
+				String dateText = date.getText()
+
+				if (dateText == null || !dateText.isNumber()) {
+					continue
+				}
+
+				UIActions.comment("📅 Trying date: " + dateText)
+
+				date.click()
+
+				UIActions.delay(2)
+
+				TestObject slotObj = new TestObject()
+
+				slotObj.addProperty("xpath", ConditionType.EQUALS,
+					"//div[@role='listbox']//div[@role='option' and not(contains(@class,'disabled'))]"
+				)
+
+				List<WebElement> slots = UIActions.findWebElements(slotObj, 5)
+
+				for (WebElement slot : slots) {
+
+					String label = slot.getText()
+
+					if (label.contains("Morning") ||
+						label.contains("Afternoon") ||
+						label.contains("Evening")) {
+
+						UIActions.comment("⏰ Selected slot: " + label + " on " + dateText)
+
+						slot.click()
+
+						booked = true
+
+						break
+					}
+				}
+
+				if (booked) {
+					break
+				}
+			}
+			*/
+
+		}
+
+		// ===== SECOND PROCEED TO CHECKOUT: CHECKOUT → PAYMENT =====
+
+		if (isTodaySelected) {
+
+			UIActions.comment("➡️ Today Delivery → Proceed to Payment")
+
+		} else {
+
+			UIActions.comment("➡️ Schedule Delivery → Date only → Proceed to Payment")
+
+			// ===== OLD CONTINUE FLOW (KEEP FOR FUTURE USE) =====
+
+			/*
+			UIActions.comment("➡️ Schedule → Continue → Checkout")
+
+			TestObject continueBtn = new TestObject()
+
+			continueBtn.addProperty("xpath", ConditionType.EQUALS,
+				"//button[.//span[normalize-space()='Continue']]"
+			)
+
+			UIActions.click(continueBtn)
+			*/
+		}
+
+		// Both delivery options proceed to payment
+
+		UIActions.click(
+			findTestObject('cancel order/Page_1 new message/button_Proceed To Checkout')
+		)
+
+		// ===== PLACE ORDER =====
 
 UIActions.delay(3)
 
-TestObject walletToggle = new TestObject()
+TestObject walletToggle = new TestObject('walletToggle')
 walletToggle.addProperty(
     "xpath",
     ConditionType.EQUALS,
-    "//input[@role='switch']"
+    "//div[contains(@class,'v-switch')]//input[@type='checkbox']"
 )
 
 if (UIActions.verifyElementPresent(walletToggle, 5)) {
 
-    String isChecked = UIActions.getAttribute(walletToggle, "aria-checked")
+    WebElement walletElement = UIActions.findWebElement(walletToggle, 5)
 
-    if (isChecked == "true") {
+    if (walletElement.isSelected()) {
 
         UIActions.comment("⚠️ Wallet is enabled → disabling it")
 
-        UIActions.click(walletToggle)
-
-        UIActions.delay(1)
-
-        UIActions.verifyEqual(
-            UIActions.getAttribute(walletToggle, "aria-checked"),
-            "false"
+        TestObject walletClick = new TestObject('walletClick')
+        walletClick.addProperty(
+            "xpath",
+            ConditionType.EQUALS,
+            "//div[contains(@class,'v-switch')]//div[contains(@class,'v-selection-control__input')]"
         )
 
-    } else {
+        UIActions.click(walletClick)
+        UIActions.delay(1)
 
+        WebElement updatedWallet = UIActions.findWebElement(walletToggle, 5)
+
+        UIActions.verifyEqual(updatedWallet.isSelected(), false)
+
+    } else {
         UIActions.comment("✅ Wallet already disabled")
     }
 
 } else {
-
     UIActions.comment("ℹ️ Wallet toggle not found on checkout page")
 }
 
@@ -270,3 +384,8 @@ UIActions.waitForElementVisible(decline, 20)
 UIActions.comment("✅ Payment declined message displayed")
 
 UIActions.closeBrowser()
+
+
+
+
+

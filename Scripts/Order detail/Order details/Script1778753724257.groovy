@@ -65,7 +65,7 @@ UIActions.comment(
 )
 
 UIActions.click(
-	findTestObject('delete address/Page_Login  Zumra - The Republic of Asian I_bb4b1d/span_Welcome'),
+	findTestObject('add to fav/Page_1 new message/span_Welcome'),
 	"Click Welcome"
 )
 
@@ -99,7 +99,7 @@ UIActions.comment(
 )
 
 TestObject orderArrow = makeTO(
-	"//div[contains(@class,'zf-order-list-card__arrow')]"
+	"//button[contains(@class,'zf-order-list-card__details-btn')]"
 )
 
 UIActions.waitForElementClickable(

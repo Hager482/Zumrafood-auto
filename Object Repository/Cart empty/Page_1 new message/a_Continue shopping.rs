@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--tile ')]</value>
+         <value>//a[.//span[normalize-space()='Continue shopping!']]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -18,7 +18,6 @@
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value></value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>false</smartLocatorEnabled>
@@ -29,7 +28,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>a</value>
-      <webElementGuid>364626dc-8a5f-46e7-be0a-1e3a09ea2ea4</webElementGuid>
+      <webElementGuid>4ea69b9a-a7ce-41ef-9b0d-fd23720f8f60</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +36,7 @@
       <name>href</name>
       <type>Main</type>
       <value>/en</value>
-      <webElementGuid>a5aead53-6ff3-4503-a0b5-11efb980db45</webElementGuid>
+      <webElementGuid>8790b658-f234-4835-8afa-b7ab6a2084da</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +44,7 @@
       <name>aria-current</name>
       <type>Main</type>
       <value>page</value>
-      <webElementGuid>7b2f8bba-9aca-4363-8d86-c6b9df2a3e3d</webElementGuid>
+      <webElementGuid>d915d262-be01-4c90-8fe3-0c60e420aa2b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +52,7 @@
       <name>class</name>
       <type>Main</type>
       <value>text-capitalize font-weight-regular v-btn--active v-btn v-btn--has-bg v-btn--router v-btn--tile theme--light v-size--default primary</value>
-      <webElementGuid>234c0201-4b95-4007-ad0d-68b2c742c20d</webElementGuid>
+      <webElementGuid>dcc8f83b-3773-4026-8761-634ee00e1bcd</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -63,7 +62,7 @@
       <value>
           Continue shopping!
         </value>
-      <webElementGuid>f7722863-a296-4893-ad8b-81dfd8e93cfc</webElementGuid>
+      <webElementGuid>4d3f500b-3431-4f16-8a8e-25aaf603c931</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +70,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-204bae5940adf51de282b9868ae344df</value>
-      <webElementGuid>4793216e-072b-4ee2-a125-a1cab9174c2c</webElementGuid>
+      <webElementGuid>e371ea93-f176-4173-814a-5d5b3570f6b4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -79,7 +78,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--tile ')]</value>
-      <webElementGuid>1ecd0db7-e04c-4589-a556-c9f4a2cde9ec</webElementGuid>
+      <webElementGuid>2dbcb487-55f9-4abc-a014-ec02c8888b1e</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +86,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--tile ')]</value>
-      <webElementGuid>49db0de9-f256-4346-b351-849ed4711dc4</webElementGuid>
+      <webElementGuid>49f89e2d-b020-4f04-81db-15be899c8bdf</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -99,6 +98,6 @@
         ' or . = '
           Continue shopping!
         ')]</value>
-      <webElementGuid>7643e6df-d24c-4076-9747-c201655aeea5</webElementGuid>
+      <webElementGuid>ed29b120-e489-4539-b9dc-42487c607da7</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

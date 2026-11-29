@@ -1,300 +1,164 @@
 import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
 
 import framework.UIActions
+import framework.ReportMetadata
 
 import com.kms.katalon.core.testobject.TestObject
 import com.kms.katalon.core.testobject.ConditionType
-
 import com.kms.katalon.core.webui.driver.DriverFactory
 
 import org.openqa.selenium.WebDriver
 import org.openqa.selenium.WebElement
 import org.openqa.selenium.By
+import org.openqa.selenium.support.ui.WebDriverWait
+import org.openqa.selenium.support.ui.ExpectedConditions
 
+import java.time.Duration
 import java.util.Arrays
-import java.util.Random
-import java.util.HashSet
 
-
-import framework.ReportMetadata
-
-import org.openqa.selenium.Keys
-
-
+// =====================================================
+// STEP 0: SET TEST REPORT METADATA
+// =====================================================
 ReportMetadata.set(
-	
-		module: "wishlist  ",
-	
-		feature: "remove from fav ",
-	
-		story: "remove from fav",
-	
-		priority: "med",
-	
-		severity: "med",
-	
-	
-	
-	)
-
-
-// ===============================
-// Browser
-// ===============================
-UIActions.openBrowser(
-	"https://www.zumrafood.com/en",
-	"Open ZumraFood Website"
+    module: "wishlist",
+    feature: "remove from fav",
+    story: "remove from fav",
+    priority: "med",
+    severity: "med"
 )
 
-
 // =====================================================
-// LOAD COOKIES
+// STEP 1: OPEN BROWSER & INITIALIZE DRIVER / WAIT
 // =====================================================
+UIActions.openBrowser("https://www.zumrafood.com/en", "Open ZumraFood Website")
+UIActions.waitForPageLoad(15)
 
-File file = new File("cookies.data")
-
-def cookies = file.withObjectInputStream { input ->
-    input.readObject()
-}
-
-
-// =====================================================
-// ADD COOKIES
-// =====================================================
-
+// Retrieve the active WebDriver instance and create an explicit wait
 WebDriver driver = DriverFactory.getWebDriver()
+WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(15))
 
-cookies.each { cookie ->
-    driver.manage().addCookie(cookie)
+// =====================================================
+// STEP 2: LOAD SAVED SESSION COOKIES
+// =====================================================
+File cookieFile = new File("cookies.data")
+
+if (cookieFile.exists()) {
+    cookieFile.withObjectInputStream { stream ->
+        stream.readObject().each { cookie ->
+            try {
+                // Inject each saved cookie into the current browser session
+                driver.manage().addCookie(cookie)
+            } catch (Exception e) {
+                println("Skipping invalid or mismatched cookie: ${e.message}")
+            }
+        }
+    }
+    println("Cookies loaded successfully")
+
+    // Refresh the page so the website recognizes the authenticated session
+    UIActions.refresh()
+    UIActions.waitForPageLoad(15)
 }
 
-println('Cookies loaded successfully')
-
-
 // =====================================================
-// REFRESH TO APPLY SESSION
+// STEP 3: CHECK WISHLIST COUNT BEFORE REMOVAL
 // =====================================================
-
-UIActions.refresh()
-
-
-// CustomKeywords.'auth.Login.loginWithOTP'('1800905055', '8709')
-
-UIActions.waitForPageLoad(20)
-
-
-// =====================================================
-// STEP 1: GET COUNT BEFORE
-// =====================================================
-
-TestObject wishlistCountObj = new TestObject()
-
+TestObject wishlistCountObj = new TestObject("wishlistCount")
 wishlistCountObj.addProperty(
     "xpath",
     ConditionType.EQUALS,
     "//span[normalize-space()='Wishlist']/ancestor::div[contains(@class,'profile-tabs__tab')]//span[contains(@class,'font-13')]"
 )
 
+// Open the user profile/welcome menu to reveal the Wishlist tab counter
+UIActions.click(findTestObject('add to fav/Page_1 new message/span_Welcome'))
+UIActions.waitForElementVisible(wishlistCountObj, 10)
 
-UIActions.click(
-    findTestObject(
-        'add to fav/Page_1 new message/span_Welcome'
-    )
-)
+// Extract digits from the wishlist badge text and convert to integer
+int countBefore = UIActions.getText(wishlistCountObj).replaceAll("[^0-9]", "").toInteger()
+println("Wishlist count BEFORE removal: " + countBefore)
 
-UIActions.waitForElementVisible(
-    wishlistCountObj,
-    5
-)
-
-
-int countBefore = Integer.parseInt(
-    UIActions
-        .getText(wishlistCountObj)
-        .trim()
-        .replaceAll("[^0-9]", "")
-)
-
-println(
-    "🛒 Wishlist BEFORE = " + countBefore
-)
-
+// Ensure at least one item exists in the wishlist before attempting removal
+assert countBefore > 0 : "No items in wishlist to remove"
 
 // =====================================================
-// STEP 2: GO HOME
+// STEP 4: NAVIGATE TO HOME PAGE
 // =====================================================
-
-UIActions.click(
-    findTestObject(
-        'add to fav/Page_Login  Zumra - The Republic of Asian I_bb4b1d/home'
-    )
-)
-
+UIActions.click(findTestObject('add to fav/Page_Login  Zumra - The Republic of Asian I_bb4b1d/home'))
 UIActions.waitForPageLoad(10)
 
-
 // =====================================================
-// STEP 3: PRODUCTS
+// STEP 5: SCROLL TO FIND & REMOVE FIRST FAVOURITED ITEM
 // =====================================================
-
-TestObject productsObj = new TestObject()
-
-productsObj.addProperty(
-    "xpath",
-    ConditionType.EQUALS,
-    "//div[contains(@class,'product')]"
+// Locator matching the first product card that already has a 'Remove Item' heart button
+By favouriteButtonLocator = By.xpath(
+    "(//div[contains(@class,'item-card')]//button[@aria-label='Remove Item'])[1]"
 )
 
+List<WebElement> foundButtons = []
+int maxScrolls = 8
 
-List<WebElement> products =
-    UIActions.findWebElements(
-        productsObj,
-        20
-    )
-
-
-assert products.size() > 0 :
-    "❌ No products found"
-
-
-Set used = new HashSet<>()
-
-int actionCount = 1
-
-
-// =====================================================
-// STEP 4: CLEAN TOGGLE LOGIC
-// =====================================================
-
-while (used.size() < actionCount) {
-
-    products =
-        UIActions.findWebElements(
-            productsObj,
-            20
-        )
-
-
-    int index =
-        new Random().nextInt(
-            products.size()
-        )
-
-
-    if (!used.contains(index)) {
-
-        used.add(index)
-
-        WebElement product = products[index]
-
-
-        // =====================================================
-        // GET PRODUCT NAME
-        // =====================================================
-
-        String name = product.findElement(
-            By.xpath(
-                ".//p[contains(@class,'item-card__name')]"
-            )
-        ).getText().trim()
-
-
-        println(
-            "🧪 Checking: " + name
-        )
-
-
-        // =====================================================
-        // ONLY REMOVE IF ALREADY IN WISHLIST
-        // =====================================================
-
-        List<WebElement> removeBtn =
-            product.findElements(
-                By.xpath(
-                    ".//button[@aria-label='Remove Item']"
-                )
-            )
-
-
-        if (removeBtn.size() > 0) {
-
-            println(
-                "🗑️ Removing item"
-            )
-
-
-            UIActions.executeJavaScript(
-                "arguments[0].click();",
-                Arrays.asList(removeBtn[0])
-            )
-
-
-            UIActions.delay(2)
-
-
-        } else {
-
-            println(
-                "⚠️ Not in wishlist → skipping (no fake click)"
-            )
-        }
+// Scroll down progressively in case favourited items are below the fold or lazy-loaded
+for (int i = 0; i < maxScrolls; i++) {
+    foundButtons = driver.findElements(favouriteButtonLocator)
+    if (foundButtons.size() > 0) {
+        break
     }
+    UIActions.executeJavaScript("window.scrollBy(0, 600);", null)
+    UIActions.delay(1)
 }
 
+assert foundButtons.size() > 0 : "No favourited item found on Home page after scrolling ${maxScrolls} times"
+
+WebElement removeButton = foundButtons[0]
+
+// Center the first favourited product in the viewport so it is clearly visible
+UIActions.executeJavaScript(
+    "arguments[0].scrollIntoView({behavior: 'smooth', block: 'center', inline: 'nearest'});",
+    Arrays.asList(removeButton)
+)
+UIActions.delay(1)
+
+// Nudge upward slightly so a sticky top navigation bar does not cover the button
+UIActions.executeJavaScript("window.scrollBy(0, -120);", null)
+UIActions.delay(1)
+
+// Wait until the button is interactable, then click to remove from wishlist
+wait.until(ExpectedConditions.elementToBeClickable(favouriteButtonLocator))
+UIActions.executeJavaScript(
+    "arguments[0].click();",
+    Arrays.asList(removeButton)
+)
+println("Clicked 'Remove Item' on the first favourited product")
+
+// Short pause to allow the backend API call to update the wishlist state
+UIActions.delay(2)
 
 // =====================================================
-// STEP 5: GET COUNT AFTER
+// STEP 6: REOPEN PROFILE & VERIFY COUNT DECREASED
 // =====================================================
+UIActions.click(findTestObject('add to fav/Page_1 new message/span_Welcome'))
+UIActions.waitForElementVisible(wishlistCountObj, 10)
 
-UIActions.click(
-    findTestObject(
-        'add to fav/Page_1 new message/span_Welcome'
-    )
-)
+int expectedAfter = countBefore - 1
 
-UIActions.waitForElementVisible(
-    wishlistCountObj,
-    5
-)
+// Poll until the UI counter updates to reflect the removed item
+wait.until {
+    String currentText = UIActions.getText(wishlistCountObj)
+    String digits = currentText.replaceAll("[^0-9]", "")
+    digits && digits.toInteger() == expectedAfter
+}
 
+int countAfter = UIActions.getText(wishlistCountObj).replaceAll("[^0-9]", "").toInteger()
+println("Wishlist count AFTER removal: " + countAfter)
 
-int countAfter = Integer.parseInt(
-    UIActions
-        .getText(wishlistCountObj)
-        .trim()
-        .replaceAll("[^0-9]", "")
-)
+// Final assertion confirming the wishlist count dropped by exactly 1
+assert countAfter == expectedAfter :
+    "Wishlist count did not decrease as expected. Before: ${countBefore}, After: ${countAfter}"
 
-
-println(
-    "🛒 Wishlist AFTER = " + countAfter
-)
-
+println("Test Passed: Product removed from favourites successfully")
 
 // =====================================================
-// STEP 6: VALIDATION
+// STEP 7: CLOSE BROWSER
 // =====================================================
-
-println(
-    "📌 BEFORE = " + countBefore
-)
-
-println(
-    "📌 AFTER  = " + countAfter
-)
-
-
-assert countAfter != countBefore :
-    "❌ Wishlist count did not change"
-
-
-println(
-    "✅ Wishlist toggle working correctly"
-)
-
-
-// =====================================================
-// CLOSE BROWSER
-// =====================================================
-
 UIActions.closeBrowser()

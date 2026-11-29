@@ -101,7 +101,7 @@ UIActions.delay(
 TestObject redeemProductsTab = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"//div[@role='tab' and normalize-space()='Redeem Products']"
+	"//button[@role='tab' and normalize-space(.)='Redeem Products']"
 )
 
 UIActions.waitForElementClickable(
@@ -126,7 +126,7 @@ UIActions.delay(
 TestObject redeemedProducts = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"(//div[contains(@class,'v-btn-toggle')]//button[.//span[normalize-space()='Redeemed Products']])[last()]"
+	"//button[normalize-space()='Redeemed Products']"
 )
 
 UIActions.waitForElementPresent(
@@ -152,7 +152,7 @@ UIActions.click(
 TestObject couponsTab = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"//div[@role='tab' and normalize-space()='Coupons']"
+	"//button[@role='tab' and normalize-space()='Coupons']"
 )
 
 UIActions.waitForElementClickable(
@@ -180,7 +180,7 @@ UIActions.verifyElementAttributeValue(
 TestObject usedCoupons = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"(//button[.//span[normalize-space()='Used']])[2]"
+	"//button[normalize-space()='Used']"
 )
 
 UIActions.waitForElementClickable(
@@ -200,7 +200,7 @@ UIActions.click(
 TestObject walletTab = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"//div[@role='tab' and normalize-space()='Send to Wallet']"
+	"//button[@role='tab' and normalize-space(.)='Send to Wallet']"
 )
 
 UIActions.waitForElementClickable(
@@ -220,7 +220,7 @@ UIActions.click(
 TestObject redeemHistoryTab = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"//div[@role='tab' and normalize-space()='Redeem History']"
+	"//button[@role='tab' and normalize-space(.)='Redeem History']"
 )
 
 UIActions.waitForElementClickable(
@@ -240,7 +240,7 @@ UIActions.click(
 TestObject guideTab = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"//div[@role='tab' and normalize-space()='Gain/Redeem Guide']"
+	"//button[@role='tab' and normalize-space()='Gain/Redeem Guide']"
 )
 
 UIActions.waitForElementClickable(

@@ -6,19 +6,18 @@
    <elementGuidId>1dd5aca3-658b-41f4-a956-a39695182289</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>span[data-v-720e3669=&quot;&quot;]</value>
+         <key>XPATH</key>
+         <value>//span[contains(text(),'Your review is submitted')]</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//span[@data-v-720e3669 = '']</value>
+         <key>CSS</key>
+         <value>span[data-v-720e3669=&quot;&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value></value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>false</smartLocatorEnabled>
@@ -29,7 +28,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>11b30fea-8c0b-4a69-93f8-06d93aea7ad8</webElementGuid>
+      <webElementGuid>2e114fe4-4b69-4690-a0f6-4a4d82a03555</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +36,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Your review is submitted and waiting moderators approve.</value>
-      <webElementGuid>d0191ae1-c2d8-4dc3-9bcb-0acad5e6dd78</webElementGuid>
+      <webElementGuid>eb8d4c0e-675b-408c-8d18-70e6d6fb752c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +44,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-5bcc7d2dd725d4104827cd27f5b6ef2c</value>
-      <webElementGuid>3d0682e5-67fd-415b-84db-4b5aaa4e06e6</webElementGuid>
+      <webElementGuid>cbaece16-b7fd-4261-8d36-296366d4a9fc</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +52,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//span[@data-v-720e3669 = '']</value>
-      <webElementGuid>96ba4066-8e9c-4ee5-9f8c-d9165669155b</webElementGuid>
+      <webElementGuid>9c9d3215-3395-4191-81a1-737c2d9d0a33</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -61,7 +60,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//span[@data-v-720e3669 = '']</value>
-      <webElementGuid>0b6f2980-32ae-4b41-8dbd-95fbc38dcb8f</webElementGuid>
+      <webElementGuid>5e10a31f-9f47-4223-ae4d-a9c423bb658f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,6 +68,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[(text() = 'Your review is submitted and waiting moderators approve.' or . = 'Your review is submitted and waiting moderators approve.')]</value>
-      <webElementGuid>21f87fd3-b7cb-4a93-b7ba-6da907c0afde</webElementGuid>
+      <webElementGuid>66f24819-2f03-481b-9f93-ac9c26a31330</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -41,7 +41,7 @@ UIActions.click(
 // ===== Enter Mobile =====
 UIActions.setText(
 	findTestObject('Cart count/Page_Login  Zumra - The Republic of Asian Ingredients/input__input-1819'),
-	'1800905055',
+	'01800905055',
 	"Enter Mobile Number"
 )
 
@@ -82,6 +82,17 @@ UIActions.click(
 	"Submit OTP"
 )
 
+
+UIActions.waitForPageLoad(
+	20,
+	"Wait After Login"
+)
+
+
+// ===== Close Popup If It Appears =====
+CustomKeywords.'auth.Login.closePopupIfAppears'(10)
+
+
 // ===== Verify Login =====
 UIActions.verifyMatch(
 	UIActions.getUrl(),
@@ -90,15 +101,13 @@ UIActions.verifyMatch(
 	"Verify Login Success"
 )
 
-UIActions.waitForPageLoad(
-	20,
-	"Wait After Login"
-)
 
 UIActions.delay(
 	3,
 	"Wait For Cookies Creation"
 )
+
+
 
 
 // ===== Save Cookies =====

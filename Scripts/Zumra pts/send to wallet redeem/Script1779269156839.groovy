@@ -139,24 +139,6 @@ UIActions.delay(
 'Wait For Profile'
 )
 
-// ======================================================
-// ACCOUNT DETAILS TAB
-// ======================================================
-
-TestObject accountDetailsTab = makeTO(
-"//div[contains(@class,'profile-tabs__tab') and " +
-".//span[normalize-space()='Account Details']]"
-)
-
-UIActions.click(
-accountDetailsTab,
-'Open Account Details'
-)
-
-UIActions.delay(
-3,
-'Wait For Account Details'
-)
 
 // ======================================================
 // WALLET BALANCE BEFORE REDEMPTION
@@ -172,7 +154,7 @@ UIActions.delay(
 // ======================================================
 
 TestObject walletBalanceObj = makeTO(
-"//strong[span[normalize-space()='EGP']]"
+"//strong[contains(@class,'account-details-page__balance-value')]"
 )
 
 UIActions.waitForElementPresent(
@@ -201,8 +183,7 @@ walletBalanceBefore +
 // ======================================================
 
 TestObject zumraTab = makeTO(
-"//span[normalize-space()='Zumra Points']" +
-"/ancestor::div[contains(@class,'profile-tabs__tab')]"
+"//span[normalize-space()='Zumra Points']/ancestor::div[contains(@class,'profile-tabs__tab')]"
 )
 
 UIActions.click(
@@ -220,7 +201,7 @@ UIActions.delay(
 // ======================================================
 
 TestObject userPtsObj = makeTO(
-"(//span[contains(text(),'Zumra Points')]/following-sibling::span)[2]"
+"//span[contains(@class,'points-page__balance-value')]"
 )
 
 String pointsBeforeText =
@@ -242,7 +223,7 @@ userPointsBefore
 // ======================================================
 
 TestObject walletTab = makeTO(
-"//div[@role='tab' and normalize-space()='Send to Wallet']"
+"//button[@role='tab' and normalize-space()='Send to Wallet']"
 )
 
 UIActions.click(
@@ -262,9 +243,7 @@ UIActions.delay(
 List<WebElement> cards =
 UIActions.findWebElements(
 makeTO(
-"//div[contains(@class,'v-window-item--active')]" +
-"//div[contains(@class,'v-list-item')]"
-),
+"//div[contains(@class,'points-redeem__item')]"),
 10
 )
 
@@ -321,7 +300,7 @@ try {
     String ptsText =
         card.findElement(
             By.xpath(
-                ".//div[contains(@class,'v-list-item__subtitle')]"
+                ".//p[contains(@class,'points-redeem__points')]"
             )
         ).getText()
 
@@ -410,8 +389,7 @@ try {
 WebElement amountElement =
     targetCard.findElement(
         By.xpath(
-            ".//div[contains(@class,'v-list-item__title')" +
-            " and .//span[normalize-space()='EGP']]"
+            ".//p[contains(@class,'points-redeem__title')]"
         )
     )
 
@@ -565,16 +543,15 @@ expectedPointsAfter,
 // OPEN ACCOUNT DETAILS AGAIN
 // ======================================================
 
-UIActions.click(
-accountDetailsTab,
-'Open Account Details After Redemption'
+TestObject accountDetailsTab = new TestObject()
+accountDetailsTab.addProperty(
+    "xpath",
+    ConditionType.EQUALS,
+    "//div[contains(@class,'profile-tabs__tab') and .//span[normalize-space()='Account Details']]"
 )
 
-UIActions.delay(
-3,
-'Wait For Account Details Update'
-)
-
+UIActions.waitForElementClickable(accountDetailsTab, 10)
+UIActions.click(accountDetailsTab, "Click Account Details")
 // ======================================================
 // GET WALLET BALANCE AFTER REDEMPTION
 // ======================================================

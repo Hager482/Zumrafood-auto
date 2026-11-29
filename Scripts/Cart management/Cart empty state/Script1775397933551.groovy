@@ -65,10 +65,10 @@ UIActions.click(
     "Click Continue Shopping"
 )
 
-// ===== Verify URL =====
+//url verify
 UIActions.verifyMatch(
     UIActions.getUrl(),
-    '.*https://www\\.zumrafood\\.com/en.*',
+    '.*zumrafood\\.com/en.*',
     true,
     "Verify Home URL"
 )

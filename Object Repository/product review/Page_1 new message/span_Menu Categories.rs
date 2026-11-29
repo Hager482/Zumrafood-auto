@@ -6,19 +6,18 @@
    <elementGuidId>f39509b2-f0df-4b81-b9e4-481234777bd9</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.custom-section__title.primary-text[data-v-e88a950c=&quot;&quot;]</value>
+         <key>XPATH</key>
+         <value>//*[contains(text(),'Menu Categories')]</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' custom-section__title ') and contains(concat(' ', normalize-space(@class), ' '), ' primary-text ') and (@data-v-e88a950c = '')]</value>
+         <key>CSS</key>
+         <value>.custom-section__title.primary-text[data-v-e88a950c=&quot;&quot;]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value></value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>false</smartLocatorEnabled>
@@ -29,7 +28,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>e4333117-3123-4271-9571-dc1c957b0eab</webElementGuid>
+      <webElementGuid>db1eda10-b8ed-4881-a7f4-a5b682e5f707</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +36,7 @@
       <name>class</name>
       <type>Main</type>
       <value>custom-section__title primary-text</value>
-      <webElementGuid>f02867a9-3ce2-4095-a2fa-0b4f0348249f</webElementGuid>
+      <webElementGuid>c5afd05a-942b-4804-b23d-342c22ac88a2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -47,7 +46,7 @@
       <value>
       Menu Categories
     </value>
-      <webElementGuid>1ae043cd-7bcf-46e1-b7ee-d7a75b6bc66d</webElementGuid>
+      <webElementGuid>db10a75e-4bad-424a-8bfb-4e4158c82df7</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -55,7 +54,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-9926685c399f2d9ed5bfbb8dff425b82</value>
-      <webElementGuid>2b0c7aca-6cf1-456a-8157-62cc9dc27ef5</webElementGuid>
+      <webElementGuid>ee94a93e-0c7f-4781-9410-1f982cd34f93</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +62,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' custom-section__title ') and contains(concat(' ', normalize-space(@class), ' '), ' primary-text ') and (@data-v-e88a950c = '')]</value>
-      <webElementGuid>f26035d6-e387-4d54-a069-04bec036b443</webElementGuid>
+      <webElementGuid>efb8d4f1-5313-4bc5-a339-daa9e031009d</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -71,7 +70,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' custom-section__title ') and contains(concat(' ', normalize-space(@class), ' '), ' primary-text ') and (@data-v-e88a950c = '')]</value>
-      <webElementGuid>0c1084f3-75fd-4628-8bbe-874387ccda5e</webElementGuid>
+      <webElementGuid>4085d167-2de2-40a9-b7b7-110e5f2de4d9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -83,6 +82,6 @@
     ' or . = '
       Menu Categories
     ')]</value>
-      <webElementGuid>d8ea8921-d190-4af6-953d-db2655107b20</webElementGuid>
+      <webElementGuid>e3740543-529c-4908-a57a-510cc9bebdc5</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

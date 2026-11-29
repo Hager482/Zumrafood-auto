@@ -61,7 +61,7 @@ UIActions.waitForPageLoad(
 // Profile
 // ===============================
 UIActions.click(
-	findTestObject('delete address/Page_Login  Zumra - The Republic of Asian I_bb4b1d/span_Welcome'),
+	findTestObject('add to fav/Page_1 new message/span_Welcome'),
 	"Click Welcome"
 )
 
@@ -128,29 +128,64 @@ assert dateText.startsWith("On")
 // ===============================
 // ORDER IMAGE
 // ===============================
-TestObject orderImage =
-	makeTO("//div[contains(@class,'zf-order-thumb')]//div[contains(@class,'v-image__image')]")
-
-UIActions.waitForElementPresent(
-	orderImage,
-	10,
-	"Wait Order Image"
+// ===============================
+// ORDER IMAGE
+// ===============================
+TestObject orderImage = makeTO(
+    "//div[contains(@class,'zf-order-thumb')]//img[contains(@class,'v-img__img')]"
 )
 
-String style =
-	UIActions.getAttribute(
-		orderImage,
-		"style",
-		"Get Image Style"
-	)
+UIActions.waitForElementVisible(
+    orderImage,
+    10,
+    "Wait Order Image"
+)
 
-assert style.contains("background-image")
+String imageSrc = UIActions.getAttribute(
+    orderImage,
+    "src",
+    "Get Order Image Source"
+)
+
+assert imageSrc != null && imageSrc.trim() != "" :
+    "Order image source is empty"
+
+UIActions.comment("ORDER IMAGE = " + imageSrc)
+
+
+// ===============================
+// REORDER BUTTON
+// ===============================
+TestObject reorderButton = makeTO(
+	"//button[contains(@class,'zf-order-list-card__reorder-btn')]"
+)
+
+UIActions.waitForElementVisible(
+	reorderButton,
+	10,
+	"Wait Reorder Button"
+)
+
+UIActions.waitForElementClickable(
+	reorderButton,
+	10,
+	"Wait Reorder Button Clickable"
+)
+
+assert UIActions.verifyElementPresent(
+	reorderButton,
+	5
+) : "Reorder button is not displayed"
+
+UIActions.comment(
+	"REORDER BUTTON VERIFIED SUCCESSFULLY"
+)
 
 // ===============================
 // ORDER ARROW
 // ===============================
 TestObject orderArrow =
-	makeTO("//div[contains(@class,'zf-order-list-card__arrow')]")
+	makeTO("//button[contains(@class,'zf-order-list-card__details-btn')]")
 
 UIActions.waitForElementClickable(
 	orderArrow,
@@ -162,7 +197,7 @@ UIActions.waitForElementClickable(
 // ORDER STATUS
 // ===============================
 TestObject orderStatus = makeTO(
-	"(//span[contains(@class,'zf-order-list-card__status')]//span[contains(@class,'v-chip__content')])[1]"
+	"(//span[contains(@class,'zf-order-list-card__status')])[2]"
 )
 
 UIActions.waitForElementPresent(

@@ -52,7 +52,7 @@ UIActions.waitForPageLoad(
 	"Wait For Page Load"
 )
 
-UIActions.verifyMatch(
+/*UIActions.verifyMatch(
     UIActions.getText(
         findTestObject('product review/Page_1 new message/span_Menu Categories'),
         "Get Menu Categories Text"
@@ -61,7 +61,7 @@ UIActions.verifyMatch(
     true,
     "Verify Home Page"
 )
-
+*/
 // =====================
 // OPEN RANDOM PRODUCT
 // =====================

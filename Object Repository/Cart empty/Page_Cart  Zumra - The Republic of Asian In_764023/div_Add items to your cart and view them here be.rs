@@ -7,7 +7,7 @@
    <selectorCollection>
       <entry>
          <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-card__text ')]</value>
+         <value>//*[contains(normalize-space(text()),'Add items to your cart')]</value>
       </entry>
       <entry>
          <key>CSS</key>
@@ -18,7 +18,6 @@
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value></value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>false</smartLocatorEnabled>
@@ -29,7 +28,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>div</value>
-      <webElementGuid>c5617831-0f80-4916-86cb-ca1ef2f423fe</webElementGuid>
+      <webElementGuid>ac631a9b-caca-4933-ad11-755fdbf43467</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +36,7 @@
       <name>class</name>
       <type>Main</type>
       <value>v-card__text text-body-1</value>
-      <webElementGuid>4004e383-62c0-4ee3-ae33-97fe58f962c8</webElementGuid>
+      <webElementGuid>741e9085-d4c9-496c-a76f-da6b07edb158</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +44,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Add items to your cart and view them here before you checkout. </value>
-      <webElementGuid>26ad7245-5f80-41bf-88e0-754b2afc15fd</webElementGuid>
+      <webElementGuid>ebf1a6f5-340d-458a-b49a-4593b30db008</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +52,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-1b5fb5e9b31045c688f6f7dde2df40db</value>
-      <webElementGuid>464082de-73d8-4035-b3fd-7c1916773a27</webElementGuid>
+      <webElementGuid>ce2e6b63-cb86-4486-8f53-39cb9590ad6c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +60,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-card__text ')]</value>
-      <webElementGuid>67b2980a-88ae-4a4f-8dd9-fb9192509c16</webElementGuid>
+      <webElementGuid>eaadbf88-53f4-4f52-8b19-0c2025b0dff3</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +68,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-card__text ')]</value>
-      <webElementGuid>3b49b13f-e516-418a-9878-c80e4448d6f1</webElementGuid>
+      <webElementGuid>4e10f1d9-9c48-4305-bcad-c9399e8d363c</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,6 +76,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//div[(text() = 'Add items to your cart and view them here before you checkout. ' or . = 'Add items to your cart and view them here before you checkout. ')]</value>
-      <webElementGuid>611950ef-13e4-4773-a02a-cbeadc59a425</webElementGuid>
+      <webElementGuid>4db6588a-36e0-47b9-9b63-0c90d8285ab9</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

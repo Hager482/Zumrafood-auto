@@ -30,7 +30,7 @@ ReportMetadata.set(
 UIActions.openBrowser('https://www.zumrafood.com/en/', "Open ZumraFood Website")
 
 // ===== LOGIN =====
-CustomKeywords.'auth.Login.loginWithOTP'('01800464633')
+CustomKeywords.'auth.Login.loginWithOTP'('01800001919')
 
 UIActions.waitForPageLoad(20, "Wait for Home Page")
 

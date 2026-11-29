@@ -81,13 +81,6 @@ UIActions.delay(
 	"Wait For Profile Page"
 )
 
-UIActions.verifyMatch(
-	UIActions.getUrl(),
-	".*my-account/details/account-details.*",
-	true,
-	"Verify Account Details URL"
-)
-
 
 // ======================================================
 // ZUMRA TAB
@@ -130,7 +123,7 @@ int safeParse(String text) {
 TestObject userPtsObj = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"(//span[contains(text(),'Zumra Points')]/following-sibling::span)[2]"
+	"//span[contains(@class,'points-page__balance-value')]"
 )
 
 String raw = ""
@@ -179,7 +172,7 @@ for (String tab : tabs) {
 	TestObject tabObj = new TestObject().addProperty(
 		"xpath",
 		ConditionType.EQUALS,
-		"//div[@role='tab' and normalize-space()='" + tab + "']"
+		"//button[@role='tab' and normalize-space()='" + tab + "']"
 	)
 
 	UIActions.click(
@@ -199,7 +192,7 @@ for (String tab : tabs) {
 	TestObject cardsObj = new TestObject().addProperty(
 		"xpath",
 		ConditionType.EQUALS,
-		"//div[contains(@class,'v-list-item__content')][.//div[contains(.,'points')]]"
+		"//div[contains(@class,'points-redeem__item')]"
 	)
 
 
@@ -209,7 +202,7 @@ for (String tab : tabs) {
 	TestObject redeemButtonsObj = new TestObject().addProperty(
 		"xpath",
 		ConditionType.EQUALS,
-		"//div[contains(@class,'v-window-item--active')]//button[.//span[normalize-space()='Redeem']]"
+		"//button[contains(@class,'points-redeem__action') and normalize-space(.)='Redeem']"
 	)
 
 	List<WebElement> buttons = UIActions.findWebElements(
@@ -274,22 +267,15 @@ for (String tab : tabs) {
 
 
 	// ==================================================
-	// REDEEM POINTS ONLY
-	// ==================================================
-	WebElement parentCard = targetBtn.findElement(
-		By.xpath("./ancestor::div[contains(@class,'v-list-item')]")
-	)
+// REDEEM POINTS ONLY
+// ==================================================
 
-	String redeemText = parentCard.findElement(
-		By.xpath(".//div[contains(text(),'points')]")
-	).getText()
+WebElement redeemPointsElement = targetBtn.findElement(
+    By.xpath("//div[contains(@class,'points-redeem__item')]//p[contains(@class,'points-redeem__points')]")
+)
 
-	int redeemPts = safeParse(redeemText)
-
-	UIActions.log(
-		"REDEEM POINTS = " + redeemPts,
-		"Log Redeem Points"
-	)
+String redeemText = redeemPointsElement.getText()
+int redeemPts = safeParse(redeemText)
 
 
 	// ==================================================

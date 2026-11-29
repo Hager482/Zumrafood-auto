@@ -146,18 +146,31 @@ TestObject addToCart = new TestObject()
 addToCart.addProperty(
     "xpath",
     ConditionType.EQUALS,
-    "//span[contains(text(),'Add Recipe to cart')]"
+    "//span[contains(@class,'v-btn__content') and normalize-space()='Add Recipe to cart']"
 )
 
-UIActions.waitForElementClickable(
+UIActions.waitForElementPresent(
     addToCart,
-    20,
-    "Wait Add To Cart"
+    10,
+    "Wait Add Recipe To Cart"
+)
+
+UIActions.scrollToElement(
+    addToCart,
+    10,
+    "Scroll To Add Recipe To Cart"
+)
+
+
+UIActions.waitForElementVisible(
+    addToCart,
+    10,
+    "Verify Add Recipe To Cart Visible"
 )
 
 UIActions.click(
     addToCart,
-    "Click Add To Cart"
+    "Click Add Recipe To Cart"
 )
 
 ////////////////////////////////////////////////////////

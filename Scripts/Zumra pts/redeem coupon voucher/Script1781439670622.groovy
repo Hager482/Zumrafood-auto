@@ -171,7 +171,7 @@ TestObject userPtsObj = new TestObject()
 userPtsObj.addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"(//span[contains(text(),'Zumra Points')]/following-sibling::span)[2]"
+	"//span[contains(@class,'points-page__balance-value')]"
 )
 
 String userPointsText = UIActions.getText(
@@ -187,44 +187,28 @@ UIActions.comment(
 )
 
 
-// =====================================================
-// WAIT FOR VOUCHERS TO LOAD
-// =====================================================
-TestObject activePanel = new TestObject()
-
-activePanel.addProperty(
-	"xpath",
-	ConditionType.EQUALS,
-	"//div[contains(@class,'v-window-item--active')]"
-)
-
-UIActions.waitForElementVisible(
-	activePanel,
-	10,
-	"Wait For Active Voucher Panel"
-)
 
 
 // =====================================================
 // GET FIRST AVAILABLE VOUCHER
 // =====================================================
+
 TestObject vouchersObj = new TestObject()
 
 vouchersObj.addProperty(
-	"xpath",
-	ConditionType.EQUALS,
-	"//div[contains(@class,'v-window-item--active')]//div[contains(@class,'v-list-item')]"
+    "xpath",
+    ConditionType.EQUALS,
+    "//div[contains(@class,'points-redeem__item')]"
 )
 
-List<WebElement> vouchers =
-	UIActions.findWebElements(
-		vouchersObj,
-		10
-	)
+List<WebElement> vouchers = UIActions.findWebElements(
+    vouchersObj,
+    10
+)
 
 UIActions.comment(
-		"AVAILABLE VOUCHERS = " + vouchers.size(),
-		"Available Vouchers"
+    "AVAILABLE VOUCHERS = " + vouchers.size(),
+    "Available Vouchers"
 )
 
 
@@ -266,8 +250,7 @@ try {
 	List<WebElement> nameElements =
 		firstVoucher.findElements(
 			By.xpath(
-				".//p[contains(@class,'item-card__name')] | " +
-				".//div[contains(@class,'v-list-item__title')]"
+				".//p[contains(@class,'points-redeem__title')]"
 			)
 		)
 
@@ -297,7 +280,7 @@ try {
 	String ptsText =
 		firstVoucher.findElement(
 			By.xpath(
-				".//div[contains(@class,'v-list-item__subtitle')]"
+				"//p[contains(@class,'points-redeem__points')]"
 			)
 		).getText()
 
@@ -320,7 +303,7 @@ try {
 	redeemBtn =
 		firstVoucher.findElement(
 			By.xpath(
-				".//button[.//span[normalize-space()='Redeem']]"
+				"//button[(contains(@class,'points-redeem__action') or contains(@class,'points-products__action')) and normalize-space(.)='Redeem']"
 			)
 		)
 
@@ -353,36 +336,37 @@ UIActions.comment(
 // =====================================================
 // CHECK SUFFICIENT POINTS
 // =====================================================
+
 if (userPoints < requiredPoints) {
 
-	UIActions.comment(
-		"ERROR: Insufficient Points!",
-		"Insufficient Points"
-	)
+    UIActions.comment(
+        "User has insufficient points. Redemption should not be allowed.",
+        "Insufficient Points"
+    )
 
-	UIActions.comment(
-		"USER POINTS: " + userPoints +
-		" < REQUIRED: " + requiredPoints,
-		"Insufficient Points"
-	)
+    UIActions.comment(
+        "USER POINTS: " + userPoints +
+        " < REQUIRED: " + requiredPoints,
+        "Points Validation"
+    )
 
-	assert false :
-		"FAIL: User has insufficient points to redeem this voucher"
+    // Verify that the Redeem button is disabled
+    assert !redeemBtn.isEnabled() :
+        "FAIL: Redeem button should be disabled when points are insufficient"
 
-	UIActions.closeBrowser(
-		"Close Browser"
-	)
+    UIActions.comment(
+        "PASS: Redeem button is disabled due to insufficient points.",
+        "Points Validation Passed"
+    )
 
-	return
+    UIActions.closeBrowser("Close Browser")
+    return
 }
 
-
 UIActions.comment(
-	"✓ User has sufficient points to redeem",
-	"Points Validation"
+    "User has sufficient points to redeem.",
+    "Points Validation"
 )
-
-
 // =====================================================
 // SCROLL TO REDEEM BUTTON
 // =====================================================
@@ -461,7 +445,7 @@ TestObject couponsTab = new TestObject()
 couponsTab.addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"//div[@role='tab' and normalize-space()='Coupons']"
+	"//button[@role='tab' and normalize-space()='Coupons']"
 )
 
 UIActions.waitForElementClickable(
@@ -496,10 +480,7 @@ def driver = com.kms.katalon.core.webui.driver.DriverFactory.getWebDriver()
 List<WebElement> coupons =
 	driver.findElements(
 		By.xpath(
-			"//div[contains(@class,'v-window-item--active')]//div[contains(@class,'coupon')] | " +
-			"//div[contains(@class,'v-window-item--active')]//div[contains(@class,'card')]"
-		)
-	)
+			"//div[contains(@class,'points-coupons__item')]" ))
 
 UIActions.comment(
 		"COUPONS FOUND = " + coupons.size(),

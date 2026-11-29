@@ -93,14 +93,18 @@ UIActions.click(
     "Click Continue Shopping"
 )
 
-// ===== Verify URL =====
+// ===== Wait =====
+UIActions.waitForPageLoad(
+	20,
+	"Wait For Home Page"
+)
+
 UIActions.verifyMatch(
     UIActions.getUrl(),
-    '.*https://www.zumrafood.com/en.*',
+    '.*zumrafood\\.com/en.*',
     true,
     "Verify Home URL"
 )
-
 // ===== Close Browser =====
 UIActions.closeBrowser(
     "Close Browser"

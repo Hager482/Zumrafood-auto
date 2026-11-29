@@ -91,10 +91,10 @@ UIActions.click(
 )
 
 UIActions.verifyMatch(
-	UIActions.getUrl(),
-	'.*https://www.zumrafood.com/en.*',
-	true,
-	"Verify Home URL"
+    UIActions.getUrl(),
+    '.*zumrafood\\.com/en.*',
+    true,
+    "Verify Home URL"
 )
 
 UIActions.closeBrowser(

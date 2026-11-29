@@ -4,6 +4,22 @@ import framework.UIActions
 import com.kms.katalon.core.testobject.TestObject
 
 import framework.ReportMetadata
+import com.kms.katalon.core.testobject.ConditionType
+
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+
+import framework.UIActions
+
+import com.kms.katalon.core.webui.driver.DriverFactory
+import org.openqa.selenium.By
+import org.openqa.selenium.WebDriver
+import org.openqa.selenium.WebElement
+import java.util.Arrays
+import java.util.Random
+
+import framework.ReportMetadata
+
+import org.openqa.selenium.Keys
 
 import org.openqa.selenium.Keys
 
@@ -20,15 +36,13 @@ ReportMetadata.set(
 	
 		severity: "high",
 	
-	
-	
 	)
-
+	
 
 UIActions.openBrowser("https://www.zumrafood.com/en", "Open ZumraFood Website")
 
 // ===== LOGIN =====
-CustomKeywords.'auth.Login.loginWithOTP'('01800010101', '8709')
+CustomKeywords.'auth.Login.loginWithOTP'('01800708096', '8709')
 
 UIActions.waitForPageLoad(20, "Wait For Home Page")
 
@@ -46,9 +60,10 @@ CustomKeywords.'actions.handlepopupaddress.placeOrder'()
 // ===== CANCEL ORDER =====
 CustomKeywords.'actions.OrderCancellation.cancelProcessingOrder'()
 
+
 // ===== OPEN SHIPPING ADDRESSES =====
 UIActions.click(
-	findTestObject('delete address/Page_Login  Zumra - The Republic of Asian I_bb4b1d/span_Welcome'),
+	findTestObject('add to fav/Page_1 new message/span_Welcome'),
 	"Open Profile Menu"
 )
 
@@ -82,13 +97,32 @@ if (hasAddress) {
 		"Confirm Delete Address"
 	)
 
-	UIActions.verifyElementText(
-		findTestObject(
-			'delete address/Page_Zumra - The Republic of Asian Ingredients/span_Address deleted successfully'
-		),
-		'Address deleted successfully',
-		"Verify Address Deleted Successfully"
-	)
+	// ===== VERIFY ADDRESS DELETED =====
+
+TestObject deletedMessage = new TestObject()
+deletedMessage.addProperty(
+    "xpath",
+    ConditionType.EQUALS,
+    "//*[contains(text(),'Address deleted successfully')]"
+)
+
+boolean messageDisplayed = false
+
+for (int i = 0; i < 10; i++) {
+
+    if (UIActions.verifyElementPresent(
+        deletedMessage, 1, "Check Delete Success Message"
+    )) {
+        messageDisplayed = true
+        break
+    }
+
+   
+}
+
+assert messageDisplayed : "Address deleted success message was not displayed"
+
+UIActions.comment("Address deleted successfully")
 
 } else {
 

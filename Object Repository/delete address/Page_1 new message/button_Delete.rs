@@ -6,19 +6,18 @@
    <elementGuidId>53b062ef-ac74-4356-ae67-214eec40281c</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.address-cover__card--first .v-btn--rounded:nth-child(1)</value>
+         <key>XPATH</key>
+         <value>//button[contains(@class,'address-card__action-btn') and normalize-space()='Delete']</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' address-cover__card--first ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and (position() = 1)]</value>
+         <key>CSS</key>
+         <value>.address-cover__card--first .v-btn--rounded:nth-child(1)</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value></value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>false</smartLocatorEnabled>
@@ -29,7 +28,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>8f737811-8969-486f-8507-48940385051f</webElementGuid>
+      <webElementGuid>65f1951d-31bf-4e1f-9ba4-2bb68dbe5ba8</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +36,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>26435ddb-42e3-46ee-bd18-ae2b47605579</webElementGuid>
+      <webElementGuid>c4bc9ad4-b888-4b53-b302-2141562666b3</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +44,7 @@
       <name>class</name>
       <type>Main</type>
       <value>px-md-7 rounded-100 text-normal v-btn v-btn--has-bg v-btn--rounded theme--light elevation-0 v-size--default</value>
-      <webElementGuid>7ebe6ad1-eeca-4961-b8f0-d9071af6cc3e</webElementGuid>
+      <webElementGuid>687fd44b-a86a-4e0b-9215-17b05fd8bfc4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +52,7 @@
       <name>size</name>
       <type>Main</type>
       <value>small</value>
-      <webElementGuid>4d3306c0-713a-4ebb-bb08-deaa34199ab8</webElementGuid>
+      <webElementGuid>09ed0b0e-d114-4261-a5fa-7a304b5c80e1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -63,7 +62,7 @@
       <value>
           Delete
         </value>
-      <webElementGuid>7e91dc7f-c878-4d37-be70-7a3adc94b03c</webElementGuid>
+      <webElementGuid>0bcf4ce0-8cc3-42b4-908c-7522765c1a30</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +70,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-c5a33e26dae0e1031dc95c2ea4a2bd83</value>
-      <webElementGuid>b0989629-9498-459c-b34d-2be6dfce4e01</webElementGuid>
+      <webElementGuid>916fb967-7708-46cb-ad2b-9578a87e751a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -79,7 +78,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' address-cover__card--first ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and (position() = 1)]</value>
-      <webElementGuid>5c02bfdc-5003-4244-8aa0-771b3f847936</webElementGuid>
+      <webElementGuid>ade6a3c2-7f93-4bec-8a50-35103fc94fd0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -87,7 +86,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' address-cover__card--first ')]//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and (position() = 1)]</value>
-      <webElementGuid>21770940-f853-481a-bd23-9ec6344505f9</webElementGuid>
+      <webElementGuid>12367ab7-9262-4d15-9fd3-b6bcbf00a1f2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -99,6 +98,6 @@
         ' or . = '
           Delete
         ')]</value>
-      <webElementGuid>da8cb1be-4569-4ca4-87a4-d49f217bc21f</webElementGuid>
+      <webElementGuid>4e6314e1-8204-4b5f-8cb6-bb93984f3b6e</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

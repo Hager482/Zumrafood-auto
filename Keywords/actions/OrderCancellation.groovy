@@ -114,7 +114,7 @@ class OrderCancellation {
 		WebElement arrow =
 			targetCard.findElement(
 				By.xpath(
-				".//div[contains(@class,'zf-order-list-card__arrow')]"
+				".//button[contains(@class,'zf-order-list-card__details-btn')]"
 				)
 			)
 
@@ -196,7 +196,7 @@ class OrderCancellation {
 		reasonDropdown.addProperty(
 			"xpath",
 			ConditionType.EQUALS,
-			"//div[@role='button' and .//input[@placeholder='Reason']]"
+			"//div[@role='combobox' and .//label[normalize-space()='Select reason']]"
 		)
 
 
@@ -285,9 +285,19 @@ class OrderCancellation {
 
 
 		// ===== ASSERT CANCEL SUCCESS =====
+		
+TestObject successMessage = new TestObject('successMessage')
+successMessage.addProperty(
+    'xpath',
+    ConditionType.EQUALS,
+    "//*[contains(.,'Cancel order request submitted successfully') and not(*)]"
+)
 
+UIActions.waitForElementVisible(successMessage, 10)
 
-		TestObject successTitle = new TestObject()
+String actualMessage = UIActions.getText(successMessage)
+
+		/*TestObject successTitle = new TestObject()
 
 		successTitle.addProperty(
 			"xpath",
@@ -337,7 +347,7 @@ class OrderCancellation {
 			"Verify Cancel Success Message"
 		)
 
-
+*/
 
 		UIActions.comment(
 			"✅ Order cancelled successfully",

@@ -6,19 +6,18 @@
    <elementGuidId>ec110c24-4eee-494a-8d49-f37e1866ff18</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>CSS</key>
-         <value>.primary.v-btn--rounded.v-btn.v-btn--has-bg.theme--dark</value>
+         <key>XPATH</key>
+         <value>//button[.//span[normalize-space()='Delete'] and contains(@class,'bg-primary')]</value>
       </entry>
       <entry>
-         <key>XPATH</key>
-         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' primary ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--has-bg ') and contains(concat(' ', normalize-space(@class), ' '), ' theme--dark ')]</value>
+         <key>CSS</key>
+         <value>.primary.v-btn--rounded.v-btn.v-btn--has-bg.theme--dark</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
    <smartLocatorCollection>
       <entry>
          <key>SMART_LOCATOR</key>
-         <value></value>
       </entry>
    </smartLocatorCollection>
    <smartLocatorEnabled>false</smartLocatorEnabled>
@@ -29,7 +28,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>57363343-87da-41d7-a057-338e87f106c1</webElementGuid>
+      <webElementGuid>ee2d693b-2b0e-4400-9479-82835ea5ec91</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +36,7 @@
       <name>type</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>14dd3954-4d65-4b81-a4ae-b1cf67129a57</webElementGuid>
+      <webElementGuid>152cdbaf-92b0-4b39-917a-e2934f703e91</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +44,7 @@
       <name>class</name>
       <type>Main</type>
       <value>rounded-100 mt-3 mt-md-0 text-white v-btn v-btn--has-bg v-btn--rounded theme--dark elevation-0 v-size--small primary</value>
-      <webElementGuid>81739488-27e6-4477-91f6-5060e309fb96</webElementGuid>
+      <webElementGuid>7328d1c7-f97c-4455-b4e0-85485f8a939d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -55,7 +54,7 @@
       <value>
           Delete
         </value>
-      <webElementGuid>f2d0fc20-ba15-4322-a1c4-54c22f465459</webElementGuid>
+      <webElementGuid>93027ba0-3903-45d2-9d34-5a9f306b843f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -63,7 +62,7 @@
       <name>parent</name>
       <type>Main</type>
       <value>md5.v1-ea7c8d0c0ed8e754daf1d7a7b9eec658</value>
-      <webElementGuid>15d298a9-5522-47bd-ae58-15620d4828e9</webElementGuid>
+      <webElementGuid>87606b3e-0f38-4592-a843-54d6749c7353</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -71,7 +70,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' primary ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--has-bg ') and contains(concat(' ', normalize-space(@class), ' '), ' theme--dark ')]</value>
-      <webElementGuid>ac53983e-b5aa-4b7f-8ef4-e44ddbcd5788</webElementGuid>
+      <webElementGuid>45335ec4-0f9c-4684-a9df-4144f85b7f91</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -79,7 +78,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' primary ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--rounded ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn ') and contains(concat(' ', normalize-space(@class), ' '), ' v-btn--has-bg ') and contains(concat(' ', normalize-space(@class), ' '), ' theme--dark ')]</value>
-      <webElementGuid>dbbabccd-d25d-44cd-9633-cb400ac28200</webElementGuid>
+      <webElementGuid>8ef6d6dc-f9f2-4408-9f57-874715d69436</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -91,6 +90,6 @@
         ' or . = '
           Delete
         ')]</value>
-      <webElementGuid>7d2eb9c7-9de3-4ed9-bff2-30d2284f3cce</webElementGuid>
+      <webElementGuid>7f578863-20a1-44a0-b95e-e7f35c3fa0d3</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

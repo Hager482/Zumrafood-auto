@@ -132,7 +132,7 @@ int safeParse(String text) {
 TestObject userPtsObj = new TestObject().addProperty(
 	"xpath",
 	ConditionType.EQUALS,
-	"(//span[contains(text(),'Zumra Points')]/following-sibling::span)[2]"
+	"//span[contains(@class,'points-page__balance-value')]"
 )
 
 String raw = ""
@@ -186,7 +186,7 @@ for (String tab : tabs) {
 	TestObject tabObj = new TestObject().addProperty(
 		"xpath",
 		ConditionType.EQUALS,
-		"//div[@role='tab' and normalize-space()='" + tab + "']"
+		"//button[@role='tab' and normalize-space()='" + tab + "']"
 	)
 
 	UIActions.click(
@@ -208,7 +208,7 @@ for (String tab : tabs) {
 		TestObject loadMoreObj = new TestObject().addProperty(
 			"xpath",
 			ConditionType.EQUALS,
-			"//div[contains(@class,'v-window-item--active')]//button[.//span[contains(normalize-space(),'Load more')]]"
+			"//button[.//span[normalize-space()='Load more']]"
 		)
 
 		List<WebElement> loadMoreBtns =
@@ -272,7 +272,7 @@ for (String tab : tabs) {
 	TestObject redeemButtonsObj = new TestObject().addProperty(
 		"xpath",
 		ConditionType.EQUALS,
-		"//div[contains(@class,'v-window-item--active')]//button[.//span[normalize-space()='Redeem']]"
+		"//button[(contains(@class,'points-redeem__action') or contains(@class,'points-products__action')) and normalize-space(.)='Redeem']"
 	)
 
 	List<WebElement> buttons =
